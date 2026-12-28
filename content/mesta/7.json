@@ -1,0 +1,44 @@
+{
+  "number": 7,
+  "published": true,
+  "name": {
+    "uz": "Aydarko‘l",
+    "kk": "Айдаркөл",
+    "ru": "Озеро Айдаркуль"
+  },
+  "short": {
+    "uz": "Qizilqum qumlari bo‘yidagi sokin qo‘ltiqlar va moviy ko‘l.",
+    "kk": "Қызылқұмның шетіндегі тынық қойнаулар мен көгілдір көл.",
+    "ru": "Тихие бухты и синяя гладь озера на границе с песками Кызылкума."
+  },
+  "text": {
+    "uz": "Aydarko‘l sohilidasiz. Bu ko‘l Aydar va Arnasoy ko‘llar tizimiga kiradi. Ko‘chib yuruvchi qushlar bu yerda to‘xtab, dam oladi. Ayrimlari esa shu yerda qishlaydi. Avval ochiq suvga, so‘ng qamishzor chetiga qarang. Qaysi qush suvga sho‘ng‘iyapti? Uni uzoqdan, durbin bilan kuzating.",
+    "kk": "Сіз Айдаркөл жағасындасыз. Бұл көл Айдар мен Арнасай көлдер жүйесіне кіреді. Жыл құстары осында аялдап, тынығады. Кейбірі осы жерде қыстайды. Алдымен ашық айдынға, содан соң қамыстың шетіне қараңыз. Қай құс суға сүңгіп жатыр? Оны алыстан дүрбімен бақылаңыз.",
+    "ru": "Посмотрите на горизонт. Полоса синей воды уходит далеко за край песков. Западная часть Айдаркуля находится в Навоийской области, а дальше озеро тянется на восток, в Джизакскую область. Понаблюдайте, как ветер рисует на воде тёмные полосы."
+  },
+  "audio": {
+    "uz": "/media/audio/07-uz.mp3",
+    "kk": "/media/audio/07-kk.mp3",
+    "ru": "/media/audio/07-ru.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/07-aydarkol.jpg",
+    "kind": "foto",
+    "author": "David Holt",
+    "license": "CC BY-SA 2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Aydar_Lake.jpg"
+  },
+  "unesco": false,
+  "map": {
+    "lat": 40.90209,
+    "lng": 66.95997,
+    "approx": true
+  },
+  "source": "https://uzbekistan.travel/ru/o/ajdarkul-oazis-pervozdannoj-krasoty/",
+  "checked": {
+    "uz": false,
+    "kk": false,
+    "ru": false,
+    "map": false
+  }
+}

@@ -1,0 +1,138 @@
+@font-face{font-family:Forum;src:url(fonts/forum-latin-400-normal.woff2);font-display:swap;unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Forum;src:url(fonts/forum-cyrillic-400-normal.woff2);font-display:swap;unicode-range:U+400-45F,U+490-491,U+4B0-4B1,U+2116}
+@font-face{font-family:Forum;src:url(fonts/forum-cyrillic-ext-400-normal.woff2);font-display:swap;unicode-range:U+492-4AF,U+4B2-4FF}
+@font-face{font-family:Golos;src:url(fonts/golos-text-latin-400-normal.woff2);font-display:swap;unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Golos;src:url(fonts/golos-text-cyrillic-400-normal.woff2);font-display:swap;unicode-range:U+400-45F,U+490-491,U+4B0-4B1,U+2116}
+@font-face{font-family:Golos;src:url(fonts/golos-text-cyrillic-ext-400-normal.woff2);font-display:swap;unicode-range:U+492-4AF,U+4B2-4FF}
+@font-face{font-family:Golos;font-weight:600;src:url(fonts/golos-text-latin-600-normal.woff2);font-display:swap;unicode-range:U+0-2FF,U+2000-206F}
+@font-face{font-family:Golos;font-weight:600;src:url(fonts/golos-text-cyrillic-600-normal.woff2);font-display:swap;unicode-range:U+400-45F,U+490-491,U+4B0-4B1,U+2116}
+@font-face{font-family:Golos;font-weight:600;src:url(fonts/golos-text-cyrillic-ext-600-normal.woff2);font-display:swap;unicode-range:U+492-4AF,U+4B2-4FF}
+
+:root{--tile:#075c58;--deep:#04413f;--glaze:#8ed0c6;--sun:#ffd18c;--ink:#142f33;--soft:#526b6b;--line:#c9d9d6;--mist:#eaf4f2;--brick:#a24626;color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Golos,'Segoe UI',Roboto,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,.num,.brand b{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,9vw,64px)}
+h2{font-size:clamp(30px,6vw,40px)}
+h3{font-size:25px}
+p{margin:0}
+a{color:var(--tile);text-underline-offset:.2em}
+img{display:block;max-width:100%}
+ol{list-style:none;margin:0;padding:0}
+.defs{position:absolute}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--brick);outline-offset:3px}
+html[data-l=uz] [data-t]:not([lang=uz]),html[data-l=kk] [data-t]:not([lang=kk]),html[data-l=ru] [data-t]:not([lang=ru]){display:none}
+html:not([data-l]) [data-t]{display:block}
+.wrap{max-width:1120px;margin-inline:auto;padding-inline:20px}
+.btn,.offline button{display:inline-block;border:0;background:var(--sun);color:var(--deep);font:600 17px/1.3 Golos,'Segoe UI',Arial,sans-serif;padding:15px 22px;text-decoration:none;cursor:pointer}
+.btn:hover,.offline button:hover{background:#ffdfae}
+.offline button:disabled{opacity:.7;cursor:wait}
+
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--tile);color:#fff;padding:8px max(20px,calc((100vw - 1080px)/2))}
+.brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;min-height:44px;font-size:21px;white-space:nowrap}
+.langs{display:flex}
+.langs button{min-width:46px;min-height:44px;padding:0 8px;border:0;border-bottom:3px solid transparent;background:none;color:#d5ebe8;font:400 16px Golos,'Segoe UI',Arial,sans-serif;cursor:pointer}
+.langs button[aria-pressed=true]{color:#fff;font-weight:600;border-color:var(--sun)}
+.top :focus-visible,.hero :focus-visible,.head :focus-visible{outline-color:var(--sun)}
+
+/* Портал: фото в арке, вокруг пояс восьмиконечных звёзд, как на Рабат-и-Малике */
+.hero{background:var(--tile);color:#fff;display:grid;gap:28px;padding:20px 20px 40px}
+.gate{position:relative;width:min(100%,300px);margin-inline:auto;padding:30px 30px 0;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg fill='none' stroke='%238ed0c6' stroke-width='1.3'%3E%3Cpath d='M15 3l3.5 3.5h5v5L27 15l-3.5 3.5v5h-5L15 27l-3.5-3.5h-5v-5L3 15l3.5-3.5v-5h5z'/%3E%3Cpath d='M15 0v3M15 27v3M0 15h3M27 15h3'/%3E%3C/g%3E%3C/svg%3E") 0 0/30px 30px}
+.gate::before{content:"";position:absolute;inset:30px 30px 0;background:var(--tile)}
+.gate img{position:relative;width:100%;aspect-ratio:5/6;object-fit:cover;height:auto;clip-path:url(#arch)}
+.intro{max-width:560px;margin-inline:auto;width:100%}
+.intro>p{margin-top:14px;font-size:18px}
+.offline{margin-top:24px}
+.offline p{margin-top:12px;color:#d5ebe8;font-size:15px}
+.offline.done p{margin:0;color:var(--sun);font-size:17px}
+
+.num{display:grid;place-items:center;flex:none;width:44px;height:44px;background:var(--tile);color:var(--sun);font-size:27px;line-height:1}
+#mesta{padding-block:44px 52px}
+.places{margin-top:22px;border-top:1px solid var(--line)}
+.places a{display:grid;grid-template-columns:116px 1fr;gap:16px;align-items:center;padding-block:16px;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;position:relative;height:100%}
+.places img{width:116px;height:96px;object-fit:cover}
+.places .num{position:absolute;left:0;top:16px;width:36px;height:36px;font-size:23px}
+.places p{color:var(--soft);font-size:15px;line-height:1.45;margin-top:5px}
+.places a:hover h3{color:var(--tile);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.15em}
+
+.band{background:var(--mist);padding-block:44px}
+.routes{display:grid;gap:34px;margin-top:24px}
+.routes .days{color:var(--brick);font-weight:600;margin-top:4px}
+.routes li a{display:flex;align-items:center;gap:12px;min-height:44px;margin-top:8px;text-decoration:none;color:var(--ink);font-weight:600}
+.routes li a:hover{text-decoration:underline}
+.routes .num{width:34px;height:34px;font-size:22px}
+.routes article>p:last-child{margin-top:14px;font-size:16px}
+.note{margin-top:30px;padding-top:16px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+footer.wrap{padding-block:40px 60px}
+footer.wrap p{margin-top:12px;max-width:640px}
+
+.head{background:var(--tile);color:#fff;padding-block:14px 26px}
+.head .wrap{display:flex;gap:16px;align-items:center}
+.head h1{font-size:clamp(32px,7.5vw,54px);overflow-wrap:break-word}
+.head .num{background:var(--sun);color:var(--deep);width:58px;height:58px;font-size:38px}
+.unesco{color:var(--sun);font-size:15px;line-height:1.4;margin-top:4px}
+figure{margin:0 -20px}
+figure img{width:100%;height:auto;max-height:62vh;object-fit:cover}
+figcaption{padding:8px 20px 0;color:var(--soft);font-size:13px;line-height:1.45}
+figcaption a{color:inherit}
+.story{padding-block:22px 40px}
+audio{display:block;width:100%;height:54px;margin-bottom:20px}
+.story>div>p{font-size:19px;line-height:1.65;max-width:36em}
+.story>div>p+p{margin-top:14px}
+.story .noaudio{background:var(--mist);padding:12px 16px;font-size:16px;line-height:1.5;margin-bottom:18px}
+.go{margin-top:26px}
+.warn{margin-top:14px;padding-left:14px;border-left:3px solid var(--brick);font-size:16px;line-height:1.5}
+.src{margin-top:20px;font-size:14px}
+.pager{display:grid;grid-template-columns:1fr 1.3fr;background:var(--mist)}
+.pager a{display:flex;flex-direction:column;justify-content:center;gap:6px;padding:20px;min-height:88px;text-decoration:none;font-weight:600;line-height:1.3}
+.pager a+a{background:var(--tile);color:#fff}
+.pager a:hover{text-decoration:underline}
+.pager small{font-weight:400;font-size:14px}
+.pager a>span{display:flex;align-items:center;gap:10px}
+.pager a+a .num{background:var(--sun);color:var(--deep);width:32px;height:32px;font-size:21px}
+.lost{padding-block:80px}
+.lost .btn{margin-top:24px}
+
+@media(min-width:760px){
+.hero{grid-template-columns:1fr 390px;align-items:end;column-gap:60px;padding:36px max(20px,calc((100vw - 1080px)/2)) 0}
+.gate{order:2;width:390px}
+.intro{align-self:center;margin:0;padding-bottom:36px}
+.places{display:grid;grid-template-columns:1fr 1fr;column-gap:44px}
+.places a{grid-template-columns:176px 1fr}
+.places img{width:176px;height:132px}
+.routes{grid-template-columns:repeat(3,1fr)}
+.cols{display:grid;grid-template-columns:1.1fr 1fr;gap:44px;padding-block:36px 48px}
+figure{margin:0}
+figcaption{padding-inline:0}
+figure img{max-height:680px}
+.story{padding-block:0}
+.pager{padding-left:max(0px,calc((100vw - 1120px)/2))}
+}
+
+/* Страница редактора и таблички */
+.editor main{padding-block:32px;line-height:1.55}
+.editor main h1{font-size:44px}
+.editor main h2{font-size:28px;margin:34px 0 10px}
+.editor main ol{list-style:decimal}
+.editor main ol,.editor main ul{padding-left:22px;max-width:44em}
+.editor main li+li{margin-top:8px}
+.editor .langs{display:none}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:15px;min-width:760px}
+th,td{border:1px solid var(--line);padding:7px 11px;text-align:center}
+tbody th{text-align:left;font-weight:600}
+.n{background:#fbe9e2;color:var(--brick)}
+.signs{display:flex;flex-wrap:wrap;gap:24px;justify-content:center;padding:24px;background:#dfe7e6}
+.sign{width:148mm;height:209mm;background:#fff;display:flex;flex-direction:column;align-items:center;text-align:center;overflow:hidden;break-inside:avoid;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+.sign header{width:100%;background:var(--tile);color:#fff;display:flex;align-items:center;gap:7mm;padding:7mm 9mm;text-align:left}
+.sign header b{flex:none;font:400 25mm/22mm Forum,serif;color:var(--sun);min-width:20mm;text-align:center}
+.sign h2{font-size:10mm}
+.sign header p{font:400 6.4mm/1.25 Forum,serif;color:var(--sun)}
+.sign header p+p{color:#fff}
+.sign .qr{width:98mm;height:98mm;margin:5mm 0 2mm}
+.sign .none{display:grid;place-items:center;border:1px dashed var(--soft);color:var(--soft);padding:10mm}
+.sign ul{list-style:none;margin:0;padding:0;font-weight:600;font-size:5mm;line-height:1.5}
+.sign footer{margin-top:auto;padding-bottom:7mm;font-size:5.4mm;letter-spacing:.02em}
+@media print{@page{size:A5;margin:0}.noprint,.top{display:none!important}.signs{display:block;padding:0;background:none}.sign+.sign{break-before:page}}

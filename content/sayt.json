@@ -1,0 +1,73 @@
+{
+  "title": {
+    "uz": "Navoiyga sayohat",
+    "kk": "Науаиға саяхат",
+    "ru": "Путешествие в Навои"
+  },
+  "lead": {
+    "uz": "Viloyat maskanlari haqida qisqa audiogid. Tabeladagi raqamni toping yoki QR-kodni skanerlang.",
+    "kk": "Облыстың көрікті жерлері туралы қысқа аудиогид. Тақтайшадағы нөмірді табыңыз немесе QR-кодты сканерлеңіз.",
+    "ru": "Короткий аудиогид по местам области. Найдите номер с таблички или отсканируйте QR-код."
+  },
+  "cover": "/media/foto/01-qosim-shayx.jpg",
+  "routes": [
+    {
+      "name": {
+        "uz": "Karvonlar izidan",
+        "kk": "Керуен ізімен",
+        "ru": "По следам караванов"
+      },
+      "text": {
+        "uz": "Sayohatni Raboti Malik peshtoqidan boshlab, Karmanada yakunlang. Ikki davr ustalarining ravoqlarni qanday bezaganini solishtiring.",
+        "kk": "Сапарды Рабат-и Мәлік қақпасынан бастап, Карманада аяқтаңыз. Екі дәуір шеберлерінің аркаларды қалай безендіргенін салыстырыңыз.",
+        "ru": "Начните у портала Рабат-и-Малика и завершите прогулку в Кармане. Сравните, как мастера двух эпох оформляли входные арки."
+      },
+      "days": 1,
+      "stops": [
+        2,
+        3,
+        1
+      ]
+    },
+    {
+      "name": {
+        "uz": "Nurotadan Aydarko‘lgacha",
+        "kk": "Нұратадан Айдаркөлге дейін",
+        "ru": "От Нураты до Айдаркуля"
+      },
+      "text": {
+        "uz": "Birinchi kuni Chashma majmuasiga boring va Qizilqumda quyosh botishini tomosha qiling. Ertasi tongda ko‘lga yo‘l oling.",
+        "kk": "Бірінші күні Чашма бұлағына барып, Қызылқұмда күннің батуын тамашалаңыз. Келесі күні таңертең көлге жол тартыңыз.",
+        "ru": "В первый день загляните к роднику Чашма и встретьте закат в Кызылкуме. На следующее утро отправляйтесь к озеру."
+      },
+      "days": 2,
+      "stops": [
+        5,
+        6,
+        7
+      ]
+    },
+    {
+      "name": {
+        "uz": "Toshlardagi hikoyalar",
+        "kk": "Тасқа қашалған тарих",
+        "ru": "Истории на камне"
+      },
+      "text": {
+        "uz": "Sarmishsoydagi hayvonlar tasvirini ko‘ring. Yo‘lni Nurotada, Chashma tepasidagi qoyalar etagida davom ettiring.",
+        "kk": "Сармысайдағы жануарлардың бейнелерін тамашалаңыз. Жолды Нұратадағы Чашма үстіндегі жартастардың етегінде жалғастырыңыз.",
+        "ru": "Рассмотрите изображения животных в Сармышсае. Продолжите путь в Нурате у подножия скал над Чашмой."
+      },
+      "days": 1,
+      "stops": [
+        4,
+        5
+      ]
+    }
+  ],
+  "about": {
+    "uz": "Qo‘llanma qozoq tili va adabiyoti kafedrasi uchun tayyorlangan. Audioyozuvlar sun’iy ovozda o‘qilgan.",
+    "kk": "Жолсілтеме қазақ тілі мен әдебиеті кафедрасы үшін дайындалған. Аудиожазбалар жасанды дауыспен оқылған.",
+    "ru": "Путеводитель подготовлен для кафедры казахского языка и литературы. Аудиозаписи прочитаны синтезированным голосом."
+  }
+}

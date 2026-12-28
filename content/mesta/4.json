@@ -1,0 +1,44 @@
+{
+  "number": 4,
+  "published": true,
+  "name": {
+    "uz": "Sarmishsoy",
+    "kk": "Сармысай",
+    "ru": "Сармышсай"
+  },
+  "short": {
+    "uz": "Dara qoyalarida qadimiy ov manzaralari va hayvonlar tasvirlari.",
+    "kk": "Шатқал жартастарындағы көне аңшылық көріністері мен жануарлар бейнесі.",
+    "ru": "Древние сцены охоты и силуэты животных на скалах ущелья."
+  },
+  "text": {
+    "uz": "Sarmishsoy darasidagi qoramtir qoyaga diqqat bilan qarang. Toshga o‘yilgan bunday rasmlar petroglif deb ataladi. Bu yerda tog‘ echkilari, yovvoyi otlar va tuyalar tasvirini uchratish mumkin. Shoxlar va oyoqlarga e’tibor bering. Hayvon qaysi tomonga yuribdi? Tasvirga qo‘l tekkizmay, uni suratga oling.",
+    "kk": "Сармысай шатқалындағы қарақошқыл жартасқа зер салыңыз. Тасқа қашалған мұндай суреттерді петроглифтер деп атайды. Мұнда тауешкілердің, жабайы жылқылар мен түйелердің бейнелері кездеседі. Мүйізі мен аяқтарына қараңыз. Жануар қай жаққа барады? Тасқа қол тигізбей, суретке түсіріп алыңыз.",
+    "ru": "Приглядитесь к тёмной поверхности скалы. Светлые линии складываются в силуэты животных. На камнях ущелья Сармышсай сохранились и целые сцены охоты. Попробуйте найти фигуры людей и проследить, в какую сторону движется стадо."
+  },
+  "audio": {
+    "uz": "/media/audio/04-uz.mp3",
+    "kk": "/media/audio/04-kk.mp3",
+    "ru": "/media/audio/04-ru.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/04-sarmishsoy.jpg",
+    "kind": "foto",
+    "author": "Carpodacus",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Oxes_in_Sarmysh.jpg"
+  },
+  "unesco": false,
+  "map": {
+    "lat": 40.30779,
+    "lng": 65.6206,
+    "approx": false
+  },
+  "source": "https://uzbekistan.travel/ru/o/ushchele-sarmysshaj/",
+  "checked": {
+    "uz": false,
+    "kk": false,
+    "ru": false,
+    "map": false
+  }
+}

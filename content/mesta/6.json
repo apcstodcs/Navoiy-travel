@@ -1,0 +1,44 @@
+{
+  "number": 6,
+  "published": true,
+  "name": {
+    "uz": "Qizilqum",
+    "kk": "Қызылқұм",
+    "ru": "Кызылкум"
+  },
+  "short": {
+    "uz": "Oltin qumtepalar, tuya karvonlari va cho‘l bag‘ridagi yulduzli tunlar.",
+    "kk": "Алтын шағылдар, түйе керуендері және шөл төсіндегі жұлдызды түндер.",
+    "ru": "Золотые дюны, верблюжьи караваны и звёздные ночи в сердце пустыни."
+  },
+  "text": {
+    "uz": "Qizilqum Amudaryo bilan Sirdaryo oralig‘ida joylashgan. Bu cho‘lda qumtepalar bilan birga toshloq joylar ham bor. Quyosh botishiga yaqin qum yuzasiga qarang. Shamol chizgan mayda to‘lqinlarning soyasi uzayadi. Agar o‘tovda tunasangiz, tongda shu joyga qayting. Qumning rangi qanday o‘zgardi?",
+    "kk": "Қызылқұм Әмудария мен Сырдарияның арасында орналасқан. Бұл шөлде шағылдармен қатар тастақты жерлер де кездеседі. Күн батарда құм бетіне қараңыз. Жел салған ұсақ иректердің көлеңкесі ұзарады. Киіз үйде түнесеңіз, таңертең осы жерге қайта келіңіз. Құмның түсі қалай өзгерді?",
+    "ru": "На закате тени дюн становятся длиннее, а песок приобретает медный оттенок. Название Кызылкум означает «красные пески». Среди барханов растёт саксаул. Его длинные корни помогают дереву находить воду в глубине песка."
+  },
+  "audio": {
+    "uz": "/media/audio/06-uz.mp3",
+    "kk": "/media/audio/06-kk.mp3",
+    "ru": "/media/audio/06-ru.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/06-qizilqum.jpg",
+    "kind": "ii",
+    "author": "OpenAI ImageGen",
+    "license": "",
+    "link": ""
+  },
+  "unesco": false,
+  "map": {
+    "lat": 41.06181,
+    "lng": 65.95598,
+    "approx": true
+  },
+  "source": "https://uzbekistan.travel/ru/o/krasnye-peski-pustyni-kyzylkum/",
+  "checked": {
+    "uz": false,
+    "kk": false,
+    "ru": false,
+    "map": false
+  }
+}

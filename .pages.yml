@@ -1,0 +1,161 @@
+# Форма редактирования для сотрудников: https://app.pagescms.org
+# Поля должны совпадать с content/*.json и проверками в build.mjs
+media:
+  - name: foto
+    label: Фотографии
+    input: media/foto
+    output: /media/foto
+    extensions: [jpg, jpeg, png, webp]
+    rename: safe
+    maxsize: 15MB
+  - name: audio
+    label: Записи
+    input: media/audio
+    output: /media/audio
+    extensions: [mp3]
+    rename: safe
+    maxsize: 5MB
+
+content:
+  - name: mesta
+    label: Места
+    type: collection
+    path: content/mesta
+    format: json
+    filename: '{number}.json'
+    subfolders: false
+    operations:
+      rename: false
+      delete: false
+    view:
+      fields: [number, name.ru, published]
+      primary: number
+      sort: [number]
+      default: { sort: number, order: asc }
+    fields:
+      - name: number
+        label: Номер
+        description: "Напечатан на табличке. После создания не менять."
+        type: number
+        required: true
+        options: { min: 1, max: 99 }
+      - name: published
+        label: Показывать на сайте
+        type: boolean
+        default: false
+      - name: name
+        label: Название
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: string, required: true }
+          - { name: kk, label: Қазақша, type: string, required: true }
+          - { name: ru, label: Русский, type: string, required: true }
+      - name: short
+        label: Краткое описание
+        description: "Одно предложение для списка мест."
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: string, required: true }
+          - { name: kk, label: Қазақша, type: string, required: true }
+          - { name: ru, label: Русский, type: string, required: true }
+      - name: text
+        label: Текст экскурсии
+        description: "Изменили текст — замените и запись на этом языке."
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: text, required: true }
+          - { name: kk, label: Қазақша, type: text, required: true }
+          - { name: ru, label: Русский, type: text, required: true }
+      - name: audio
+        label: Записи
+        description: "MP3 до 5 МБ. Если записи нет, сайт покажет текст."
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: file, options: { media: audio } }
+          - { name: kk, label: Қазақша, type: file, options: { media: audio } }
+          - { name: ru, label: Русский, type: file, options: { media: audio } }
+      - name: photo
+        label: Изображение
+        type: object
+        fields:
+          - { name: file, label: Файл, type: image, required: true, options: { media: foto } }
+          - name: kind
+            label: Что это
+            type: select
+            required: true
+            default: foto
+            options:
+              values:
+                - { value: foto, label: Фотография }
+                - { value: risunok, label: Рисунок }
+                - { value: ii, label: Создано искусственным интеллектом }
+          - { name: author, label: Автор, type: string }
+          - { name: license, label: Лицензия, type: string, description: "Например: CC BY-SA 4.0. Для своих снимков оставьте пустым." }
+          - { name: link, label: Ссылка на оригинал, type: string }
+      - { name: unesco, label: Всемирное наследие ЮНЕСКО, type: boolean, default: false }
+      - name: map
+        label: Точка на карте
+        type: object
+        fields:
+          - { name: lat, label: Широта, type: number, required: true, description: "Около 40, например 40.12308" }
+          - { name: lng, label: Долгота, type: number, required: true, description: "Около 65, например 65.14816" }
+          - { name: approx, label: Точка примерная, type: boolean, default: false, description: "Включите для пустыни, озера, ущелья без точного входа." }
+      - { name: source, label: Ссылка на источник сведений, type: string }
+      - name: checked
+        label: Проверено
+        type: object
+        fields:
+          - { name: uz, label: Текст вычитан (O‘zbekcha), type: boolean, default: false }
+          - { name: kk, label: Текст вычитан (Қазақша), type: boolean, default: false }
+          - { name: ru, label: Текст вычитан (Русский), type: boolean, default: false }
+          - { name: map, label: Точка проверена, type: boolean, default: false }
+
+  - name: sayt
+    label: Главная и маршруты
+    type: file
+    path: content/sayt.json
+    format: json
+    fields:
+      - name: title
+        label: Заголовок
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: string, required: true }
+          - { name: kk, label: Қазақша, type: string, required: true }
+          - { name: ru, label: Русский, type: string, required: true }
+      - name: lead
+        label: Подзаголовок
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: text, required: true }
+          - { name: kk, label: Қазақша, type: text, required: true }
+          - { name: ru, label: Русский, type: text, required: true }
+      - { name: cover, label: Обложка, type: image, required: true, options: { media: foto } }
+      - name: routes
+        label: Маршруты
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Название
+            type: object
+            fields:
+              - { name: uz, label: O‘zbekcha, type: string, required: true }
+              - { name: kk, label: Қазақша, type: string, required: true }
+              - { name: ru, label: Русский, type: string, required: true }
+          - name: text
+            label: Описание
+            type: object
+            fields:
+              - { name: uz, label: O‘zbekcha, type: text, required: true }
+              - { name: kk, label: Қазақша, type: text, required: true }
+              - { name: ru, label: Русский, type: text, required: true }
+          - { name: days, label: Дней, type: number, required: true, options: { min: 1, max: 14 } }
+          - { name: stops, label: Номера мест по порядку, type: number, list: true }
+      - name: about
+        label: О проекте
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: text, required: true }
+          - { name: kk, label: Қазақша, type: text, required: true }
+          - { name: ru, label: Русский, type: text, required: true }

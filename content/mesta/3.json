@@ -1,0 +1,44 @@
+{
+  "number": 3,
+  "published": true,
+  "name": {
+    "uz": "Malik sardobasi",
+    "kk": "Мәлік сардобасы",
+    "ru": "Сардоба Малик"
+  },
+  "short": {
+    "uz": "Raboti Malik yaqinidagi gumbazli suv ombori.",
+    "kk": "Рабат-и Мәлік маңындағы күмбезді су қоймасы.",
+    "ru": "Купольное хранилище воды рядом с Рабат-и-Маликом."
+  },
+  "text": {
+    "uz": "Karvonlar suvni qayerdan olgan? Raboti Malik yaqinidagi gumbazga qarang. Bu Malik sardobasi. Uning ostidagi hovuzga Zarafshon daryosidan yerosti kanali orqali suv kelgan. Gumbaz suvni quyoshdan pana qilgan. Bir zum tasavvur qiling, jazirama kunda bu yer yo‘lovchi uchun qanday oromgoh bo‘lgan!",
+    "kk": "Керуендер суды қайдан алған? Рабат-и Мәлік маңындағы күмбезге қараңыз. Бұл — Мәлік сардобасы. Оның астындағы су қоймасына Зарафшан өзенінен жерасты арнасы арқылы су келген. Күмбез суды күннен қорғаған. Аптап ыстықта жол жүріп келген жолаушының осы жерде қалай тыныққанын елестетіп көріңіз.",
+    "ru": "Откуда караваны брали воду? Посмотрите на купол рядом с Рабат-и-Маликом. Под ним устроено хранилище, куда по подземному каналу поступала вода из Зарафшана. Купол укрывал воду от солнца. Представьте, как здесь отдыхали путники после долгой дороги в знойный день."
+  },
+  "audio": {
+    "uz": "/media/audio/03-uz.mp3",
+    "kk": "/media/audio/03-kk.mp3",
+    "ru": ""
+  },
+  "photo": {
+    "file": "/media/foto/03-malik-sardobasi.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel",
+    "license": "",
+    "link": ""
+  },
+  "unesco": true,
+  "map": {
+    "lat": 40.12127,
+    "lng": 65.14695,
+    "approx": false
+  },
+  "source": "https://whc.unesco.org/en/list/1675/",
+  "checked": {
+    "uz": false,
+    "kk": false,
+    "ru": false,
+    "map": true
+  }
+}

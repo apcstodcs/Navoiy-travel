@@ -1,0 +1,14 @@
+{
+  "name": "navoiy-sayt",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "node build.mjs && node serve.mjs"
+  },
+  "dependencies": {
+    "qrcode-generator": "2.0.4",
+    "sharp": "0.35.5"
+  }
+}
