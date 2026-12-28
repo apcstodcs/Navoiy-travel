@@ -80,13 +80,13 @@ const sizes = {}
 const put = (dir, name, ext, buf) => { const f = `${dir}/${name}.${hash(buf)}.${ext}`; write(f, buf); sizes[f] = buf.length; return f }
 const image = async (file, name, w, h) => {
   const { data, info } = await sharp(mediaFile(file)).rotate()
-    .resize(w, h, { fit: h ? 'cover' : 'inside', withoutEnlargement: !h }).webp({ quality: 78 }).toBuffer({ resolveWithObject: true })
+    .resize(w, h, { fit: h ? 'cover' : 'inside', withoutEnlargement: !h }).webp({ quality: 80 }).toBuffer({ resolveWithObject: true })
   return { src: put('img', name, 'webp', data), w: info.width, h: info.height }
 }
 for (const p of places) {
   p.id = String(p.number).padStart(2, '0')
-  p.big = await image(p.photo.file, p.id, 1200)
-  p.thumb = await image(p.photo.file, p.id + 's', 360, 270)
+  p.big = await image(p.photo.file, p.id, 1600)
+  p.thumb = await image(p.photo.file, p.id + 's', 480, 360)
   p.mp3 = {}
   for (const l of LANGS) if (p.audio[l]) p.mp3[l] = put('audio', `${p.id}-${l}`, 'mp3', fs.readFileSync(mediaFile(p.audio[l])))
 }
@@ -139,7 +139,7 @@ ${body}
 `
 }
 const credit = p => {
-  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[p.photo.license]
+  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[p.photo.license]
   const who = p.photo.link ? `<a href="${esc(p.photo.link)}">${esc(p.photo.author)}</a>` : esc(p.photo.author)
   return `${tri(ui[p.photo.kind])}${who ? ': ' + who : ''}${p.photo.license ? `, ${lic ? `<a href="${lic}">${esc(p.photo.license)}</a>` : esc(p.photo.license)}` : ''}`
 }
@@ -154,7 +154,7 @@ pages['index.html'] = page({
 <div class="offline" id="offline" hidden><button type="button" id="save">${tri(ui.save)} <span id="size"></span></button>
 <p id="state" role="status">${tri(ui.saveHint)}</p></div></div></section>
 <section class="wrap" id="mesta"><h2>${tri(ui.places)}</h2>
-<ol class="places">${places.map(p => `<li><a href="${p.id}/"><img src="${p.thumb.src}" width="360" height="270" alt="" loading="lazy"><b class="num">${p.number}</b><div><h3>${tri(p.name)}</h3><p>${tri(p.short)}</p></div></a></li>`).join('\n')}</ol></section>
+<ol class="places">${places.map(p => `<li><a href="${p.id}/"><img src="${p.thumb.src}" width="480" height="360" alt="" loading="lazy"><b class="num">${p.number}</b><div><h3>${tri(p.name)}</h3><p>${tri(p.short)}</p></div></a></li>`).join('\n')}</ol></section>
 ${routes.length ? `<section class="band"><div class="wrap"><h2>${tri(ui.routes)}</h2><div class="routes">${routes.map(r => `<article><h3>${tri(r.name)}</h3><p class="days">${tri(days(r.days))}</p>
 <ol>${r.stops.map(n => { const p = byNumber.get(n); return `<li><a href="${p.id}/"><b class="num">${n}</b>${tri(p.name)}</a></li>` }).join('')}</ol><p>${tri(r.text)}</p></article>`).join('\n')}</div>
 <p class="note">${tri(ui.routeNote)}</p></div></section>` : ''}
