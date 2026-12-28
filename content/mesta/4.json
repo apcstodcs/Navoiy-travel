@@ -26,8 +26,161 @@
     "kind": "foto",
     "author": "Relisa Granovskaya",
     "license": "CC BY-SA 4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_071.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_071.jpg",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Bizning suratda u o‘ngga ketyapti, shoxiga qarasangiz, buqaga o‘xshaydi. U bu yerda yolg‘iz emas.",
+    "kk": "Біздің суретте ол оңға қарай барады, мүйізіне қарасаңыз, бұқаға ұқсайды. Ол мұнда жалғыз емес.",
+    "ru": "На нашем снимке он идёт вправо, а по рогам похож на быка. И он здесь далеко не один."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Tosh galereya",
+        "kk": "Тас галерея",
+        "ru": "Каменная галерея"
+      },
+      "photo": {
+        "file": "/media/foto/04-2-galereya.jpg",
+        "caption": {
+          "uz": "Bitta toshdagi bir necha tasvir.",
+          "kk": "Бір тастағы бірнеше бейне.",
+          "ru": "Несколько рисунков на одном камне."
+        },
+        "kind": "foto",
+        "author": "Relisa Granovskaya",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_003.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Dara olti kilometrcha cho‘zilgan, uning qoyalarida o‘n mingdan ortiq rasm bor deyishadi. Ehtiyotkorroq hisoblarda to‘rt mingdan ortiq. Ko‘pincha bitta toshda bir necha tasvir uchraydi. Bu yerda tanasi ichiga chiziqlar tortilgan katta hayvonni va dumi gajak jonivorni toping.",
+        "kk": "Шатқал алты километрдей созылып жатыр, оның жартастарында он мыңнан астам сурет бар деседі. Абайлап жасалған есептерде төрт мыңнан астам. Көбіне бір тастың бетінде бірнеше бейне кездеседі. Мұнда денесінің іші сызықтармен толтырылған үлкен жануарды және құйрығы шиыршықталған аңды табыңыз.",
+        "ru": "Ущелье тянется примерно на шесть километров, и на его скалах, как считают, больше десяти тысяч рисунков. По более осторожным подсчётам, их больше четырёх тысяч. Часто на одном камне теснятся сразу несколько. Найдите здесь большого зверя с линиями внутри тела и зверька с хвостом колечком."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bo‘yoqsiz rasm",
+        "kk": "Бояусыз сурет",
+        "ru": "Рисунок без краски"
+      },
+      "photo": {
+        "file": "/media/foto/04-3-echki.jpg",
+        "caption": {
+          "uz": "Shoxi halqadek egilgan echki.",
+          "kk": "Мүйізі шеңбердей иілген ешкі.",
+          "ru": "Козёл с рогами, загнутыми в кольцо."
+        },
+        "kind": "foto",
+        "author": "Relisa Granovskaya",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_079.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Bu echki chizilmagan, balki urib o‘yilgan. Usta toshga asbob bilan qayta-qayta urgan va qoramtir po‘stloqni ko‘chirgan. Bunday po‘stloqni «sahro qorayishi» deyishadi, u toshda juda sekin paydo bo‘ladi. Vaqt o‘tgan sari rasmning o‘zi ham qorayadi. Shuning uchun rasm qancha to‘q bo‘lsa, odatda shuncha qadimiy bo‘ladi.",
+        "kk": "Бұл ешкі сызылмаған, ұрып қашалған. Шебер тасты құралмен қайта-қайта ұрып, қара қабығын түсірген. Мұндай қабықты «шөл күйігі» деп атайды, ол таста өте баяу пайда болады. Уақыт өте келе суреттің өзі де қараяды. Сондықтан сурет неғұрлым қара болса, әдетте соғұрлым көне болады.",
+        "ru": "Этого козла не рисовали, а выбивали. Мастер раз за разом бил по камню орудием и сбивал тёмную корку. Её называют пустынным загаром, и появляется она на камне очень медленно. Со временем темнеет и сам рисунок. Поэтому чем он темнее, тем обычно старше."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘qolib ketgan buqalar",
+        "kk": "Жойылып кеткен бұқалар",
+        "ru": "Быки, которых больше нет"
+      },
+      "text": {
+        "uz": "Yoshni aniqlashga hayvonlar ham yordam beradi. Eng qadimgi rasmlarda ko‘pincha turlar, ya’ni yirik yovvoyi buqalar tasvirlangan. Olimlarning fikricha, ular bu yerlarda uch ming yilcha oldin yo‘qolgan. Demak, ularni tirik ko‘rgan odam bundan ham oldin yashagan. Rasmlarning ko‘pi bronza davriga oid, ammo aniq yoshini laboratoriyada hali hech kim o‘lchamagan.",
+        "kk": "Жасын анықтауға жануарлар да көмектеседі. Ең көне суреттерде көбіне турлар, яғни ірі жабайы бұқалар бейнеленген. Ғалымдардың пікірінше, олар бұл өңірде үш мың жылдай бұрын жойылған. Демек, оларды тірі көрген адам одан да бұрын өмір сүрген. Суреттердің көбі қола дәуіріне жатады, бірақ нақты жасын зертханада әлі ешкім өлшемеген.",
+        "ru": "Узнать возраст помогают и сами звери. На самых древних рисунках часто изображены туры, крупные дикие быки. Учёные полагают, что в этих краях они исчезли около трёх тысяч лет назад. Значит, тот, кто видел их живыми, жил ещё раньше. Большинство рисунков относят к бронзовому веку, но точный возраст в лаборатории пока никто не измерял."
+      }
+    },
+    {
+      "title": {
+        "uz": "Hayvon ustidagi odam",
+        "kk": "Жануар үстіндегі адам",
+        "ru": "Человек над зверем"
+      },
+      "photo": {
+        "file": "/media/foto/04-4-odam.jpg",
+        "caption": {
+          "uz": "Odam va yirik hayvon tasviri.",
+          "kk": "Адам мен ірі жануар бейнесі.",
+          "ru": "Фигура человека и крупный зверь."
+        },
+        "kind": "foto",
+        "author": "Relisa Granovskaya",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_015.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Odamlar ham o‘zini tasvirlagan. Yuqoridagi kichkina odamga qarang: boshida shoxga o‘xshash narsa bor, o‘zi esa go‘yo ulkan hayvonning belida turibdi. Daradagi g‘alati qiyofalar haqida mahalliy rivoyatlarda ular osmondan tushgan deyiladi. Tadqiqotchilar esa ularda ko‘proq marosim niqoblari va liboslarini ko‘radi.",
+        "kk": "Адамдар өздерін де бейнелеген. Жоғарыдағы кішкентай адамға қараңыз: басында мүйізге ұқсас бірдеңе бар, өзі алып жануардың арқасында тұрғандай. Шатқалдағы оғаш бейнелер туралы жергілікті аңыздарда олар көктен түскен делінеді. Ал зерттеушілер оларды көбіне ғұрыптық бетперде мен киім деп санайды.",
+        "ru": "Люди изображали и самих себя. Посмотрите на маленького человека вверху: на голове у него что-то вроде рогов, а сам он будто стоит на спине огромного зверя. О странных фигурах ущелья местные легенды говорят, что они спустились с неба. Исследователи же видят в них скорее ритуальные маски и наряды."
+      }
+    },
+    {
+      "title": {
+        "uz": "Dog‘li yirtqich",
+        "kk": "Теңбіл жыртқыш",
+        "ru": "Пятнистый хищник"
+      },
+      "photo": {
+        "file": "/media/foto/04-5-ov.jpg",
+        "caption": {
+          "uz": "Echkilar va boshqa hayvonlar tasvirlangan qoya.",
+          "kk": "Ешкілер мен басқа жануарлар бейнеленген жартас.",
+          "ru": "Скала с козлами и другими зверями."
+        },
+        "kind": "foto",
+        "author": "Relisa Granovskaya",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:2023.03.20_Sarmishsay_144.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Bu qoyada bir gala hayvon bor. Echkilar orasidan tanasi xol-xol bo‘lganini toping. Balki bu qoplon yoki gepard: Sarmishsoyda ular ham tasvirlangan. Bunday sahnalar nega kerak bo‘lganini aniq bilmaymiz. Ba’zilar ov oldidagi sehr deydi, boshqalar urug‘ belgisi yoki yoshlar uchun saboq deb hisoblaydi.",
+        "kk": "Бұл жартаста бір топ жануар бар. Ешкілердің арасынан денесі теңбіл аңды табыңыз. Бәлкім, бұл қабылан немесе гепард: Сармысайда олар да бейнеленген. Мұндай көріністердің не үшін керек болғанын нақты білмейміз. Біреулер аң аулар алдындағы сиқыр дейді, енді біреулер ру белгісі немесе жастарға арналған сабақ деп санайды.",
+        "ru": "На этой скале собралась целая толпа зверей. Найдите среди козлов того, у кого тело в пятнах. Возможно, это леопард или гепард: в Сармышсае изображали и их. Зачем нужны были такие сцены, точно неизвестно. Одни говорят о магии перед охотой, другие о знаках рода или уроках для молодых."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ming yillar davomida",
+        "kk": "Мыңдаған жыл бойы",
+        "ru": "Тысячи лет подряд"
+      },
+      "text": {
+        "uz": "Keyinroq qoyalarda kamonli otliqlar, o‘rta asrlarda esa arabcha yozuvlar paydo bo‘ldi. Odamlar bu yerda shunchaki to‘xtab o‘tmagan: atrofda ikki yuzdan ortiq qadimiy joy, jumladan qo‘rg‘onlar va chaqmoqtosh ustaxonalari topilgan. Bugun darada 650 ga yaqin o‘simlik turi o‘sadi, u ayniqsa bahorda go‘zal. Oyog‘ingiz ostiga qarab yuring: bu yerda O‘rta Osiyo kobrasi yashaydi.",
+        "kk": "Кейінірек жартастарда садақты салт аттылар, ал орта ғасырларда арабша жазулар пайда болды. Адамдар мұнда жай ғана аялдамаған: айналадан екі жүзден астам көне орын, соның ішінде қорғандар мен шақпақтас шеберханалары табылған. Бүгінде шатқалда 650-ге жуық өсімдік түрі өседі, ол әсіресе көктемде әдемі. Аяғыңыздың астына қарап жүріңіз: мұнда Орта Азия кобрасы мекендейді.",
+        "ru": "Позже на скалах появились всадники с луками, а в Средние века и арабские надписи. Люди здесь не просто проходили мимо: вокруг нашли больше двухсот древних мест, среди них курганы и мастерские по обработке кремня. Сегодня в ущелье растёт около 650 видов растений, и особенно красиво тут весной. Смотрите под ноги: здесь водится среднеазиатская кобра."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bugun",
+        "kk": "Бүгін",
+        "ru": "Сегодня"
+      },
+      "text": {
+        "uz": "Sarmishsoy muzey-qo‘riqxona hisoblanadi va YUNESKOning dastlabki ro‘yxatiga kiritilgan. Rasmlarga yomg‘ir va shamol ham zarar yetkazadi, ammo eng xunuk izlarni mehmonlar qoldirgan: qadimiy hayvonlar yoniga o‘z ismini o‘yib ketganlar bor. Siz esa faqat suratini olib keting. Keyingi bekat Nurota: u yerda tosh emas, suv hikoya qiladi.",
+        "kk": "Сармысай музей-қорық саналады және ЮНЕСКО-ның алдын ала тізіміне енгізілген. Суреттерге жаңбыр мен жел де зиян келтіреді, бірақ ең ұсқынсыз іздерді қонақтар қалдырған: көне жануарлардың жанына өз есімін қашап кеткендер бар. Ал сіз тек фотосуретін алып кетіңіз. Келесі аялдама — Нұрата: онда тас емес, су сыр шертеді.",
+        "ru": "Сармышсай считается музеем-заповедником и входит в предварительный список ЮНЕСКО. Рисункам вредят дождь и ветер, но самые некрасивые следы оставили гости: кто-то выцарапал своё имя рядом с древними зверями. А вы увезите отсюда только фотографию. Следующая остановка Нурата: там рассказывать будет уже не камень, а вода."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://whc.unesco.org/fr/listesindicatives/6784",
+    "https://jsbs.uoz.ac.ir/article_245278.html",
+    "https://aigine.kg/wp-content/uploads/2026/01/Sarmyshsai_Firuza-Salimova.pdf",
+    "https://www.advantour.com/rus/uzbekistan/sarmish-say.htm",
+    "https://yuz.uz/ru/news/prirodnaya-zagadka-vozrastom-v-tsyachu-let",
+    "https://uza.uz/ru/posts/ushchele-sarmyshsay-raskhishchaetsya-ischeznut-naskalnye-ris-08-10-2019",
+    "https://en.wikipedia.org/wiki/Sarmishsay"
+  ],
   "unesco": false,
   "map": {
     "lat": 40.30779,
