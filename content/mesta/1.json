@@ -21,6 +21,33 @@
     "kk": "/media/audio/01-kk.mp3",
     "ru": "/media/audio/01-ru.mp3"
   },
+  "facts": [
+    {
+      "uz": "Abdullaxon II Qosim Shayxni o‘ziga pir deb bilgan. 1558-yilda u shayx uchun xonaqoh qurdirgan. Bu yerda shogirdlar ta’lim olgan va ibodat qilgan.",
+      "kk": "II Абдолла хан Қасым шейхті өзінің пірі санаған. 1558 жылы ол шейхке арнап ханака салдырған. Мұнда шәкірттер білім алып, құлшылық еткен.",
+      "ru": "Абдулла-хан II считал Касым-Шейха своим духовным наставником. В 1558 году он построил для шейха ханаку. Здесь ученики учились и молились."
+    },
+    {
+      "uz": "Gumbaz ikki qavatli. Ichkaridan pastki gumbaz, tashqaridan esa minoraga o‘xshash baland asosdagi ustki gumbaz ko‘rinadi. Ular orasidagi havo issiqni ham, sovuqni ham yumshatadi.",
+      "kk": "Күмбез екі қабатты. Іштен төменгі күмбез, ал сырттан мұнараға ұқсас биік негіздегі жоғарғы күмбез көрінеді. Олардың арасындағы ауа ыстықты да, суықты да жұмсартады.",
+      "ru": "Купол двойной. Изнутри виден нижний, а снаружи — верхний, на высоком основании, похожем на минарет. Воздух между ними смягчает и жару, и холод."
+    },
+    {
+      "uz": "Bu yerda Buxoro amiri Abdulahadxon dafn etilgan. U 1894-yildan amirlikni Buxorodan emas, Karmanadan turib boshqargan. Daxmani 1910–1911-yillarda uning o‘g‘li, so‘nggi amir Olimxon qurdirgan.",
+      "kk": "Мұнда Бұхара әмірі Абдулахад хан жерленген. Ол 1894 жылдан бастап әмірлікті Бұхарадан емес, Карманадан басқарған. Кесенені 1910–1911 жылдары оның ұлы, соңғы әмір Әлім хан салдырған.",
+      "ru": "Здесь похоронен бухарский эмир Абдулахад-хан. С 1894 года он правил эмиратом не из Бухары, а из Карманы. Усыпальницу в 1910–1911 годах построил его сын Алим-хан, последний эмир."
+    },
+    {
+      "uz": "1887-yilda majmuani fransuz astronomi Emar de la Bom Plyuvinel suratga olgan. O‘sha suratda gumbazda feruza koshinlar yo‘q. Uni hozirgi ko‘rinish bilan solishtiring.",
+      "kk": "1887 жылы кешенді француз астрономы Эмар де ла Бом Плювинель суретке түсірген. Сол суретте күмбезде көгілдір тақташалар жоқ. Оны қазіргі көрініспен салыстырыңыз.",
+      "ru": "В 1887 году комплекс снял французский астроном Эмар де ла Бом Плювинель. На том снимке на куполе нет бирюзовых изразцов. Сравните с тем, что видите сейчас."
+    }
+  ],
+  "factSources": [
+    "https://yuz.uz/uz/news/er-osti-kozasi-yoxud-yunesko-royxatidagi-5-yodgorlik",
+    "https://kun.uz/07733502",
+    "https://en.wikipedia.org/wiki/Qosim_Sheikh_Complex"
+  ],
   "photo": {
     "file": "/media/foto/01-qosim-shayx.jpg",
     "kind": "foto",
@@ -28,6 +55,44 @@
     "license": "CC BY-SA 4.0",
     "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8._%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg"
   },
+  "gallery": [
+    {
+      "file": "/media/foto/01-2-usypalnitsa.jpg",
+      "caption": {
+        "uz": "G‘arb tomondan ko‘rinish. O‘ngdagi devor ortida amir daxmasi.",
+        "kk": "Батыс жақтан көрініс. Оң жақтағы қабырғаның ар жағында әмір кесенесі тұр.",
+        "ru": "Вид с запада. Справа за стеной — усыпальница эмира."
+      },
+      "kind": "foto",
+      "author": "Kraftabbas",
+      "license": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8.%D0%A5%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg"
+    },
+    {
+      "file": "/media/foto/01-3-1887.jpg",
+      "caption": {
+        "uz": "Majmua 1887-yilda.",
+        "kk": "Кешен 1887 жылы.",
+        "ru": "Комплекс в 1887 году."
+      },
+      "kind": "foto",
+      "author": "Aymar de la Baume Pluvinel",
+      "license": "Public domain",
+      "link": "https://commons.wikimedia.org/wiki/File:Qosim_Shayx_xonaqohi_1887.jpg"
+    },
+    {
+      "file": "/media/foto/01-4-koshin.jpg",
+      "caption": {
+        "uz": "Devordagi koshinlar. Yaqin borib, yuqoriga qarang.",
+        "kk": "Қабырғадағы өрнекті тақташалар. Жақын барып, жоғары қараңыз.",
+        "ru": "Изразцы на стене. Подойдите ближе и посмотрите вверх."
+      },
+      "kind": "foto",
+      "author": "Jamshid Nurkulov",
+      "license": "CC BY-SA 4.0",
+      "link": "https://commons.wikimedia.org/wiki/File:Qosim_Sheikh_complex_37.jpg"
+    }
+  ],
   "unesco": true,
   "map": {
     "lat": 40.13331,
