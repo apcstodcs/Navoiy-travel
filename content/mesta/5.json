@@ -111,6 +111,18 @@
     },
     {
       "title": {
+        "uz": "Mo‘jizaviy suv haqidagi rivoyatlar",
+        "kk": "Кереметті су туралы аңыздар",
+        "ru": "Легенды о чудесной воде"
+      },
+      "text": {
+        "uz": "Butun shaharni suv bilan ta’minlaydigan buloq haqida rivoyatlar to‘qilishi tabiiy. Mahalliy aholi orasida bu suv ko‘p dardlarga davo bo‘ladi, uni qaynatmasdan ichsa ham bo‘ladi, chunki tarkibidagi kumush suvni o‘zi tozalaydi, degan gaplar yuradi. Bular faqat rivoyat, tibbiy maslahat emas. Ularni ertakdek tinglang, kasal bo‘lsangiz shifokorga boring, ichish uchun esa qaynatilgan yoki idishdagi suvni oling.",
+        "kk": "Бүкіл қаланы сумен қамтитын бұлақ туралы аңыздардың тууы заңды. Жергілікті халық арасында бұл су көп дертке шипа, оны қайнатпай ішуге де болады, өйткені құрамындағы күміс суды өзі тазартады деген әңгіме бар. Бұлар — тек аңыз, медициналық кеңес емес. Оларды ертегідей тыңдаңыз, ауырсаңыз дәрігерге барыңыз, ал ішуге қайнатылған немесе бөтелкедегі суды алыңыз.",
+        "ru": "О роднике, который поит целый город, не могли не сложить легенд. Местные жители рассказывают, что его вода исцеляет от многих болезней и что её можно пить без кипячения: серебро, мол, само её очищает. Но это только предания, а не медицинский совет. Слушайте их как сказку, с болезнью идите к врачу, а для питья берите кипячёную или бутилированную воду."
+      }
+    },
+    {
+      "title": {
         "uz": "Qirq ustun",
         "kk": "Қырық баған",
         "ru": "Сорок колонн"
