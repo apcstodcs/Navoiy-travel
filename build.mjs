@@ -48,17 +48,21 @@ const places = fs.readdirSync(path.join(ROOT, 'content/mesta')).filter(f => f.en
   if (!['foto', 'risunok', 'ii'].includes(p.photo?.kind)) fail(`${at}: не указано, что на изображении (фото, рисунок, ИИ)`)
   if (p.photo?.kind === 'foto' && !p.photo.author?.trim()) fail(`${at}: укажите автора фотографии`)
   if (!isLink(p.photo?.link) || !isLink(p.source)) fail(`${at}: ссылка должна начинаться с https://`)
-  p.facts ??= []; p.factSources ??= []; p.gallery ??= []
-  p.facts.forEach((f, i) => { for (const l of LANGS) if (!f?.[l]?.trim()) fail(`${at}: не заполнен факт ${i + 1} (${ui.langs[l]})`) })
-  if (p.facts.length && !p.factSources.length) fail(`${at}: укажите хотя бы один источник фактов`)
-  for (const u of p.factSources) if (!u || !isLink(u)) fail(`${at}: источник фактов должен начинаться с https://`)
-  p.gallery.forEach((g, i) => {
-    const n = `${at}, дополнительное фото ${i + 1}`
-    if (!hasFile(g.file)) fail(`${n}: не найден файл ${g.file ?? ''}`)
+  p.chapters ??= []; p.chapterSources ??= []
+  if (p.chapters.length) {
+    for (const l of LANGS) if (!p.bridge?.[l]?.trim()) fail(`${at}: не заполнен переход к продолжению (${ui.langs[l]})`)
+    if (!p.chapterSources.length) fail(`${at}: укажите хотя бы один источник для продолжения`)
+  }
+  for (const u of p.chapterSources) if (!u || !isLink(u)) fail(`${at}: источник должен начинаться с https://`)
+  p.chapters.forEach((c, i) => {
+    const n = `${at}, глава ${i + 1}`, g = c.photo?.file ? c.photo : (c.photo = null)
+    for (const l of LANGS) if (!c.title?.[l]?.trim() || !c.text?.[l]?.trim()) fail(`${n}: заполните заголовок и текст (${ui.langs[l]})`)
+    if (!g) return
+    if (!hasFile(g.file)) fail(`${n}: не найден файл ${g.file}`)
     if (!['foto', 'risunok', 'ii'].includes(g.kind)) fail(`${n}: не указано, что на изображении (фото, рисунок, ИИ)`)
-    if (g.kind === 'foto' && !g.author?.trim()) fail(`${n}: укажите автора`)
+    if (g.kind === 'foto' && !g.author?.trim()) fail(`${n}: укажите автора фотографии`)
     if (!isLink(g.link)) fail(`${n}: ссылка должна начинаться с https://`)
-    for (const l of LANGS) if (!g.caption?.[l]?.trim()) fail(`${n}: нет подписи (${ui.langs[l]})`)
+    for (const l of LANGS) if (!g.caption?.[l]?.trim()) fail(`${n}: нет подписи к фото (${ui.langs[l]})`)
   })
   const { lat, lng } = p.map ?? {}
   // Границы с запасом вокруг Навоийской области ловят перепутанные широту и долготу
@@ -97,9 +101,15 @@ const image = async (file, name, w, h) => {
 }
 for (const p of places) {
   p.id = String(p.number).padStart(2, '0')
-  p.big = await image(p.photo.file, p.id, 1600)
+  p.big = await image(p.photo.file, p.id, 2000)
   p.thumb = await image(p.photo.file, p.id + 's', 480, 360)
-  for (const [i, g] of p.gallery.entries()) g.img = await image(g.file, `${p.id}-${i + 2}`, 1200)
+  // Глава с фотографией начинает новый разворот, главы без фотографии продолжают предыдущий
+  p.spreads = []
+  for (const c of p.chapters) {
+    if (c.photo) c.photo.img = await image(c.photo.file, `${p.id}-${p.spreads.length + 2}`, 2000)
+    if (c.photo || !p.spreads.length) p.spreads.push({ photo: c.photo, items: [] })
+    p.spreads.at(-1).items.push(c)
+  }
   p.mp3 = {}
   for (const l of LANGS) if (p.audio[l]) p.mp3[l] = put('audio', `${p.id}-${l}`, 'mp3', fs.readFileSync(mediaFile(p.audio[l])))
 }
@@ -154,10 +164,13 @@ ${body}
 const credit = ph => {
   const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[ph.license]
   const who = ph.link ? `<a href="${esc(ph.link)}">${esc(ph.author)}</a>` : esc(ph.author)
-  return `${tri(ui[ph.kind])}${who ? ': ' + who : ''}${ph.license ? `, ${lic ? `<a href="${lic}">${esc(ph.license)}</a>` : esc(ph.license)}` : ''}`
+  return `${tri(ui[ph.kind])}${who ? ': ' + who : ''}${ph.license ? `, ${lic ? `<a href="${lic}">${esc(ph.license)}</a>` : esc(ph.license)}` : ''}${ph.edited ? ', ' + tri(ui.edited) : ''}`
 }
 
 const host = u => esc(new URL(u).hostname.replace(/^(www|en)\./, ''))
+
+const paraList = t => tidy(t).split(/\n+/).map(x => `<p>${x}</p>`).join('\n')
+const paras = o => LANGS.map(l => `<div lang="${l}" data-t>${paraList(o[l])}</div>`).join('\n')
 
 const pages = {}
 pages['index.html'] = page({
@@ -179,18 +192,18 @@ ${routes.length ? `<section class="band"><div class="wrap"><h2>${tri(ui.routes)}
 places.forEach((p, i) => {
   const next = places[(i + 1) % places.length]
   const mapUrl = `https://www.google.com/maps/search/?api=1&query=${p.map.lat},${p.map.lng}`
+  const links = [p.source, ...p.chapterSources].filter(Boolean)
+  const end = `<p class="go"><a class="btn" href="${mapUrl}">${tri(ui.map)}</a></p>${p.map.approx ? `<p class="warn">${tri(ui.approx)}</p>` : ''}
+${links.length ? `<p class="src">${tri(links.length > 1 ? ui.sources : ui.source)}: ${links.map(u => `<a href="${esc(u)}">${host(u)}</a>`).join(', ')}</p>` : ''}`
   pages[`${p.id}/index.html`] = page({
     depth: 1, title: Object.fromEntries(LANGS.map(l => [l, `${p.name[l]} | Navoiy Travel`])), desc: p.short, cls: 'place', canonical: p.id + '/', og: p.big.src,
     body: `<main>
 <div class="head"><div class="wrap"><b class="num">${p.number}</b><div><h1>${tri(p.name)}</h1>${p.unesco ? `<p class="unesco">${tri(ui.unesco)}</p>` : ''}</div></div></div>
 <div class="wrap cols"><figure><img src="../${p.big.src}" width="${p.big.w}" height="${p.big.h}" alt=""><figcaption>${credit(p.photo)}</figcaption></figure>
 <div class="story">${LANGS.map(l => `<div lang="${l}" data-t>${p.mp3[l] ? `<audio controls preload="none" src="../${p.mp3[l]}" aria-label="${tidy(p.name[l])}"></audio><p class="noaudio" hidden>${tidy(ui.audioOffline[l])}</p>` : `<p class="noaudio">${tidy(ui.noAudio[l])}</p>`}
-${tidy(p.text[l]).split(/\n+/).map(t => `<p>${t}</p>`).join('\n')}</div>`).join('\n')}
-<p class="go"><a class="btn" href="${mapUrl}">${tri(ui.map)}</a></p>${p.map.approx ? `<p class="warn">${tri(ui.approx)}</p>` : ''}
-${p.source ? `<p class="src"><a href="${esc(p.source)}">${tri(ui.source)}: ${host(p.source)}</a></p>` : ''}</div></div>
-${p.facts.length ? `<section class="band"><div class="wrap"><h2>${tri(ui.facts)}</h2><ul class="facts">${p.facts.map(f => `<li>${tri(f)}</li>`).join('\n')}</ul>
-<p class="src">${tri(ui.sources)}: ${p.factSources.map(u => `<a href="${esc(u)}">${host(u)}</a>`).join(', ')}</p></div></section>` : ''}
-${p.gallery.length ? `<section class="wrap gallery"><h2>${tri(ui.gallery)}</h2><div>${p.gallery.map(g => `<figure><img src="../${g.img.src}" width="${g.img.w}" height="${g.img.h}" alt="" loading="lazy"><figcaption><b>${tri(g.caption)}</b>${credit(g)}</figcaption></figure>`).join('\n')}</div></section>` : ''}
+${paraList(p.text[l])}</div>`).join('\n')}${p.chapters.length ? paras(p.bridge) : end}</div></div>
+${p.spreads.map(s => `<div class="wrap cols part">${s.photo ? `<figure><img src="../${s.photo.img.src}" width="${s.photo.img.w}" height="${s.photo.img.h}" alt="" loading="lazy"><figcaption><b>${tri(s.photo.caption)}</b>${credit(s.photo)}</figcaption></figure>` : '<div></div>'}
+<div class="story">${s.items.map(c => `<h2>${tri(c.title)}</h2>${paras(c.text)}`).join('\n')}${s === p.spreads.at(-1) ? end : ''}</div></div>`).join('\n')}
 </main>
 <nav class="pager"><a href="../#mesta">${tri(ui.all)}</a>${places.length > 1 ? `<a href="../${next.id}/"><small>${tri(ui.next)}</small><span><b class="num">${next.number}</b>${tri(next.name)}</span></a>` : ''}</nav>`
   })
@@ -222,7 +235,7 @@ ${places.map(p => `<tr><th>${p.number}. ${tidy(p.name.ru)}</th>${LANGS.map(l => 
 for (const [f, h] of Object.entries(pages)) write(f, h)
 
 // ---------- 4. Офлайн, служебные файлы ----------
-const media = { all: places.flatMap(p => [p.big.src, ...p.gallery.map(g => g.img.src)]), ...Object.fromEntries(LANGS.map(l => [l, places.map(p => p.mp3[l]).filter(Boolean)])) }
+const media = { all: places.flatMap(p => [p.big.src, ...p.spreads.filter(s => s.photo).map(s => s.photo.img.src)]), ...Object.fromEntries(LANGS.map(l => [l, places.map(p => p.mp3[l]).filter(Boolean)])) }
 const bytes = Object.fromEntries(LANGS.map(l => [l, [...media.all, ...media[l]].reduce((s, f) => s + sizes[f], 0)]))
 write('media.json', JSON.stringify({ files: media, bytes }))
 const shell = ['./', ...places.map(p => p.id + '/'), 'media.json', 'manifest.webmanifest', 'icon.svg', css, langJs, appJs, cover.src, ...places.map(p => p.thumb.src), ...fonts.map(f => 'fonts/' + f)]

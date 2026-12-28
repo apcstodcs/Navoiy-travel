@@ -21,77 +21,162 @@
     "kk": "/media/audio/01-kk.mp3",
     "ru": "/media/audio/01-ru.mp3"
   },
-  "facts": [
-    {
-      "uz": "Abdullaxon II Qosim Shayxni o‘ziga pir deb bilgan. 1558-yilda u shayx uchun xonaqoh qurdirgan. Bu yerda shogirdlar ta’lim olgan va ibodat qilgan.",
-      "kk": "II Абдолла хан Қасым шейхті өзінің пірі санаған. 1558 жылы ол шейхке арнап ханака салдырған. Мұнда шәкірттер білім алып, құлшылық еткен.",
-      "ru": "Абдулла-хан II считал Касым-Шейха своим духовным наставником. В 1558 году он построил для шейха ханаку. Здесь ученики учились и молились."
-    },
-    {
-      "uz": "Gumbaz ikki qavatli. Ichkaridan pastki gumbaz, tashqaridan esa minoraga o‘xshash baland asosdagi ustki gumbaz ko‘rinadi. Ular orasidagi havo issiqni ham, sovuqni ham yumshatadi.",
-      "kk": "Күмбез екі қабатты. Іштен төменгі күмбез, ал сырттан мұнараға ұқсас биік негіздегі жоғарғы күмбез көрінеді. Олардың арасындағы ауа ыстықты да, суықты да жұмсартады.",
-      "ru": "Купол двойной. Изнутри виден нижний, а снаружи — верхний, на высоком основании, похожем на минарет. Воздух между ними смягчает и жару, и холод."
-    },
-    {
-      "uz": "Bu yerda Buxoro amiri Abdulahadxon dafn etilgan. U 1894-yildan amirlikni Buxorodan emas, Karmanadan turib boshqargan. Daxmani 1910–1911-yillarda uning o‘g‘li, so‘nggi amir Olimxon qurdirgan.",
-      "kk": "Мұнда Бұхара әмірі Абдулахад хан жерленген. Ол 1894 жылдан бастап әмірлікті Бұхарадан емес, Карманадан басқарған. Кесенені 1910–1911 жылдары оның ұлы, соңғы әмір Әлім хан салдырған.",
-      "ru": "Здесь похоронен бухарский эмир Абдулахад-хан. С 1894 года он правил эмиратом не из Бухары, а из Карманы. Усыпальницу в 1910–1911 годах построил его сын Алим-хан, последний эмир."
-    },
-    {
-      "uz": "1887-yilda majmuani fransuz astronomi Emar de la Bom Plyuvinel suratga olgan. O‘sha suratda gumbazda feruza koshinlar yo‘q. Uni hozirgi ko‘rinish bilan solishtiring.",
-      "kk": "1887 жылы кешенді француз астрономы Эмар де ла Бом Плювинель суретке түсірген. Сол суретте күмбезде көгілдір тақташалар жоқ. Оны қазіргі көрініспен салыстырыңыз.",
-      "ru": "В 1887 году комплекс снял французский астроном Эмар де ла Бом Плювинель. На том снимке на куполе нет бирюзовых изразцов. Сравните с тем, что видите сейчас."
-    }
-  ],
-  "factSources": [
-    "https://yuz.uz/uz/news/er-osti-kozasi-yoxud-yunesko-royxatidagi-5-yodgorlik",
-    "https://kun.uz/07733502",
-    "https://en.wikipedia.org/wiki/Qosim_Sheikh_Complex"
-  ],
   "photo": {
     "file": "/media/foto/01-qosim-shayx.jpg",
     "kind": "foto",
     "author": "Kraftabbas",
     "license": "CC BY-SA 4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8._%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8._%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg",
+    "edited": true
   },
-  "gallery": [
+  "bridge": {
+    "uz": "Lekin bu koshinlar har doim ham ko‘zga tashlanib turmagan. Keling, 1887-yilga qaytamiz.",
+    "kk": "Бірақ бұл тақташалар әрдайым көзге түсіп тұрмаған. 1887 жылға оралып көрейік.",
+    "ru": "Но эти изразцы бросались в глаза не всегда. Перенесёмся в 1887 год."
+  },
+  "chapters": [
     {
-      "file": "/media/foto/01-2-usypalnitsa.jpg",
-      "caption": {
-        "uz": "G‘arb tomondan ko‘rinish. O‘ngdagi devor ortida amir daxmasi.",
-        "kk": "Батыс жақтан көрініс. Оң жақтағы қабырғаның ар жағында әмір кесенесі тұр.",
-        "ru": "Вид с запада. Справа за стеной — усыпальница эмира."
+      "title": {
+        "uz": "Eski surat",
+        "kk": "Ескі сурет",
+        "ru": "Старый снимок"
       },
-      "kind": "foto",
-      "author": "Kraftabbas",
-      "license": "CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8.%D0%A5%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg"
+      "photo": {
+        "file": "/media/foto/01-3-1887.jpg",
+        "caption": {
+          "uz": "Majmua 1887-yilda.",
+          "kk": "Кешен 1887 жылы.",
+          "ru": "Комплекс в 1887 году."
+        },
+        "kind": "foto",
+        "author": "Aymar de la Baume Pluvinel",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:Qosim_Shayx_xonaqohi_1887.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "O‘sha yili majmuani fransuz astronomi Emar de la Bom Plyuvinel suratga olgan. Suratni qarshingizdagi manzara bilan solishtiring. Ravoqlar va gumbaz o‘sha-o‘sha, ammo gumbazda feruza koshinlar ko‘rinmaydi, devorlarning bir qismi nuragan. 2000–2001-yillarda majmua ta’mirlangan.",
+        "kk": "Сол жылы кешенді француз астрономы Эмар де ла Бом Плювинель суретке түсірген. Суретті алдыңыздағы көрініспен салыстырыңыз. Аркалар мен күмбез сол қалпында, бірақ күмбезде көгілдір тақташалар көрінбейді, қабырғалардың бір бөлігі мүжілген. 2000–2001 жылдары кешен қалпына келтірілді.",
+        "ru": "В тот год комплекс снял французский астроном Эмар де ла Бом Плювинель. Сравните снимок с тем, что перед вами. Арки и купол те же, но бирюзовых изразцов на куполе не видно, а часть стен осыпалась. В 2000–2001 годах комплекс отреставрировали."
+      }
     },
     {
-      "file": "/media/foto/01-3-1887.jpg",
-      "caption": {
-        "uz": "Majmua 1887-yilda.",
-        "kk": "Кешен 1887 жылы.",
-        "ru": "Комплекс в 1887 году."
+      "title": {
+        "uz": "Gumbaz siri",
+        "kk": "Күмбездің сыры",
+        "ru": "Секрет купола"
       },
-      "kind": "foto",
-      "author": "Aymar de la Baume Pluvinel",
-      "license": "Public domain",
-      "link": "https://commons.wikimedia.org/wiki/File:Qosim_Shayx_xonaqohi_1887.jpg"
+      "text": {
+        "uz": "Endi gumbazning o‘ziga qarang. Aslida ular ikkita, biri ikkinchisining ustida. Ichkaridan pastkisi, tashqaridan esa minoraga o‘xshash baland asosdagi ustkisi ko‘rinadi. Gumbaz devorlari orasida havo yo‘llari bor. Ular issiqni ham, sovuqni ham yumshatadi. Binoning o‘z devorlari ham qalin: qariyb sakson santimetr.",
+        "kk": "Енді күмбездің өзіне қараңыз. Шын мәнінде олар екеу, бірі екіншісінің үстінде. Іштен төменгісі, ал сырттан мұнараға ұқсас биік негіздегі жоғарғысы көрінеді. Күмбез қабырғаларының арасында ауа жолдары бар. Олар ыстықты да, суықты да жұмсартады. Ғимараттың өз қабырғалары да қалың: сексен сантиметрге жуық.",
+        "ru": "Теперь о самом куполе. На деле их два, один над другим. Изнутри виден нижний, а снаружи — верхний, на высоком основании, похожем на минарет. Между стенами купола проходят воздушные каналы. Они смягчают и жару, и холод. Стены самого здания тоже толстые: около восьмидесяти сантиметров."
+      }
     },
     {
-      "file": "/media/foto/01-4-koshin.jpg",
-      "caption": {
-        "uz": "Devordagi koshinlar. Yaqin borib, yuqoriga qarang.",
-        "kk": "Қабырғадағы өрнекті тақташалар. Жақын барып, жоғары қараңыз.",
-        "ru": "Изразцы на стене. Подойдите ближе и посмотрите вверх."
+      "title": {
+        "uz": "Gullar va bitiklar",
+        "kk": "Гүлдер мен жазулар",
+        "ru": "Цветы и слова"
       },
-      "kind": "foto",
-      "author": "Jamshid Nurkulov",
-      "license": "CC BY-SA 4.0",
-      "link": "https://commons.wikimedia.org/wiki/File:Qosim_Sheikh_complex_37.jpg"
+      "photo": {
+        "file": "/media/foto/01-4-koshin.jpg",
+        "caption": {
+          "uz": "Devordagi koshinlar. Yaqin borib, yuqoriga qarang.",
+          "kk": "Қабырғадағы өрнекті тақташалар. Жақын барып, жоғары қараңыз.",
+          "ru": "Изразцы на стене. Подойдите ближе и посмотрите вверх."
+        },
+        "kind": "foto",
+        "author": "Jamshid Nurkulov",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Qosim_Sheikh_complex_37.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Devorga yaqin borib, yuqoriga qarang. G‘ishtlar orasida gulli koshinlar ochilib turibdi. Peshtoq va gumbaz ostida esa arabcha bitiklar, Qur’on oyatlari bor. Ichkarida ranglar boshqacha: devor va ustunlar oq, ular o‘yma ganch bilan bezatilgan.",
+        "kk": "Қабырғаға жақын барып, жоғары қараңыз. Кірпіштердің арасында гүлді тақташалар жайнап тұр. Қақпа маңдайшасы мен күмбездің астында арабша жазулар, Құран аяттары бар. Іште түстер басқаша: қабырғалар мен бағаналар ақ, олар ойма ганчпен (гипспен) безендірілген.",
+        "ru": "Подойдите к стене и посмотрите вверх. Среди кирпича раскрываются изразцы с цветами. А над порталом и под куполом идут арабские надписи, строки из Корана. Внутри краски другие: стены и колонны белые, их украшает резьба по ганчу, местному гипсу."
+      }
+    },
+    {
+      "title": {
+        "uz": "Xonning piri",
+        "kk": "Ханның пірі",
+        "ru": "Наставник хана"
+      },
+      "text": {
+        "uz": "Bunday bino kimga atalgan? Qosim Shayx yassaviya tariqatining rahbari va yarashtiruvchi inson sifatida tanilgan. Aytishlaricha, notinch kunlarda u Abdullaxon II va uning oilasini Karmana qal’asida yashirgan. Xon shayxni o‘ziga pir deb bilgan va 1558-yilda unga atab xonaqoh qurdirgan. Bu yerda shogirdlar ta’lim olgan va ibodat qilgan.",
+        "kk": "Мұндай ғимарат кімге арналған? Қасым шейх ясауия тариқатының жетекшісі әрі татуластырушы адам ретінде танылған. Айтуларынша, аласапыран күндерде ол II Абдолла хан мен оның отбасын Кармана қамалында жасырған. Хан шейхті өзінің пірі санап, 1558 жылы оған арнап ханака салдырған. Мұнда шәкірттер білім алып, құлшылық еткен.",
+        "ru": "Для кого построили такое здание? Касым-Шейх возглавлял суфийское братство Ясавия и был известен как миротворец. Рассказывают, что в смутные дни он укрыл Абдулла-хана II с семьёй в крепости Карманы. Хан считал шейха своим духовным наставником и в 1558 году построил для него ханаку. Здесь ученики учились и молились."
+      }
+    },
+    {
+      "title": {
+        "uz": "Shayx vasiyati",
+        "kk": "Шейхтің өсиеті",
+        "ru": "Завещание шейха"
+      },
+      "text": {
+        "uz": "Shayx taxminan 1580-yilda, sakson yoshlarda vafot etgan. Vasiyatiga ko‘ra, uni xonaqohning sharq tomoniga dafn etishgan. Shundan beri bu joyga ziyoratchilar keladi.",
+        "kk": "Шейх шамамен 1580 жылы, сексен жас шамасында қайтыс болған. Өсиеті бойынша оны ханаканың шығыс жағына жерлеген. Содан бері бұл жерге зиярат етушілер келеді.",
+        "ru": "Шейх умер около 1580 года, когда ему было примерно восемьдесят. По завещанию его похоронили рядом, с восточной стороны ханаки. С тех пор сюда приходят паломники."
+      }
+    },
+    {
+      "title": {
+        "uz": "Karmanani tanlagan amir",
+        "kk": "Кармананы таңдаған әмір",
+        "ru": "Эмир, который выбрал Карману"
+      },
+      "photo": {
+        "file": "/media/foto/01-2-usypalnitsa.jpg",
+        "caption": {
+          "uz": "G‘arb tomondan ko‘rinish. O‘ngdagi devor ortida amir daxmasi.",
+          "kk": "Батыс жақтан көрініс. Оң жақтағы қабырғаның ар жағында әмір кесенесі тұр.",
+          "ru": "Вид с запада. Справа за стеной — усыпальница эмира."
+        },
+        "kind": "foto",
+        "author": "Kraftabbas",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8.%D0%A5%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Oradan uch asrdan ko‘proq vaqt o‘tib, shayxning yoniga hukmdorni dafn etishgan. Amir Abdulahadxon Karmanada tug‘ilgan va 1894-yildan Buxoro amirligini Buxorodan emas, shu yerdan turib boshqargan. U «Ojiz» taxallusi bilan she’rlar yozgan. Muzey xodimlari aytishicha, u mahkumlarni Minorai Kalondan tashlashni taqiqlagan. Daxmani 1910–1911-yillarda uning o‘g‘li, so‘nggi amir Olimxon qurdirgan.",
+        "kk": "Арада үш ғасырдан астам уақыт өткенде, шейхтің қасына билеушіні жерлеген. Әмір Абдулахад хан Карманада туған және 1894 жылдан бастап Бұхара әмірлігін Бұхарадан емес, осы жерден басқарған. Ол «Ожиз» («Әлсіз») деген лақап атпен өлең жазған. Музей қызметкерлерінің айтуынша, ол сотталғандарды Калян мұнарасынан лақтыруға тыйым салған. Кесенені 1910–1911 жылдары оның ұлы, соңғы әмір Әлім хан салдырған.",
+        "ru": "Спустя три с лишним века рядом с шейхом похоронили правителя. Эмир Абдулахад-хан родился в Кармане и с 1894 года управлял Бухарским эмиратом отсюда, а не из Бухары. Он писал стихи под именем Ожиз, «немощный». В музее рассказывают, что он запретил сбрасывать осуждённых с минарета Калян. Усыпальницу в 1910–1911 годах построил его сын Алим-хан, последний эмир."
+      }
+    },
+    {
+      "title": {
+        "uz": "Topilmagan oltin",
+        "kk": "Табылмаған алтын",
+        "ru": "Золото, которого не нашли"
+      },
+      "text": {
+        "uz": "Keyinchalik Olimxon oltinlarini otasining qabriga yashirgan, degan mish-mish tarqalgan. Sovet davrida qabrni ikki marta ochishgan: 1940-yillarda va 1984-yilda. Xazina topilmagan.",
+        "kk": "Кейін Әлім хан алтынын әкесінің қабіріне жасырған деген қауесет тараған. Кеңес дәуірінде қабірді екі рет ашқан: 1940-жылдары және 1984 жылы. Қазына табылмаған.",
+        "ru": "Позже пошёл слух, что Алим-хан спрятал своё золото в могиле отца. В советское время её вскрывали дважды: в 1940-х годах и в 1984 году. Сокровищ не нашли."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bugun",
+        "kk": "Бүгін",
+        "ru": "Сегодня"
+      },
+      "text": {
+        "uz": "Haqiqiy xazina esa ko‘z oldingizda. Majmua muzeyida ikki mingga yaqin ashyo saqlanadi. 2023-yildan majmua Buyuk ipak yo‘lining bir qismi sifatida YUNESKO Butunjahon merosi ro‘yxatida. Bu yer hamon ziyoratgoh, shuning uchun past ovozda gapiring.",
+        "kk": "Нағыз қазына көз алдыңызда. Кешен музейінде екі мыңға жуық жәдігер сақтаулы. 2023 жылдан бері кешен Ұлы Жібек жолының бір бөлігі ретінде ЮНЕСКО-ның Бүкіләлемдік мұра тізімінде. Бұл жер әлі де зиярат орны, сондықтан ақырын сөйлеңіз.",
+        "ru": "Настоящее сокровище у вас перед глазами. В музее комплекса хранится около двух тысяч предметов. С 2023 года комплекс входит в список Всемирного наследия ЮНЕСКО как часть Великого шёлкового пути. Сюда по-прежнему приходят молиться, поэтому говорите негромко."
+      }
     }
+  ],
+  "chapterSources": [
+    "https://yuz.uz/uz/news/er-osti-kozasi-yoxud-yunesko-royxatidagi-5-yodgorlik",
+    "https://uza.uz/uz/posts/minorai-kalondan-tashlash-zhazosini-man-etgan-inson-yekhud-a-05-10-2019",
+    "https://kun.uz/07733502",
+    "https://en.wikipedia.org/wiki/Qosim_Sheikh_Complex",
+    "https://eurasia.travel/uzbekistan/navoi/qosym-sheikh-mausoleum/"
   ],
   "unesco": true,
   "map": {

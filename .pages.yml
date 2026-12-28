@@ -74,16 +74,6 @@ content:
           - { name: uz, label: O‘zbekcha, type: file, options: { media: audio } }
           - { name: kk, label: Қазақша, type: file, options: { media: audio } }
           - { name: ru, label: Русский, type: file, options: { media: audio } }
-      - name: facts
-        label: Интересные факты
-        description: "Два-три коротких предложения на факт. Только то, что есть в источниках ниже."
-        type: object
-        list: true
-        fields:
-          - { name: uz, label: O‘zbekcha, type: text, required: true }
-          - { name: kk, label: Қазақша, type: text, required: true }
-          - { name: ru, label: Русский, type: text, required: true }
-      - { name: factSources, label: Источники фактов, type: string, list: true }
       - name: photo
         label: Изображение
         type: object
@@ -102,32 +92,61 @@ content:
           - { name: author, label: Автор, type: string }
           - { name: license, label: Лицензия, type: string, description: "Например: CC BY-SA 4.0 или CC0. Для своих снимков оставьте пустым." }
           - { name: link, label: Ссылка на оригинал, type: string }
-      - name: gallery
-        label: Ещё фотографии
+          - { name: edited, label: Фото обработано, type: boolean, default: false }
+      - name: bridge
+        label: Переход к продолжению
+        description: "Одно-два предложения между рассказом и главами. Нужны, если есть главы."
+        type: object
+        fields:
+          - { name: uz, label: O‘zbekcha, type: text }
+          - { name: kk, label: Қазақша, type: text }
+          - { name: ru, label: Русский, type: text }
+      - name: chapters
+        label: Продолжение, главы
+        description: "Короткие главы с фактами. Глава с фотографией начинает новый разворот."
         type: object
         list: true
         fields:
-          - { name: file, label: Файл, type: image, required: true, options: { media: foto } }
-          - name: caption
-            label: Подпись
+          - name: title
+            label: Заголовок
             type: object
             fields:
               - { name: uz, label: O‘zbekcha, type: string, required: true }
               - { name: kk, label: Қазақша, type: string, required: true }
               - { name: ru, label: Русский, type: string, required: true }
-          - name: kind
-            label: Что это
-            type: select
-            required: true
-            default: foto
-            options:
-              values:
-                - { value: foto, label: Фотография }
-                - { value: risunok, label: Рисунок }
-                - { value: ii, label: Создано искусственным интеллектом }
-          - { name: author, label: Автор, type: string }
-          - { name: license, label: Лицензия, type: string }
-          - { name: link, label: Ссылка на оригинал, type: string }
+          - name: text
+            label: Текст
+            type: object
+            fields:
+              - { name: uz, label: O‘zbekcha, type: text, required: true }
+              - { name: kk, label: Қазақша, type: text, required: true }
+              - { name: ru, label: Русский, type: text, required: true }
+          - name: photo
+            label: Фотография (необязательно)
+            type: object
+            fields:
+              - { name: file, label: Файл, type: image, options: { media: foto } }
+              - name: caption
+                label: Подпись
+                type: object
+                fields:
+                  - { name: uz, label: O‘zbekcha, type: string }
+                  - { name: kk, label: Қазақша, type: string }
+                  - { name: ru, label: Русский, type: string }
+              - name: kind
+                label: Что это
+                type: select
+                default: foto
+                options:
+                  values:
+                    - { value: foto, label: Фотография }
+                    - { value: risunok, label: Рисунок }
+                    - { value: ii, label: Создано искусственным интеллектом }
+              - { name: author, label: Автор, type: string }
+              - { name: license, label: Лицензия, type: string }
+              - { name: link, label: Ссылка на оригинал, type: string }
+              - { name: edited, label: Фото обработано, type: boolean, default: false }
+      - { name: chapterSources, label: Источники продолжения, type: string, list: true }
       - { name: unesco, label: Всемирное наследие ЮНЕСКО, type: boolean, default: false }
       - name: map
         label: Точка на карте
