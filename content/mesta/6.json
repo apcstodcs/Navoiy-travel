@@ -14,7 +14,7 @@
   "text": {
     "uz": "Qizilqum Amudaryo bilan Sirdaryo oralig‘ida joylashgan. Bu cho‘lda qumtepalar bilan birga toshloq joylar ham bor. Quyosh botishiga yaqin qum yuzasiga qarang. Shamol chizgan mayda to‘lqinlarning soyasi uzayadi. Agar o‘tovda tunasangiz, tongda shu joyga qayting. Qumning rangi qanday o‘zgardi?",
     "kk": "Қызылқұм Әмудария мен Сырдарияның арасында орналасқан. Бұл шөлде шағылдармен қатар тастақты жерлер де кездеседі. Күн батарда құм бетіне қараңыз. Жел салған ұсақ иректердің көлеңкесі ұзарады. Киіз үйде түнесеңіз, таңертең осы жерге қайта келіңіз. Құмның түсі қалай өзгерді?",
-    "ru": "На закате тени дюн становятся длиннее, а песок приобретает медный оттенок. Название Кызылкум означает «красные пески». Среди барханов растёт саксаул. Его длинные корни помогают дереву находить воду в глубине песка."
+    "ru": "Кызылкум лежит между Амударьёй и Сырдарьёй. В этой пустыне есть и песчаные холмы, и каменистые места. Перед закатом посмотрите на песок. Тени от мелких волн, которые оставил ветер, становятся длиннее. Если ночуете в юрте, вернитесь сюда утром. Как изменился цвет песка?"
   },
   "audio": {
     "uz": "/media/audio/06-uz.mp3",
@@ -23,10 +23,10 @@
   },
   "photo": {
     "file": "/media/foto/06-qizilqum.jpg",
-    "kind": "ii",
-    "author": "OpenAI ImageGen",
-    "license": "",
-    "link": ""
+    "kind": "foto",
+    "author": "LBM1948",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Qizil_Qum_1.jpg"
   },
   "unesco": false,
   "map": {

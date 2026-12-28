@@ -14,19 +14,19 @@
   "text": {
     "uz": "Karvonlar suvni qayerdan olgan? Raboti Malik yaqinidagi gumbazga qarang. Bu Malik sardobasi. Uning ostidagi hovuzga Zarafshon daryosidan yerosti kanali orqali suv kelgan. Gumbaz suvni quyoshdan pana qilgan. Bir zum tasavvur qiling, jazirama kunda bu yer yo‘lovchi uchun qanday oromgoh bo‘lgan!",
     "kk": "Керуендер суды қайдан алған? Рабат-и Мәлік маңындағы күмбезге қараңыз. Бұл — Мәлік сардобасы. Оның астындағы су қоймасына Зарафшан өзенінен жерасты арнасы арқылы су келген. Күмбез суды күннен қорғаған. Аптап ыстықта жол жүріп келген жолаушының осы жерде қалай тыныққанын елестетіп көріңіз.",
-    "ru": "Откуда караваны брали воду? Посмотрите на купол рядом с Рабат-и-Маликом. Под ним устроено хранилище, куда по подземному каналу поступала вода из Зарафшана. Купол укрывал воду от солнца. Представьте, как здесь отдыхали путники после долгой дороги в знойный день."
+    "ru": "Откуда караваны брали воду? Посмотрите на купол рядом с Рабат-и-Маликом. Это сардоба Малик. Вода приходила в хранилище под куполом из реки Зарафшан по подземному каналу. Купол закрывал её от солнца. Представьте, как здесь отдыхали путники в знойный день!"
   },
   "audio": {
     "uz": "/media/audio/03-uz.mp3",
     "kk": "/media/audio/03-kk.mp3",
-    "ru": ""
+    "ru": "/media/audio/03-ru.mp3"
   },
   "photo": {
-    "file": "/media/foto/03-malik-sardobasi.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel",
-    "license": "",
-    "link": ""
+    "file": "/media/foto/03-malik-sardobasi.jpg",
+    "kind": "foto",
+    "author": "Bgag",
+    "license": "CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sardoba_Malik_01.jpg"
   },
   "unesco": true,
   "map": {

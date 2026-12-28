@@ -139,7 +139,7 @@ ${body}
 `
 }
 const credit = p => {
-  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/' }[p.photo.license]
+  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[p.photo.license]
   const who = p.photo.link ? `<a href="${esc(p.photo.link)}">${esc(p.photo.author)}</a>` : esc(p.photo.author)
   return `${tri(ui[p.photo.kind])}${who ? ': ' + who : ''}${p.photo.license ? `, ${lic ? `<a href="${lic}">${esc(p.photo.license)}</a>` : esc(p.photo.license)}` : ''}`
 }

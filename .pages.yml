@@ -90,7 +90,7 @@ content:
                 - { value: risunok, label: Рисунок }
                 - { value: ii, label: Создано искусственным интеллектом }
           - { name: author, label: Автор, type: string }
-          - { name: license, label: Лицензия, type: string, description: "Например: CC BY-SA 4.0. Для своих снимков оставьте пустым." }
+          - { name: license, label: Лицензия, type: string, description: "Например: CC BY-SA 4.0 или CC0. Для своих снимков оставьте пустым." }
           - { name: link, label: Ссылка на оригинал, type: string }
       - { name: unesco, label: Всемирное наследие ЮНЕСКО, type: boolean, default: false }
       - name: map
