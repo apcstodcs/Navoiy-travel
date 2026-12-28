@@ -162,7 +162,7 @@ ${body}
 `
 }
 const credit = ph => {
-  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[ph.license]
+  const lic = { 'CC BY-SA 4.0': 'https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 2.0': 'https://creativecommons.org/licenses/by-sa/2.0/', 'CC BY 2.0': 'https://creativecommons.org/licenses/by/2.0/', 'CC BY 4.0': 'https://creativecommons.org/licenses/by/4.0/', 'CC BY 3.0': 'https://creativecommons.org/licenses/by/3.0/', 'CC BY-SA 3.0': 'https://creativecommons.org/licenses/by-sa/3.0/', CC0: 'https://creativecommons.org/publicdomain/zero/1.0/' }[ph.license]
   const who = ph.link ? `<a href="${esc(ph.link)}">${esc(ph.author)}</a>` : esc(ph.author)
   return `${tri(ui[ph.kind])}${who ? ': ' + who : ''}${ph.license ? `, ${lic ? `<a href="${lic}">${esc(ph.license)}</a>` : esc(ph.license)}` : ''}${ph.edited ? ', ' + tri(ui.edited) : ''}`
 }

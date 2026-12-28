@@ -26,8 +26,199 @@
     "kind": "foto",
     "author": "Paul Munhoven",
     "license": "CC BY-SA 3.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Kyzyl_Kum_-_Paul_Munhoven.JPG"
+    "link": "https://commons.wikimedia.org/wiki/File:Kyzyl_Kum_-_Paul_Munhoven.JPG",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Quyosh pastda turganda nuri iliqroq bo‘ladi va qum qizaradi. Cho‘lning nomi ham shundan: «qizil qum».",
+    "kk": "Күн төмен тұрғанда сәулесі жылырақ болып, құм қызара түседі. Шөлдің атауы да соны айтады: «қызыл құм».",
+    "ru": "Когда солнце стоит низко, его свет теплее, и песок будто краснеет. Об этом говорит и само имя пустыни: «красные пески»."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Bir o‘rkachmi, ikki o‘rkachmi?",
+        "kk": "Бір өркеш пе, екі өркеш пе?",
+        "ru": "Один горб или два?"
+      },
+      "photo": {
+        "file": "/media/foto/06-2-tuyalar.jpg",
+        "caption": {
+          "uz": "Qizilqumdagi tuyalar, Ayozqal’a yaqinida, 2023-yil.",
+          "kk": "Қызылқұмдағы түйелер, Аязқала маңы, 2023 жыл.",
+          "ru": "Верблюды в Кызылкуме возле Аяз-Калы, 2023 год."
+        },
+        "kind": "foto",
+        "author": "Bgag",
+        "license": "CC0",
+        "link": "https://commons.wikimedia.org/wiki/File:Dromadery_and_camel.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Bu qumlar 300 ming kvadrat kilometrga yaqin joyni egallaydi va uch davlatga tutashgan: O‘zbekiston, Qozog‘iston va Turkmaniston. Ba’zi qumtepalarning balandligi yetmish metrga yetadi. Suratga qarang: chapdagi tuyaning o‘rkachi bitta, o‘ngdagisiniki ikkita. Qizilqumda ikkalasi ham boqiladi.",
+        "kk": "Бұл құмдар 300 мың шаршы километрге жуық жерді алып жатыр және үш елге ортақ: Өзбекстан, Қазақстан және Түрікменстан. Кейбір шағылдардың биіктігі жетпіс метрге жетеді. Суретке қараңыз: сол жақтағы түйенің өркеші біреу, оң жақтағысында екеу. Қызылқұмда екеуін де өсіреді.",
+        "ru": "Эти пески занимают около 300 тысяч квадратных километров и лежат сразу в трёх странах: Узбекистане, Казахстане и Туркменистане. Некоторые барханы достигают семидесяти метров. Посмотрите на снимок: у верблюда слева один горб, у верблюда справа два. В Кызылкуме держат и тех, и других."
+      }
+    },
+    {
+      "title": {
+        "uz": "Soyasiz daraxt",
+        "kk": "Көлеңкесіз ағаш",
+        "ru": "Дерево без тени"
+      },
+      "text": {
+        "uz": "Cho‘l bo‘m-bo‘sh emas. Bu yerda saksovul o‘sadi. Uning barglari mayda tangachaga aylangan, shuning uchun soyasi deyarli yo‘q. Buning evaziga ildizi ba’zan o‘n metrdan chuqurga tushadi va qumni ushlab turadi. Uni sindirmang: saksovul bo‘lmasa, qum ko‘cha boshlaydi.",
+        "kk": "Шөл қаңырап бос тұрған жоқ. Мұнда сексеуіл өседі. Оның жапырақтары ұсақ қабыршаққа айналған, сондықтан көлеңкесі жоқтың қасы. Есесіне тамыры кейде он метрден тереңге кетіп, құмды ұстап тұрады. Оны сындырмаңыз: сексеуіл болмаса, құм көше бастайды.",
+        "ru": "Пустыня не пуста. Здесь растёт саксаул. Его листья превратились в крошечные чешуйки, поэтому тени от него почти нет. Зато корни иногда уходят глубже десяти метров и держат песок. Не ломайте его: без саксаула пески приходят в движение."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qum ustidagi kichkina ajdaho",
+        "kk": "Құм үстіндегі кішкентай айдаһар",
+        "ru": "Маленький дракон на песке"
+      },
+      "photo": {
+        "file": "/media/foto/06-3-kaltakesak.jpg",
+        "caption": {
+          "uz": "Quloqdor yumaloqbosh kaltakesagi, Qizilqum.",
+          "kk": "Құлақты батбат кесірткесі, Қызылқұм.",
+          "ru": "Ушастая круглоголовка в Кызылкуме."
+        },
+        "kind": "foto",
+        "author": "Ron Knight",
+        "license": "CC BY 2.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Secret_Toadhead_Agama_(Phrynocephalus_mystaceus)_(8603768596).jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Oyog‘ingiz ostiga qarang. Bu quloqdor yumaloqbosh, qum rangidagi kaltakesak. Qo‘rqib ketsa, og‘zini katta ochadi, og‘iz chetidagi yorqin burmalarini yoyadi va vishillaydi. Shunda boshi ancha katta ko‘rinadi. Uchratsangiz, ushlamang, uzoqroqdan suratga oling.",
+        "kk": "Аяғыңыздың астына қараңыз. Бұл — құлақты батбат, құм түстес кесіртке. Қорықса, аузын үлкен ашып, езуіндегі ашық түсті қатпарларын жаяды да, ысылдайды. Сонда басы әлдеқайда үлкен көрінеді. Кездестірсеңіз, ұстамаңыз, алысырақтан суретке түсіріңіз.",
+        "ru": "Смотрите под ноги. Это ушастая круглоголовка, ящерица цвета песка. Если её напугать, она широко раскрывает пасть, расправляет яркие складки по краям рта и шипит. Голова сразу кажется намного больше. Встретите такую, не ловите, а снимите издалека."
+      }
+    },
+    {
+      "title": {
+        "uz": "Suvni deyarli ichmaydiganlar",
+        "kk": "Суды аз ішетін жануарлар",
+        "ru": "Те, кто почти не пьёт"
+      },
+      "text": {
+        "uz": "Cho‘lda jayron, tulki, qum mushugi, qo‘shoyoq va uzunligi bir yarim metrdan oshadigan echkemar yashaydi. Ularning ko‘pi kerakli suvni ovqatdan oladi va issiqdan qochib, tunda ovga chiqadi. Shu sababli kunduzi cho‘l bo‘sh ko‘rinadi. Ertalab qumga qarang: tungi izlar kim o‘tganini aytib beradi.",
+        "kk": "Шөлде қарақұйрық, түлкі, құм мысығы, қосаяқ және ұзындығы бір жарым метрден асатын келес мекендейді. Олардың көбі қажетті суды азығынан алады және ыстықтан қашып, түнде жортады. Сондықтан күндіз шөл бос көрінеді. Таңертең құмға қараңыз: түнгі іздер кім өткенін айтып береді.",
+        "ru": "В пустыне живут джейран, лиса, барханный кот, тушканчик и варан длиной больше полутора метров. Многие из них получают воду из пищи, а от жары спасаются тем, что выходят ночью. Поэтому днём пустыня кажется пустой. Посмотрите на песок утром: ночные следы расскажут, кто здесь проходил."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bu yerda dinozavrlar yurgan",
+        "kk": "Мұнда динозаврлар жүрген",
+        "ru": "Здесь ходили динозавры"
+      },
+      "photo": {
+        "file": "/media/foto/06-4-tish.jpg",
+        "caption": {
+          "uz": "Timurlengiya tishi, Vashingtondagi Tabiat tarixi muzeyi.",
+          "kk": "Тимурленгия тісі, Вашингтондағы Табиғат тарихы музейі.",
+          "ru": "Зуб тимурленгии, Музей естественной истории в Вашингтоне."
+        },
+        "kind": "foto",
+        "author": "Jonathan Chen",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Timurlengia_tooth_NMNH.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Eng qadimgi izlar esa tosh ichida qolgan. To‘qson million yil oldin bu yerda cho‘l emas, dengiz sohili bo‘lgan. Qizilqum markazidan olimlar tirannozavrning uncha katta bo‘lmagan qarindoshini topishgan. Uni 2016-yilda Amir Temur sharafiga timurlengiya deb atashdi. Uzunligi uch-to‘rt metr bo‘lgan, eshitish qobiliyati esa juda o‘tkir edi.",
+        "kk": "Ал ең көне іздер тас ішінде қалған. Тоқсан миллион жыл бұрын мұнда шөл емес, теңіз жағасы болған. Қызылқұмның ортасынан ғалымдар тираннозаврдың онша үлкен емес туысын тапты. Оны 2016 жылы Әмір Темірдің құрметіне тимурленгия деп атады. Ұзындығы үш-төрт метр болған, ал есту қабілеті өте өткір еді.",
+        "ru": "А самые древние следы остались в камне. Девяносто миллионов лет назад здесь была не пустыня, а берег моря. В центре Кызылкума учёные нашли некрупного родственника тираннозавра. В 2016 году его назвали тимурленгией, в честь Амира Темура. В длину он был три-четыре метра и обладал очень острым слухом."
+      }
+    },
+    {
+      "title": {
+        "uz": "Birinchi odamlar",
+        "kk": "Алғашқы адамдар",
+        "ru": "Первые люди"
+      },
+      "text": {
+        "uz": "Odamlar ham bu yerga juda erta kelgan. Bukantov tog‘ida tosh davri rasmlari saqlangan. Lavlakan sho‘r ko‘llari bo‘yida esa tosh qurollar topilgan. Ko‘llardan qadimdan tuz olishgan. Bugun suvsiz ko‘rinadigan joylarda bir paytlar yashash mumkin bo‘lgan.",
+        "kk": "Адамдар да мұнда өте ерте келген. Бөкентау тауында тас дәуірінің суреттері сақталған. Ал Лявлякан тұзды көлдерінің жағасынан тас құралдар табылған. Көлдерден ежелден тұз алған. Бүгін сусыз көрінетін жерлерде бір кездері өмір сүруге болған.",
+        "ru": "Люди тоже пришли сюда очень рано. На горе Букантау сохранились рисунки каменного века. А у солёных Лявляканских озёр нашли каменные орудия. Соль на этих озёрах добывают с древности. Там, где сегодня всё кажется безводным, когда-то можно было жить."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qum ostidagi oltin",
+        "kk": "Құм астындағы алтын",
+        "ru": "Золото под песками"
+      },
+      "photo": {
+        "file": "/media/foto/06-5-muruntov.jpg",
+        "caption": {
+          "uz": "Muruntov koni, 2010-yil.",
+          "kk": "Мұрынтау кеніші, 2010 жыл.",
+          "ru": "Карьер Мурунтау, 2010 год."
+        },
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Muruntov_mine.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "1958-yilda geologlar Qizilqumdan oltin topishdi. Bugun Muruntov dunyodagi eng yirik oltin konlaridan biri. Uning eni uch yarim kilometr, chuqurligi olti yuz metrga yaqin, u hatto kosmosdan ham ko‘rinadi. Suratda pastdagi mashinalarni toping: ular o‘yinchoqdek ko‘rinadi, aslida esa ulkan yuk mashinalari va ekskavatorlar.",
+        "kk": "1958 жылы геологтар Қызылқұмнан алтын тапты. Бүгінде Мұрынтау — әлемдегі ең ірі алтын кеніштерінің бірі. Оның ені үш жарым километр, тереңдігі алты жүз метрге жуық, ол тіпті ғарыштан да көрінеді. Суреттен төмендегі машиналарды табыңыз: олар ойыншық сияқты көрінеді, ал шын мәнінде — алып жүк көліктері мен экскаваторлар.",
+        "ru": "В 1958 году геологи нашли в Кызылкуме золото. Сегодня Мурунтау один из крупнейших золотых карьеров мира. Он три с половиной километра в ширину и около шестисот метров в глубину, его видно даже из космоса. Найдите на снимке машины внизу: они похожи на игрушечные, а на самом деле это огромные самосвалы и экскаваторы."
+      }
+    },
+    {
+      "title": {
+        "uz": "O‘tovdagi tun",
+        "kk": "Киіз үйдегі түн",
+        "ru": "Ночь в юрте"
+      },
+      "photo": {
+        "file": "/media/foto/06-6-otov.jpg",
+        "caption": {
+          "uz": "Qizilqumdagi o‘tovlar, 2025-yil iyun.",
+          "kk": "Қызылқұмдағы киіз үйлер, 2025 жылғы маусым.",
+          "ru": "Юрты в Кызылкуме, июнь 2025 года."
+        },
+        "kind": "foto",
+        "author": "EnolaXolms",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Qizilqum_safarisidagi_tungi_o%27tov.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Yozda bu yerda issiq +47 darajagacha chiqadi, qishda sovuq −25 gacha tushadi. O‘tov ikkalasiga ham mos: devorlari kigizdan, o‘zi tez yig‘iladi va ko‘chib yuradi. Kechqurun tashqariga chiqing va chirog‘ingizni o‘chiring. Shahar yiroq, shuning uchun yulduzlar juda yorqin.",
+        "kk": "Жазда мұнда ыстық +47 градусқа дейін жетеді, қыста аяз −25-ке дейін түседі. Киіз үй екеуіне де лайық: қабырғасы киізден, өзі тез жиналады әрі көшіп жүреді. Кешке сыртқа шығып, шамыңызды өшіріңіз. Қала алыс, сондықтан жұлдыздар өте жарық.",
+        "ru": "Летом жара здесь доходит до +47 градусов, а зимой мороз до −25. Юрта годится и для того, и для другого: стены у неё из войлока, она быстро собирается и кочует вместе с хозяевами. Вечером выйдите наружу и выключите фонарик. Город далеко, поэтому звёзды очень яркие."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘lga chiqishdan oldin",
+        "kk": "Жолға шығар алдында",
+        "ru": "Перед дорогой"
+      },
+      "text": {
+        "uz": "Cho‘lga yolg‘iz va suvsiz kirmang. Suvni ko‘proq oling, bosh kiyim kiying, yo‘ldan uzoqlashsangiz, yo‘l boshlovchi bilan yuring. Ko‘pchilik cho‘lda suv faqat sarob bo‘ladi, deb o‘ylaydi. Keyingi bekat buning aksini ko‘rsatadi: qumlar orasida katta ko‘l yotibdi, uning nomi Aydarko‘l.",
+        "kk": "Шөлге жалғыз және сусыз кірмеңіз. Суды көбірек алыңыз, бас киім киіңіз, жолдан алыстасаңыз, жолбасшымен жүріңіз. Көпшілік шөлде су тек сағым болады деп ойлайды. Келесі аялдама керісінше екенін көрсетеді: құмдардың арасында үлкен көл жатыр, оның аты — Айдаркөл.",
+        "ru": "Не уходите в пустыню в одиночку и без воды. Берите воды с запасом, надевайте головной убор, а вдали от дороги идите только с проводником. Многие думают, что вода в пустыне бывает только миражом. Следующая остановка покажет обратное: среди песков лежит большое озеро, и зовут его Айдаркуль."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://en.wikipedia.org/wiki/Kyzylkum_Desert",
+    "https://bigenc.ru/c/saksaul-14ba85",
+    "https://gov.uz/ru/eco/news/view/22701",
+    "https://en.wikipedia.org/wiki/Phrynocephalus_mystaceus",
+    "https://en.wikipedia.org/wiki/Timurlengia",
+    "https://science.nasa.gov/earth/earth-observatory/muruntau-gold-mine-150159/",
+    "https://booksite.ru/FullText/1/001/008/067/989.htm",
+    "https://centralasia-adventures.com/ru/tajikistan/tajikistan_guide/kyzil_kum_desert.html"
+  ],
   "unesco": false,
   "map": {
     "lat": 41.06181,
