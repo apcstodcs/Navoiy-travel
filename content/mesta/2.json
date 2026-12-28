@@ -24,10 +24,175 @@
   "photo": {
     "file": "/media/foto/02-raboti-malik.jpg",
     "kind": "foto",
-    "author": "Faqscl",
-    "license": "CC BY-SA 4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Rabat-i_Malik_caravanserai_2_%28cropped_and_retouched%29.jpg"
+    "author": "Bernard Gagnon",
+    "license": "CC0",
+    "link": "https://commons.wikimedia.org/wiki/File:Rabati_Malik_caravanserai_03.jpg",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Balki siz yulduzni tanlagandirsiz? U peshtoqning butun hoshiyasi bo‘ylab takrorlanadi.",
+    "kk": "Мүмкін, жұлдызды таңдаған боларсыз? Ол қақпаның бүкіл жиегін бойлай қайталанады.",
+    "ru": "Может быть, вы выбрали звезду? Она повторяется по всей раме портала."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Loydan yasalgan yulduzlar",
+        "kk": "Саздан жасалған жұлдыздар",
+        "ru": "Звёзды из глины"
+      },
+      "photo": {
+        "file": "/media/foto/02-2-yulduz.jpg",
+        "caption": {
+          "uz": "Peshtoq hoshiyasidagi naqsh.",
+          "kk": "Қақпа жиегіндегі өрнек.",
+          "ru": "Узор на раме портала."
+        },
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Rabati_Malik_(5).jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Sakkiz qirrali yulduzlar pishirilgan loydan ishlangan. Ularni g‘ishtdan terilgan tasmalar bir-biriga bog‘laydi. Yaqinroq keling: tasmalar orasida mayda o‘yma novdalar ham bor. Uzoqdan ular deyarli ko‘rinmaydi.",
+        "kk": "Сегіз қырлы жұлдыздар күйдірілген саздан жасалған. Оларды кірпіштен өрілген таспалар өзара байланыстырады. Жақынырақ келіңіз: таспалардың арасында ұсақ ойма бұтақшалар да бар. Алыстан олар көрінбейді дерлік.",
+        "ru": "Восьмиконечные звёзды сделаны из обожжённой глины. Их связывают ленты, выложенные из кирпича. Подойдите ближе: между лентами есть ещё и мелкие резные завитки. Издалека их почти не видно."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ravoq ustidagi yozuv",
+        "kk": "Аркадағы жазу",
+        "ru": "Надпись над аркой"
+      },
+      "text": {
+        "uz": "Endi yulduzlardan ravoqqa qarang. Uning chetidagi o‘yma tasma aslida yozuv. Unda aytilishicha, bu binoni dunyo sultoni qurdirgan va xaroba joy obod bo‘lgan. Oddiy karvonsaroy uchun bu juda dabdabali so‘zlar.",
+        "kk": "Енді жұлдыздардан аркаға көз салыңыз. Оның жиегіндегі ойма жолақ — жазу. Онда бұл ғимаратты әлем сұлтаны салдырғаны және қаңыраған жердің абаттанғаны айтылады. Кәдімгі керуен сарай үшін бұл тым салтанатты сөздер.",
+        "ru": "Теперь переведите взгляд со звёзд на арку. Резная полоса по её краю на самом деле надпись. В ней сказано, что здание поставил султан мира и заброшенное место стало благоустроенным. Для простого постоялого двора слова слишком торжественные."
+      }
+    },
+    {
+      "title": {
+        "uz": "Dashtdagi saroy",
+        "kk": "Даладағы сарай",
+        "ru": "Дворец в степи"
+      },
+      "text": {
+        "uz": "Olimlar ham uzoq vaqt buni karvonsaroy deb o‘ylagan. Qazishmalar esa boshqa narsani ko‘rsatdi: bu mustahkam devorli shoh qarorgohi bo‘lgan. Uni odatda Samarqandda 1068–1080-yillarda hukm surgan Shamsulmulk bilan bog‘lashadi. Uning davrida Samarqandga shoir va olim Umar Xayyom taklif qilingan. O‘n ikkinchi asr boshida binoni Arslonxon yangilagan.",
+        "kk": "Ғалымдар да ұзақ уақыт мұны керуен сарай деп ойлаған. Ал қазба жұмыстары басқаны көрсетті: бұл берік қабырғалы патша ордасы болған. Оны әдетте Самарқанда 1068–1080 жылдары билік құрған Шәмс әл-Мүлікпен байланыстырады. Оның тұсында Самарқанға ақын әрі ғалым Омар Хайям шақырылған. Он екінші ғасырдың басында ғимаратты Арслан хан жаңартқан.",
+        "ru": "Учёные тоже долго считали его караван-сараем. Но раскопки показали другое: это была царская резиденция с крепостными стенами. Обычно её связывают с Шамс аль-Мульком, который правил в Самарканде в 1068–1080 годах. При нём в Самарканд пригласили поэта и учёного Омара Хайяма. В начале двенадцатого века здание обновил Арслан-хан."
+      }
+    },
+    {
+      "title": {
+        "uz": "1841-yilgi rasm",
+        "kk": "1841 жылғы сурет",
+        "ru": "Рисунок 1841 года"
+      },
+      "photo": {
+        "file": "/media/foto/02-3-1841.jpg",
+        "caption": {
+          "uz": "Raboti Malik janub tomondan. 1841-yil, oktyabr.",
+          "kk": "Рабат-и Мәлік оңтүстік жақтан. 1841 жыл, қазан.",
+          "ru": "Рабат-и-Малик с южной стороны. Октябрь 1841 года."
+        },
+        "kind": "risunok",
+        "author": "Alexander Lehmann",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:RabatiMalikLehmann.png",
+        "edited": true
+      },
+      "text": {
+        "uz": "Saroy qanday ko‘ringanini shu rasmdan bilamiz. Uni 27 yoshli tabiatshunos Aleksandr Leman Buxoroga ketayotgan elchilik bilan yurganida chizgan. Rasm ostiga u devor uzunligi 106 qadam deb yozib qo‘ygan. Peshtoqni toping: hoshiyadagi naqsh o‘sha-o‘sha. Yonidagi baland devor va minoralar esa endi yo‘q.",
+        "kk": "Сарайдың қандай болғанын осы суреттен білеміз. Оны 27 жастағы жаратылыстанушы Александр Леман Бұхараға бара жатқан елшілікпен бірге жүргенде салған. Сурет астына ол қабырғаның ұзындығы 106 қадам деп жазып қойған. Қақпаны табыңыз: жиегіндегі өрнек сол қалпында. Ал жанындағы биік қабырға мен мұнаралар енді жоқ.",
+        "ru": "Каким был дворец, мы знаем по этому рисунку. Его сделал 27-летний натуралист Александр Леман, который ехал с посольством в Бухару. Под рисунком он записал длину стены: 106 шагов. Найдите портал: узор на раме тот же. А высокой стены и башен рядом с ним больше нет."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qal’a qanday yo‘qoldi",
+        "kk": "Бекініс қалай жойылды",
+        "ru": "Как исчезла крепость"
+      },
+      "photo": {
+        "file": "/media/foto/02-4-1925.jpg",
+        "caption": {
+          "uz": "Xarobalar 1925-yilda, ichki tomondan.",
+          "kk": "Қираған орда 1925 жылы, ішкі жағынан.",
+          "ru": "Руины в 1925 году, вид изнутри."
+        },
+        "kind": "foto",
+        "author": "Muso Saidjonov",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:Rabat-i_Malik_caravanserai_in_1925_10.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "1875-yilda minoralardan biri quladi, 1924-yilda peshtoqning o‘ng tomonidagi devor ham yiqildi. Bir yildan keyin tarixchi Muso Saidjonov xarobalarni teskari tomondan suratga oldi, shuning uchun omon qolgan minora endi o‘ngda. Odamlar bu yerdan qurilishga g‘isht tashigan, 1950-yillarda esa majmua o‘rtasidan yo‘l o‘tkazilgan.",
+        "kk": "1875 жылы мұнаралардың бірі құлады, 1924 жылы қақпаның оң жағындағы қабырға да опырылды. Бір жылдан кейін тарихшы Мұса Саиджанов қираған орданы қарама-қарсы жақтан суретке түсірді, сондықтан аман қалған мұнара енді оң жақта тұр. Адамдар бұл жерден құрылысқа кірпіш тасыған, ал 1950-жылдары кешеннің ортасынан жол салынған.",
+        "ru": "В 1875 году рухнула одна из башен, в 1924 году обвалилась и стена справа от портала. Через год историк Муса Саиджанов снял руины с обратной стороны, поэтому уцелевшая башня теперь справа. Люди брали отсюда кирпич для построек, а в 1950-х годах прямо через комплекс проложили дорогу."
+      }
+    },
+    {
+      "title": {
+        "uz": "Buxoro darvozasi",
+        "kk": "Бұхара қақпасы",
+        "ru": "Бухарские ворота"
+      },
+      "text": {
+        "uz": "O‘n to‘qqizinchi asr oxiriga kelib, bu yerda saroy bo‘lganini mahalliy aholi unutib yuborgan. Yolg‘iz turgan peshtoqni ular Buxoro darvozasi deb atagan. Endi shu darvozadan ichkariga kiring.",
+        "kk": "Он тоғызыншы ғасырдың соңында мұнда сарай болғанын жергілікті тұрғындар ұмытып кеткен. Олар жалғыз тұрған қақпаны Бұхара қақпасы деп атаған. Енді осы қақпадан ішке өтіңіз.",
+        "ru": "К концу девятнадцатого века местные жители забыли, что здесь был дворец. Одинокий портал они называли Бухарскими воротами. А теперь пройдите через эти ворота."
+      }
+    },
+    {
+      "title": {
+        "uz": "Gumbaz ostidagi zal",
+        "kk": "Күмбез астындағы зал",
+        "ru": "Зал под куполом"
+      },
+      "photo": {
+        "file": "/media/foto/02-5-ravoq.jpg",
+        "caption": {
+          "uz": "Peshtoq ortidagi poydevorlar.",
+          "kk": "Қақпаның артындағы іргетастар.",
+          "ru": "Основания стен и колонн за порталом."
+        },
+        "kind": "foto",
+        "author": "Bernard Gagnon",
+        "license": "CC0",
+        "link": "https://commons.wikimedia.org/wiki/File:Rabati_Malik_caravanserai_06.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "O‘rtadagi sakkiz burchakli supani ko‘ryapsizmi? Bu yerda saroyning bosh zali bo‘lgan. Atrofdagi dumaloq asoslarda juft ustunlar turgan, ular katta gumbazni ko‘targan. Arxeologlar yaqinda kichik masjid va hammomni ham topgan. Hovli atrofidagi ikki qavatli xonalarga suv sopol quvurlardan kelgan.",
+        "kk": "Ортадағы сегіз бұрышты тұғырды көріп тұрсыз ба? Бұл жерде сарайдың бас залы болған. Айналасындағы дөңгелек тұғырларда қос бағандар тұрып, үлкен күмбезді көтерген. Археологтер осы маңнан шағын мешіт пен моншаны да тапқан. Ауланы қоршаған екі қабатты бөлмелерге су қыш құбырлармен келген.",
+        "ru": "Видите восьмиугольную площадку посередине? Здесь был главный зал дворца. На круглых основаниях вокруг стояли парные колонны, они держали большой купол. Рядом археологи нашли маленькую мечеть и баню. В двухэтажные комнаты вокруг двора вода шла по керамическим трубам."
+      }
+    },
+    {
+      "title": {
+        "uz": "Karvonlar davri",
+        "kk": "Керуендер заманы",
+        "ru": "Время караванов"
+      },
+      "text": {
+        "uz": "Mo‘g‘ullar kelganidan keyin saroy karvonsaroyga aylandi. Bu yerda savdogarlar, elchilar to‘xtagan, rivoyatlarga ko‘ra, Amir Temur ham bo‘lgan. Karvonlar o‘n sakkizinchi asr boshigacha kelib turgan. 2023-yilda Raboti Malik qo‘shni sardoba bilan birga YUNESKO Butunjahon merosi ro‘yxatiga kirdi. Keyingi bekatimiz ana shu sardoba.",
+        "kk": "Моңғолдар келгеннен кейін сарай керуен сарайға айналды. Мұнда саудагерлер мен елшілер тоқтаған, айтуларға қарағанда, Әмір Темір де болған. Керуендер он сегізінші ғасырдың басына дейін келіп тұрған. 2023 жылы Рабат-и Мәлік көрші сардобамен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізіміне енді. Келесі аялдамамыз — сол сардоба.",
+        "ru": "После прихода монголов дворец стал караван-сараем. Здесь останавливались купцы и послы, а по рассказам, и Амир Темур. Караваны приходили сюда до начала восемнадцатого века. В 2023 году Рабат-и-Малик вошёл в список Всемирного наследия ЮНЕСКО вместе с соседней сардобой. Она и будет следующей остановкой."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://en.wikipedia.org/wiki/Rabati_Malik",
+    "https://www.advantour.com/rus/uzbekistan/navoi/rabat-i-malik.htm",
+    "https://stantrips.com/uzbekistan/rabati-malik.php",
+    "https://www.ancient-history-sites.com/sites/rabati-malik-caravanserai/",
+    "https://society.uz/news/detail/news/2430",
+    "https://en.wikipedia.org/wiki/Shams_al-Mulk_Nasr",
+    "https://whc.unesco.org/en/list/1675/"
+  ],
   "unesco": true,
   "map": {
     "lat": 40.12308,
