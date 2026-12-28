@@ -24,10 +24,175 @@
   "photo": {
     "file": "/media/foto/03-malik-sardobasi.jpg",
     "kind": "foto",
-    "author": "Bgag",
+    "author": "Bernard Gagnon",
     "license": "CC0",
-    "link": "https://commons.wikimedia.org/wiki/File:Sardoba_Malik_01.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:Sardoba_Malik_01.jpg",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Salqinlik hatto «sardoba» so‘zining o‘zida bor: forschada u «sovuq suv» degani.",
+    "kk": "Салқындық «сардоба» сөзінің өзінде де бар: парсыша ол «суық су» дегенді білдіреді.",
+    "ru": "Прохлада слышна даже в слове «сардоба»: по-персидски это «холодная вода»."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Suv ustidagi gumbaz",
+        "kk": "Су үстіндегі күмбез",
+        "ru": "Купол над водой"
+      },
+      "photo": {
+        "file": "/media/foto/03-2-gumbaz.jpg",
+        "caption": {
+          "uz": "Sardoba yon tomondan.",
+          "kk": "Сардоба бүйірінен.",
+          "ru": "Сардоба сбоку."
+        },
+        "kind": "foto",
+        "author": "Bernard Gagnon",
+        "license": "CC0",
+        "link": "https://commons.wikimedia.org/wiki/File:Sardoba_Malik_02.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Tashqaridan faqat gumbaz ko‘rinadi, sardobaning o‘zi esa yer ostiga qariyb 12 metr tushadi. Kengligi 13 metrcha bo‘lgan gumbaz suvni quyosh va qum bo‘ronlaridan asragan. Shu sababli suv kamroq bug‘langan va sovuq turgan. Yon tomonga o‘ting va yuqoriga ko‘tarilgan g‘isht pog‘onalarni sanab ko‘ring.",
+        "kk": "Сырттан тек күмбез көрінеді, ал сардобаның өзі жер астына 12 метрдей тереңдейді. Ені 13 метрдей күмбез суды күн мен құмды дауылдан қорғаған. Сондықтан су азырақ буланып, суық күйінде сақталған. Бүйіріне өтіп, жоғары көтерілген кірпіш сатыларды санап көріңіз.",
+        "ru": "Снаружи виден только купол, а сама сардоба уходит под землю примерно на 12 метров. Купол шириной около 13 метров защищал воду от солнца и песчаных бурь. Поэтому она меньше испарялась и оставалась холодной. Обойдите его сбоку и посчитайте кирпичные ступени, которые поднимаются к вершине."
+      }
+    },
+    {
+      "title": {
+        "uz": "Dashtdagi mayoq",
+        "kk": "Даладағы шамшырақ",
+        "ru": "Маяк в степи"
+      },
+      "text": {
+        "uz": "Bunday gumbaz tekislikda uzoqdan ko‘rinadi, karvonlar unga qarab yo‘l topgan. Ular ko‘pincha kechasi yurib, kunduzi soyada dam olgan. Taxminlarga ko‘ra, shunday gumbazlar tepasidagi minorachada moychiroq yoqilgan. Yuqoriga qarang: bu yerda ham minoracha bor. Lekin u doim shu yerda bo‘lganmi?",
+        "kk": "Мұндай күмбез жазықта алыстан көрінеді, керуендер соған қарап жол тапқан. Олар көбіне түнде жүріп, күндіз көлеңкеде тыныққан. Болжам бойынша, осындай күмбездердің төбесіндегі мұнарашада май шам жағылған. Жоғары қараңыз: мұнда да мұнараша бар. Бірақ ол әрдайым осында болған ба?",
+        "ru": "Такой купол издалека виден на равнине, и караваны держали на него путь. Шли они в основном ночью, а днём отдыхали в тени. Предполагают, что в башенках на вершине таких куполов зажигали масляную лампу. Посмотрите наверх: здесь башенка тоже есть. Но всегда ли она тут стояла?"
+      }
+    },
+    {
+      "title": {
+        "uz": "1925-yilgi surat",
+        "kk": "1925 жылғы сурет",
+        "ru": "Снимок 1925 года"
+      },
+      "photo": {
+        "file": "/media/foto/03-3-1925.jpg",
+        "caption": {
+          "uz": "Sardoba 1925-yilda.",
+          "kk": "Сардоба 1925 жылы.",
+          "ru": "Сардоба в 1925 году."
+        },
+        "kind": "foto",
+        "author": "Muso Saidjonov",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:Malik_sardoba_in_1925.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Javob eski suratda. Uni Raboti Malik xarobalarini suratga olgan tarixchi Muso Saidjonov 1925-yilda olgan. Peshtoq va gumbaz tanish, ammo tepada minoracha yo‘q. Kirish joyi atrofida tuproq va siniq g‘ishtlar yotibdi. Keyinchalik sardoba puxta ta’mirlangan.",
+        "kk": "Жауабы ескі суретте. Оны Рабат-и Мәліктің қираған орнын суретке түсірген тарихшы Мұса Саиджанов 1925 жылы түсірген. Қақпа мен күмбез таныс, бірақ төбесінде мұнараша жоқ. Кіреберістің айналасында топырақ пен сынған кірпіш жатыр. Кейін сардоба мұқият қалпына келтірілген.",
+        "ru": "Ответ на старой фотографии. Её сделал в 1925 году историк Муса Саиджанов, тот самый, который снимал руины Рабат-и-Малика. Портал и купол знакомые, а башенки на вершине нет. Вокруг входа лежат земля и битый кирпич. Позже сардобу основательно отреставрировали."
+      }
+    },
+    {
+      "title": {
+        "uz": "G‘isht halqalar",
+        "kk": "Кірпіш шеңберлер",
+        "ru": "Кирпичные кольца"
+      },
+      "photo": {
+        "file": "/media/foto/03-4-ichkarida.jpg",
+        "caption": {
+          "uz": "Gumbaz ichkaridan.",
+          "kk": "Күмбездің іші.",
+          "ru": "Купол изнутри."
+        },
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Malik_Sardoba_(18).jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Kirish ochiq bo‘lsa, ravoq ostiga tushing. Pastda yer notekis, ehtiyot bo‘ling. Endi boshingizni ko‘taring. G‘ishtlar halqa-halqa qilib terilgan va yuqoriga chiqqan sari halqalar torayib boradi. Yorug‘lik gumbaz etagidagi uchta darchadan tushadi.",
+        "kk": "Кіреберіс ашық болса, арканың астына түсіңіз. Төменде жер тегіс емес, абай болыңыз. Енді басыңызды көтеріңіз. Кірпіштер шеңбер-шеңбер болып қаланған, жоғарылаған сайын шеңберлер тарыла береді. Жарық күмбездің етегіндегі үш терезеден түседі.",
+        "ru": "Если вход открыт, спуститесь под арку. Внизу неровно, идите осторожно. Теперь поднимите голову. Кирпичи уложены кольцами, и чем выше, тем кольца уже. Свет попадает сюда через три окна у основания купола."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yer ostidagi yo‘l",
+        "kk": "Жер астындағы жол",
+        "ru": "Путь под землёй"
+      },
+      "text": {
+        "uz": "Suv ham bu yerga qorong‘ida kelgan. Uni Zarafshondan koriz, ya’ni yerosti kanali olib kelgan. Kanal ustida ma’lum oraliqda quduqlar qazilgan: ular orqali kanal tekshirilgan va shamollatilgan. Sardobaga yomg‘ir va erigan qor suvi ham yig‘ilgan.",
+        "kk": "Су да мұнда қараңғыда келген. Оны Зарафшаннан кәріз, яғни жерасты арнасы жеткізген. Арнаның үстінен белгілі бір аралықта құдықтар қазылған: солар арқылы арнаны тексеріп, желдетіп отырған. Сардобаға жаңбыр мен еріген қар суы да жиналған.",
+        "ru": "Вода тоже приходила сюда в темноте. Её вёл из Зарафшана кяриз, то есть подземный канал. Над ним через промежутки рыли колодцы: через них канал осматривали и проветривали. Собирали в сардобе и дождевую, и талую воду."
+      }
+    },
+    {
+      "title": {
+        "uz": "Hovuz tubining siri",
+        "kk": "Су қоймасы түбінің сыры",
+        "ru": "Секрет дна"
+      },
+      "photo": {
+        "file": "/media/foto/03-5-hovuz.jpg",
+        "caption": {
+          "uz": "Sardoba tubi.",
+          "kk": "Сардобаның түбі.",
+          "ru": "Дно сардобы."
+        },
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Malik_Sardoba_(19).jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Endi pastga qarang. Suv yerga singib ketmasligi uchun sardobalar tubi qavat-qavat qilib yotqizilgan: ganch aralash g‘isht, saksovul ko‘miri, tuya juni, mol terisi va yana g‘isht. Ko‘mir filtr bo‘lib, tuzni ushlab qolgan. Devor qorishmasiga esa, aytishlaricha, qo‘y suti va tuya juni qo‘shilgan.",
+        "kk": "Енді төмен қараңыз. Су жерге сіңіп кетпес үшін сардобалардың түбі қабат-қабат етіп төселген: ганч қосылған кірпіш, сексеуіл көмірі, түйе жүні, мал терісі және тағы да кірпіш. Көмір сүзгі болып, тұзды ұстап қалған. Ал қабырғаның ерітіндісіне, айтуларынша, қой сүті мен түйе жүні қосылған.",
+        "ru": "А теперь посмотрите вниз. Чтобы вода не ушла в землю, дно сардоб выкладывали слоями: кирпич с ганчем, саксауловый уголь, верблюжья шерсть, шкуры скота и снова кирпич. Уголь служил фильтром и задерживал соль. А в раствор для стен, как рассказывают, добавляли овечье молоко и верблюжью шерсть."
+      }
+    },
+    {
+      "title": {
+        "uz": "Zamzamdek suv",
+        "kk": "Зәмзәмдей су",
+        "ru": "Вода как Замзам"
+      },
+      "text": {
+        "uz": "Mehnat zoye ketmagan. O‘n oltinchi asr yozuvchisi bu suvni Makkadagi muqaddas Zamzam bulog‘i suviga o‘xshatgan. Shunday bo‘lsa ham, odatga ko‘ra, uni ichishdan oldin qaynatishgan.",
+        "kk": "Еңбек текке кетпеген. Он алтыншы ғасырдың жазушысы бұл суды Меккедегі қасиетті Зәмзәм бұлағының суына теңеген. Солай болса да, әдет бойынша оны ішер алдында қайнатқан.",
+        "ru": "Труд не пропал даром. Писатель шестнадцатого века сравнил эту воду с водой священного источника Замзам в Мекке. И всё же перед питьём её по обычаю кипятили."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bugun",
+        "kk": "Бүгін",
+        "ru": "Сегодня"
+      },
+      "text": {
+        "uz": "Sardobaning yoshi bahsli. Odatda uni saroy bilan tengdosh, ya’ni o‘n birinchi asrda qurilgan deyishadi, ammo kirish yonidagi lavhada o‘n to‘rtinchi asr ko‘rsatilgan edi. Bir hisobga ko‘ra, Amudaryo bilan Sirdaryo oralig‘ida 44 ta sardoba bo‘lgan, Karmanada esa atigi bitta. 2023-yildan u Raboti Malik bilan birga YUNESKO Butunjahon merosi ro‘yxatida. Keyingi bekat ancha qadimiyroq: Sarmishsoy qoyalaridagi rasmlar.",
+        "kk": "Сардобаның жасы даулы. Әдетте оны сараймен құрдас, яғни он бірінші ғасырда салынған дейді, бірақ кіреберістегі тақтайшада он төртінші ғасыр көрсетілген еді. Бір есеп бойынша, Әмудария мен Сырдария аралығында 44 сардоба болған, ал Карманада біреу ғана. 2023 жылдан бері ол Рабат-и Мәлікпен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізімінде. Келесі аялдама әлдеқайда көне: Сармысай жартастарындағы суреттер.",
+        "ru": "О возрасте сардобы спорят. Обычно её считают ровесницей дворца, то есть относят к одиннадцатому веку, но на табличке у входа значился четырнадцатый. По одному подсчёту, между Амударьёй и Сырдарьёй было 44 сардобы, а в Кармане только одна. С 2023 года она вместе с Рабат-и-Маликом входит в список Всемирного наследия ЮНЕСКО. Следующая остановка намного древнее: рисунки на скалах Сармышсая."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://ru.wikipedia.org/wiki/%D0%A1%D0%B0%D1%80%D0%B4%D0%BE%D0%B1%D0%B0",
+    "https://yep.uz/ru/2019/08/sardoba-malik-v-uzbekistane-byla-osnovatelno-otrestavrirovana/",
+    "https://www.ancient-history-sites.com/sites/malik-sardoba/",
+    "https://people-travels.com/sights/sardoba-malik",
+    "https://old.asiaplustj.info/news/life/culture/20241101/vsled-za-nasirom-husravom-za-chudesami-drevnei-inzhenerii-vostoka",
+    "https://society.uz/news/detail/news/2430",
+    "https://commons.wikimedia.org/wiki/File:Malik_Sardoba_2_detail.JPG"
+  ],
   "unesco": true,
   "map": {
     "lat": 40.12127,
