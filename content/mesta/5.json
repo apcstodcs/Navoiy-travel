@@ -26,8 +26,171 @@
     "kind": "foto",
     "author": "TwoWings",
     "license": "CC BY 3.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Nurota_mosque_and_source.JPG"
+    "link": "https://commons.wikimedia.org/wiki/File:Nurota_mosque_and_source.JPG",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Suvga eng yaqin turgan bino Juma masjidi. Endi aksga emas, suvning ichiga qarang.",
+    "kk": "Суға ең жақын тұрған ғимарат — Жұма мешіті. Енді бейнеге емес, судың ішіне қараңыз.",
+    "ru": "Ближе всего к воде стоит мечеть Джума. А теперь посмотрите не на отражение, а вглубь."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Tutilmaydigan baliqlar",
+        "kk": "Ешкім ауламайтын балықтар",
+        "ru": "Рыбы, которых не ловят"
+      },
+      "photo": {
+        "file": "/media/foto/05-2-baliqlar.jpg",
+        "caption": {
+          "uz": "Chashmaning muqaddas baliqlari.",
+          "kk": "Чашманың қасиетті балықтары.",
+          "ru": "Священные рыбы Чашмы."
+        },
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_holy_fish_2.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "Tiniq suvda gala-gala baliq suzib yuradi. Bu qorabaliq, ruschasi «marinka». Bu yerda uni muqaddas deb bilishadi: tutishmaydi, yeyishmaydi va boqishmaydi. Taqiqning amaliy sababi ham bor, chunki bu baliqning uvildirig‘i zaharli. Buloq suvi esa qishin-yozin bir xil, yigirma daraja atrofida.",
+        "kk": "Мөлдір суда үйір-үйір балық жүзіп жүреді. Бұл — көкбас, орысшасы «маринка». Мұнда оны қасиетті санайды: ауламайды, жемейді және жем бермейді. Тыйымның іс жүзіндегі себебі де бар, өйткені бұл балықтың уылдырығы улы. Ал бұлақ суы қысы-жазы бірдей, жиырма градус шамасында.",
+        "ru": "В прозрачной воде ходят целые стаи. Это маринка. Здесь её считают священной: не ловят, не едят и не кормят. У запрета есть и практический смысл, ведь икра маринки ядовита. А вода в роднике зимой и летом одинаковая, около двадцати градусов."
+      }
+    },
+    {
+      "title": {
+        "uz": "Osmondan tushgan nur",
+        "kk": "Көктен түскен нұр",
+        "ru": "Свет, упавший с неба"
+      },
+      "text": {
+        "uz": "Suv bu yerga qayerdan kelgan? Rivoyatga ko‘ra, qadimda osmondan nur sochib turgan tosh tushgan va o‘sha joydan buloq otilib chiqqan. «Nur» so‘zi shahar nomida ham bor. «Ota» esa bu yerda hurmat bilan aytiladigan so‘z, avliyolarni ham shunday atashadi.",
+        "kk": "Су мұнда қайдан келген? Аңыз бойынша, ерте заманда көктен нұр шашқан тас түсіп, сол жерден бұлақ атқылап шыққан. «Нұр» сөзі қаланың атауында да бар. Ал «ата» — мұнда құрметпен айтылатын сөз, әулиелерді де солай атайды.",
+        "ru": "Откуда здесь вода? По легенде, в древности с неба упал камень, от которого исходил свет, и на этом месте забил родник. Слово «нур», то есть «свет», осталось и в названии города. А «ата», «отец», здесь говорят с почтением, так называют и святых."
+      }
+    },
+    {
+      "title": {
+        "uz": "Besh barmoq",
+        "kk": "Бес саусақ",
+        "ru": "Пять пальцев"
+      },
+      "photo": {
+        "file": "/media/foto/05-3-beshpanja.jpg",
+        "caption": {
+          "uz": "Beshpanja qudug‘ining ichi.",
+          "kk": "Бешпанжа құдығының іші.",
+          "ru": "Внутри колодца Бешпанджа."
+        },
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_the_dwell.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "Endi Beshpanja qudug‘iga qarang. Chuqurligi olti metrcha, suvi esa buloqqa qo‘shiladi. Nomi «besh barmoq» degani. Aytishlaricha, quduq tubi qo‘lning orqasiga o‘xshaydi. Suratga tikilib qarang: qoramtir suvda ham baliqlarning soyasi ko‘rinadi.",
+        "kk": "Енді Бешпанжа құдығына қараңыз. Тереңдігі алты метрдей, ал суы бұлаққа қосылады. Атауы «бес саусақ» дегенді білдіреді. Айтуларынша, құдықтың түбі қолдың сыртына ұқсайды. Суретке үңіліп қараңыз: қараңғы суда да балықтардың көлеңкесі көрінеді.",
+        "ru": "Теперь загляните в колодец Бешпанджа. Его глубина около шести метров, а вода из него уходит в родник. Название означает «пять пальцев». Говорят, что дно колодца похоже на тыльную сторону ладони. Присмотритесь к снимку: в тёмной воде тоже видны тени рыб."
+      }
+    },
+    {
+      "title": {
+        "uz": "Butun shaharga suv",
+        "kk": "Бүкіл қалаға су",
+        "ru": "Вода для всего города"
+      },
+      "text": {
+        "uz": "Quduqdan to‘rtta katta ariq boshlanadi va suv Nurota hovlilariga tarqaladi. Atrofdagi tog‘larda esa o‘rta asrlarda uch yuzga yaqin koriz bo‘lgani yozib qoldirilgan. Bu Malik sardobasiga suv keltirgan yerosti kanalining aynan o‘zi kabi inshootlar.",
+        "kk": "Құдықтан төрт үлкен арық басталып, су Нұрата аулаларына тарайды. Ал айналадағы тауларда орта ғасырларда үш жүзге жуық кәріз болғаны жазылып қалған. Бұлар — Мәлік сардобасына су жеткізген жерасты арнасы сияқты құрылыстар.",
+        "ru": "От колодца отходят четыре больших арыка, и вода расходится по дворам Нураты. А в окрестных горах, как пишут средневековые источники, было около трёхсот кяризов. Это такие же подземные каналы, как тот, что вёл воду к сардобе Малик."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qirq ustun",
+        "kk": "Қырық баған",
+        "ru": "Сорок колонн"
+      },
+      "photo": {
+        "file": "/media/foto/05-4-chilustun.jpg",
+        "caption": {
+          "uz": "Juma masjidi 2012-yilda.",
+          "kk": "Жұма мешіті 2012 жылы.",
+          "ru": "Мечеть Джума в 2012 году."
+        },
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Tchil_Ustun_mosque_2.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "Suv bo‘yidagi Juma masjidini Chilustun, ya’ni «qirq ustun» ham deyishadi. Ustunlarni o‘zingiz sanab ko‘ring. Gumbazining eni 16 metrga yetadi. Bu yerdagi ilk masjidni to‘qqizinchi asrga oid deyishadi, keyin u bir necha marta qayta qurilgan. Bu surat 2012-yilda olingan, sahifa boshidagisi esa 2008-yilda. Ularni solishtiring: nima o‘zgargan?",
+        "kk": "Су жағасындағы Жұма мешітін Чилустун, яғни «қырық баған» деп те атайды. Бағандарды өзіңіз санап көріңіз. Күмбезінің ені 16 метрге жетеді. Мұндағы алғашқы мешітті тоғызыншы ғасырға жатқызады, кейін ол бірнеше рет қайта салынған. Бұл сурет 2012 жылы түсірілген, ал беттің басындағысы — 2008 жылы. Оларды салыстырыңыз: не өзгерген?",
+        "ru": "Мечеть Джума у воды называют ещё Чиль-Устун, «сорок колонн». Посчитайте их сами. Купол в ширину достигает 16 метров. Первую мечеть на этом месте относят к девятому веку, потом её не раз перестраивали. Этот снимок сделан в 2012 году, а тот, что в начале страницы, в 2008-м. Сравните их: что изменилось?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Ming yillik ziyorat",
+        "kk": "Мың жылдық зиярат",
+        "ru": "Паломники тысячу лет назад"
+      },
+      "text": {
+        "uz": "Bu yerga ziyoratchilar ming yildan beri keladi. O‘ninchi asr tarixchisi Narshaxiy buxoroliklar har yili Nurga ziyoratga borishini yozgan. Qaytganlarni bezatilgan shahar kutib olgan. Buloq yonida Nur ota qabri bor. Uni ko‘pincha so‘fiy Abul Hasan Nuriy deb atashadi, ammo olimlar bunga shubha qiladi.",
+        "kk": "Мұнда зияратшылар мың жылдан бері келеді. Оныншы ғасырдың тарихшысы Наршахи бұхаралықтардың жыл сайын Нұрға зияратқа баратынын жазған. Қайтқандарды безендірілген қала қарсы алған. Бұлақтың жанында Нұр ата қабірі бар. Оны көбіне сопы Әбул Хасан Нури деп атайды, бірақ ғалымдар бұған күмәнданады.",
+        "ru": "Паломники приходят сюда уже тысячу лет. Историк десятого века Наршахи писал, что жители Бухары каждый год ездят в Нур на поклонение. Вернувшихся встречал украшенный город. Рядом с родником находится могила Нур-ата. Его часто называют суфием Абуль-Хасаном Нури, но учёные в этом сомневаются."
+      }
+    },
+    {
+      "title": {
+        "uz": "Buloq ustidagi qal’a",
+        "kk": "Бұлақ үстіндегі қамал",
+        "ru": "Крепость над родником"
+      },
+      "photo": {
+        "file": "/media/foto/05-5-qala.jpg",
+        "caption": {
+          "uz": "Tepalikdagi Nur qal’asi xarobalari.",
+          "kk": "Төбедегі Нұр қамалының қирандылары.",
+          "ru": "Руины крепости Нур на холме."
+        },
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Alexander_the_Great_fortress_1.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "Endi tepalikka qarang. Bunday suvni qo‘riqlash kerak edi, shuning uchun uning ustida Nur qal’asi turgan. Rivoyatda uni Iskandar Zulqarnayn qurdirgan deyiladi, ammo ayrim tarixchilar saqlanib qolgan devorlarni ancha keyingi davrga oid deb biladi. Yonbag‘irdagi oq toshlarga e’tibor bering: odamlar ulardan yozuvlar terib chiqqan. Yuqoridan butun shahar ko‘rinadi, faqat so‘qmoq tik, shoshilmang.",
+        "kk": "Енді төбеге қараңыз. Мұндай суды күзету керек болған, сондықтан оның үстінде Нұр қамалы тұрған. Аңызда оны Ескендір Зұлқарнайын салдырған делінеді, бірақ кейбір тарихшылар сақталған қабырғаларды әлдеқайда кейінгі кезеңге жатқызады. Беткейдегі ақ тастарға назар аударыңыз: адамдар олардан жазулар құрап шыққан. Жоғарыдан бүкіл қала көрінеді, тек соқпақ тік, асықпаңыз.",
+        "ru": "Теперь поднимите взгляд на холм. Такую воду нужно было охранять, поэтому над ней стояла крепость Нур. По преданию, её построил Александр Македонский, но некоторые историки относят уцелевшие стены к гораздо более позднему времени. Обратите внимание на белые камни на склоне: люди выложили из них надписи. Сверху виден весь город, только тропа крутая, не спешите."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bugun",
+        "kk": "Бүгін",
+        "ru": "Сегодня"
+      },
+      "text": {
+        "uz": "2018-yilda majmua atrofi kengaytirilib, obodonlashtirildi, shuning uchun ba’zi joylar suratdagidan boshqacha ko‘rinishi mumkin. O‘zgarmagani suv: u hamon oqyapti va odamlar hamon uning yoniga keladi. Uni yaxshilab eslab qoling. Keyingi bekatda suv deyarli yo‘q: oldinda Qizilqum.",
+        "kk": "2018 жылы кешеннің айналасы кеңейтіліп, абаттандырылды, сондықтан кейбір жерлер суреттегіден өзгеше көрінуі мүмкін. Өзгермегені — су: ол әлі ағып жатыр, адамдар әлі де оның жанына келеді. Оны жақсылап есте сақтаңыз. Келесі аялдамада су жоқтың қасы: алда — Қызылқұм.",
+        "ru": "В 2018 году территорию вокруг комплекса расширили и благоустроили, поэтому кое-что может выглядеть иначе, чем на снимках. Не изменилась вода: она всё так же течёт, и люди всё так же приходят к ней. Запомните её хорошенько. На следующей остановке воды почти нет: впереди Кызылкум."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://eurasia.travel/?p=32252",
+    "https://uzbekistan.travel/en/o/chashma-complex",
+    "https://www.advantour.com/rus/uzbekistan/nurata/chashma-complex.htm",
+    "https://cyberleninka.ru/article/n/the-historical-and-natural-geographical-aspects-of-nurota",
+    "https://president.uz/oz/lists/view/2422"
+  ],
   "unesco": false,
   "map": {
     "lat": 40.55563,
