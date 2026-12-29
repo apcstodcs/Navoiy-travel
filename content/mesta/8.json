@@ -1,0 +1,191 @@
+{
+  "number": 8,
+  "published": true,
+  "name": {
+    "ru": "Мечеть Чилустун",
+    "uz": "Chilustun masjidi",
+    "kk": "Чилустун мешіті"
+  },
+  "short": {
+    "ru": "Резьба по мрамору и дереву у родника Чашма.",
+    "uz": "Chashma bo‘yidagi marmar va yog‘och o‘ymakorligi.",
+    "kk": "Чашма бұлағы басындағы мәрмәр мен ағаш оюлары."
+  },
+  "text": {
+    "ru": "В мечети Чилустун в Нурате присмотритесь к двум видам резьбы. Мраморные украшения выполнил Абдурайим Турдиев, камнерез из Газгана. Над деревянными деталями работал мастер Шамс. Сравните, как свет подчёркивает узор на камне и на дереве.",
+    "uz": "Nurotadagi Chilustun masjidida ikki xil o‘ymakorlikka e’tibor bering. Marmar bezaklarni g‘ozg‘onlik sangtarosh Abdurayim Turdiyev ishlagan. Yog‘och o‘ymakorligi esa usta Shamsning ishi. Yorug‘lik tosh va yog‘ochdagi naqshlarni qanday ajratib ko‘rsatadi?",
+    "kk": "Нұратадағы Чилустун мешітінде оюдың екі түріне назар аударыңыз. Мәрмәр әшекейлерді Ғозғоннан келген тас шебері Абдурайым Тұрдиев жасаған. Ағашқа ойған өрнектер Шамс ұстаның қолынан шыққан. Жарық тас пен ағаштағы оюды қалай айқындайды?"
+  },
+  "audio": {
+    "ru": "/media/audio/08-ru.mp3",
+    "uz": "/media/audio/08-uz.mp3",
+    "kk": "/media/audio/08-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/08-chilustun.jpg",
+    "kind": "foto",
+    "author": "Faqscl",
+    "license": "CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Panjvakhta_mosque_3.JPG",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Qirqmi yoki o‘n olti?",
+        "kk": "Қырық па, он алты ма?",
+        "ru": "Сорок или шестнадцать?"
+      },
+      "photo": {
+        "file": "/media/foto/08-2-ustunlar.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Panjvakhta_mosque_8_inside.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Masjid ichidagi ustunlar va ravoqlar, 2012-yil.",
+          "kk": "Мешіт ішіндегі тіректер мен аркалар, 2012 жыл.",
+          "ru": "Столбы и арки внутри мечети, 2012 год."
+        }
+      },
+      "text": {
+        "uz": "Ichkariga kirish mumkin bo‘lsa, ustunlarni sanab ko‘ring. Tavsiflarda ular o‘n oltita deyilgan, garchi ba’zi yo‘l ko‘rsatkichlar qirqta yog‘och ustun haqida yozsa ham. Sharqda «qirq» ko‘pincha shunchaki «juda ko‘p» degani. Oppoq ustunlar orasida yuring: har qadamda manzara o‘zgaradi.",
+        "kk": "Ішке кіруге болса, бағандарды санап көріңіз. Сипаттамаларда олар он алты делінген, дегенмен кейбір жолсілтемелер қырық ағаш баған туралы жазады. Шығыста «қырық» көбіне жай ғана «өте көп» дегенді білдіреді. Аппақ тіректердің арасымен жүріңіз: әр қадам сайын көрініс өзгереді.",
+        "ru": "Если вход открыт, посчитайте опоры сами. В описаниях мечети их шестнадцать, хотя некоторые путеводители пишут о сорока деревянных колоннах. На Востоке «сорок» часто значит просто «очень много». Пройдите между белыми столбами: с каждым шагом вид меняется."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yigirma besh gumbaz",
+        "kk": "Жиырма бес күмбез",
+        "ru": "Двадцать пять куполов"
+      },
+      "text": {
+        "uz": "Endi yuqoriga qarang. Tomni bitta katta gumbaz emas, yigirma beshta kichik gumbaz yopib turadi. Ularda darchalar qoldirilgan, kunduzgi yorug‘lik ichkariga o‘shalardan tushgan.",
+        "kk": "Енді жоғары қараңыз. Төбені бір үлкен күмбез емес, жиырма бес шағын күмбез жауып тұр. Оларда саңылаулар қалдырылған, күндізгі жарық ішке солар арқылы түскен.",
+        "ru": "Теперь поднимите голову. Крышу держит не один большой купол, а двадцать пять небольших. В них оставили отверстия, и дневной свет попадал внутрь сверху."
+      }
+    },
+    {
+      "title": {
+        "uz": "Marmar mehrob",
+        "kk": "Мәрмәр михраб",
+        "ru": "Мраморный михраб"
+      },
+      "photo": {
+        "file": "/media/foto/08-3-mehrob.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Panjvakhta_mosque_6_mihrab.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Mehrob ustidagi naqsh va yozuv.",
+          "kk": "Михраб үстіндегі өрнек пен жазу.",
+          "ru": "Роспись и надпись над михрабом."
+        }
+      },
+      "text": {
+        "uz": "Yorug‘likka ergashib, g‘arbiy devorga boring. Bu yerda mehrob, ya’ni qibla tomonni ko‘rsatuvchi tokcha bor. Marmar mehrobni Abdurayim Turdiyevning eng yaxshi ishi deb bilishadi. Uning atrofidagi moviy naqshlar va arabcha yozuvga ham qarang.",
+        "kk": "Жарықпен бірге батыс қабырғаға барыңыз. Мұнда михраб, яғни құбыланы көрсететін қуыс бар. Мәрмәр михрабты Абдурайым Тұрдиевтің ең үздік жұмысы деп санайды. Оның айналасындағы көк өрнектер мен арабша жазуға да қараңыз.",
+        "ru": "Идите за светом к западной стене. Там михраб, ниша, которая показывает направление на Мекку. Мраморный михраб считают лучшей работой Абдурайима Турдиева. Рассмотрите и голубую роспись вокруг него, и арабскую надпись."
+      }
+    },
+    {
+      "title": {
+        "uz": "Uch marta qurilgan",
+        "kk": "Үш рет салынған",
+        "ru": "Построена трижды"
+      },
+      "text": {
+        "uz": "Bunday mehrobni kimlar qurdirgan? Masjid bu yerda uch marta tiklangan deyishadi: to‘qqizinchi va o‘n oltinchi asrlarda hamda yigirmanchi asr boshida. Peshtoqda 1903–1904-yillar yozilgan. So‘nggi qurilishni eshon Tursunxo‘ja boshlagan, uni buxorolik me’mor Abdushukur boshqargan. Yonida nurotalik ustalar Rahmonqul, Xo‘ja, Rustam va Qalandar ishlagan.",
+        "kk": "Мұндай михрабты кімдер салдырған? Мешіт мұнда үш рет тұрғызылған дейді: тоғызыншы және он алтыншы ғасырларда, сондай-ақ жиырмасыншы ғасырдың басында. Қақпа маңдайшасында 1903–1904 жылдар жазылған. Соңғы құрылысты ишан Тұрсынқожа бастаған, оны бұхаралық сәулетші Абдушүкір басқарған. Қасында нұраталық шеберлер Рахманқұл, Қожа, Рүстем және Қаландар еңбек еткен.",
+        "ru": "Кто же всё это построил? Считают, что мечеть возводили здесь трижды: в девятом веке, в шестнадцатом и в начале двадцатого. На портале указаны 1903–1904 годы. Последнюю стройку затеял ишан Турсунходжа, а вёл её бухарский зодчий Абдушукур. С ним работали мастера из Нураты: Рахмонкул, Ходжа, Рустам и Каландар."
+      }
+    },
+    {
+      "title": {
+        "uz": "Minora va quyosh soati",
+        "kk": "Мұнара мен күн сағаты",
+        "ru": "Башенка и солнечные часы"
+      },
+      "text": {
+        "uz": "Tashqariga chiqib, peshtoq ustiga qarang. Moviy gumbazchali minoraning balandligi olti metrcha. Ichida aylanma zina bor, muazzin undan chiqib azon aytgan. Namoz vaqtini quyosh ham ko‘rsatgan: masjid tavsifida qadimgi quyosh soati o‘rni eslatiladi.",
+        "kk": "Сыртқа шығып, қақпаның үстіне қараңыз. Көгілдір күмбезді мұнараның биіктігі алты метрдей. Ішінде бұрама баспалдақ бар, азаншы сонымен көтеріліп азан шақырған. Намаз уақытын күн де көрсеткен: мешіт сипаттамасында көне күн сағатының орны аталады.",
+        "ru": "Выйдите наружу и посмотрите поверх портала. Башенка с бирюзовым куполом поднимается примерно на шесть метров. Внутри винтовая лестница, по ней муэдзин выходил звать на молитву. Время молитвы подсказывало и солнце: в описании мечети упомянуто место старинных солнечных часов."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bug‘doy va gilamlar",
+        "kk": "Бидай мен кілемдер",
+        "ru": "Зерно и ковры"
+      },
+      "text": {
+        "uz": "Bir zamonlar azon ovozi tingan. Sovet davrida masjid omborga aylantirilgan: avval bug‘doy, keyin kimyoviy moddalar saqlangan. 1970-yillarda bu yerda gilam to‘qishgan. 2009–2010-yillarda bino katta ta’mirdan chiqqan va yana masjid bo‘lib xizmat qilmoqda.",
+        "kk": "Бір кездері азан үні тынған. Кеңес заманында мешітті қоймаға айналдырған: алдымен бидай, кейін химикаттар сақталған. 1970-жылдары мұнда кілем тоқыған. 2009–2010 жылдары ғимарат күрделі жөндеуден өтіп, қайтадан мешіт болып тұр.",
+        "ru": "Было время, когда этот голос смолк. В советские годы в мечети устроили склад: сначала хранили пшеницу, потом химикаты. В 1970-х здесь ткали ковры. В 2009–2010 годах здание основательно отремонтировали, и теперь это снова мечеть."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ikki qo‘shni",
+        "kk": "Екі көрші",
+        "ru": "Две соседки"
+      },
+      "photo": {
+        "file": "/media/foto/08-4-ikki-masjid.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_general_view_1.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Oldinda Panjvaqta, orqada Chilustun.",
+          "kk": "Алдыңғысы — Панжвақта, артқысы — Чилустун.",
+          "ru": "Впереди Панджвакта, за ней Чилустун."
+        }
+      },
+      "text": {
+        "uz": "Ketishdan oldin yoningizdagi binoga qarang. Katta g‘isht gumbazli va yog‘och ayvonli masjid Panjvaqta, moviy gumbazchali esa Chilustun. Ularni tez-tez adashtirishadi, hatto suratlar ostidagi yozuvlarda ham. Endi siz adashmaysiz. Panjvaqtaning ham o‘z hikoyasi bor.",
+        "kk": "Кетер алдында қасыңыздағы ғимаратқа қараңыз. Үлкен кірпіш күмбезі мен ағаш айваны бар мешіт — Панжвақта, ал көгілдір күмбезшелісі — Чилустун. Оларды жиі шатастырады, тіпті суреттердің астындағы жазуларда да. Енді сіз шатастырмайсыз. Панжвақтаның да өз әңгімесі бар.",
+        "ru": "Перед уходом посмотрите на соседнее здание. Мечеть с большим кирпичным куполом и деревянным айваном называется Панджвакта, а с бирюзовыми куполами — Чилустун. Их часто путают, даже в подписях к фотографиям. Теперь вы не ошибётесь. У Панджвакты есть и своя история."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/%D0%A1hilustun_masjidi",
+    "https://uz.wikipedia.org/wiki/Chashma_majmuasi",
+    "https://meros.uz/object/muqaddas-chashma-bulogi",
+    "https://uzbekistan.travel/ru/o/kompleks-chashma/"
+  ],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.55557,
+    "lng": 65.68057,
+    "approx": true
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "arch",
+  "related": [
+    5,
+    16
+  ],
+  "bridge": {
+    "uz": "Masjidning nomi esa o‘ymakorlik haqida emas: «chil ustun» forschada «qirq ustun» degani.",
+    "kk": "Ал мешіттің атауы ою туралы емес: «чил устун» парсыша «қырық баған» дегенді білдіреді.",
+    "ru": "А вот название мечети не о резьбе: «чил устун» по-персидски значит «сорок колонн»."
+  }
+}

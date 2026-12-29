@@ -1,0 +1,175 @@
+{
+  "number": 10,
+  "published": true,
+  "name": {
+    "ru": "Кяризы Нураты",
+    "uz": "Nurota korizlari",
+    "kk": "Нұрата кәріздері"
+  },
+  "short": {
+    "ru": "Как подземная вода с предгорий попадала на поля.",
+    "uz": "Tog‘ etagidagi yerosti suvi dalaga qanday yetgan?",
+    "kk": "Тау етегіндегі жерасты суы егістікке қалай жеткен?"
+  },
+  "text": {
+    "ru": "Как в Нурате проверяли течение воды под землёй? В один колодец бросали солому и ждали её появления в следующем. Колодцы соединял подземный канал. Так кяриз доставлял воду к полям, а сверху был виден лишь ряд колодцев.",
+    "uz": "Nurotada yer ostidagi suv oqimini qanday tekshirishgan? Bir quduqqa somon tashlab, keyingi quduqda uning suv yuziga chiqishini kutishgan. Quduqlarni yer osti yo‘li bog‘lab turgan. Koriz orqali suv dalalarga yetib borgan.",
+    "kk": "Нұратада жер астындағы судың ағысын қалай тексерген? Бір құдыққа сабан тастап, келесі құдықтан оның көрінуін күткен. Құдықтарды жер астындағы арна жалғап тұрған. Осы кәріз арқылы су егістікке жеткен."
+  },
+  "audio": {
+    "ru": "/media/audio/10-ru.mp3",
+    "uz": "/media/audio/10-uz.mp3",
+    "kk": "/media/audio/10-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/10-ariq.jpg",
+    "kind": "foto",
+    "author": "Carpodacus",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Ancient_irrigation_system_in_Nurata.jpg",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Uch yuz oltmish olti ariq",
+        "kk": "Үш жүз алпыс алты арна",
+        "ru": "Триста шестьдесят шесть каналов"
+      },
+      "text": {
+        "uz": "Rivoyatda bu ishni ham Iskandar Zulqarnaynga bog‘lashadi. U qurigan dalalarni ko‘rib, daryo yer ostidan oqadi, degan emish. Qo‘shini esa 366 ta yo‘l qazgan ekan. Bu afsona, lekin bitta narsa rost: suv chindan ham yer ostida edi.",
+        "kk": "Аңыз бұл істі де Ескендір Зұлқарнайынға телиді. Ол қураған егістікті көріп, өзен жер астымен ағып жатыр деген екен. Ал әскері 366 арна қазыпты. Бұл — аңыз, бірақ бір нәрсе рас: су шынымен де жер астында болған.",
+        "ru": "Легенда и это приписывает Александру Македонскому. Он будто бы увидел сухие поля и сказал, что река течёт под землёй. А его войско прорыло 366 каналов. Это предание, но одно в нём верно: вода действительно была внизу."
+      }
+    },
+    {
+      "title": {
+        "uz": "Koriz qanday ishlaydi",
+        "kk": "Кәріз қалай жұмыс істейді",
+        "ru": "Как работает кяриз"
+      },
+      "photo": {
+        "file": "/media/foto/10-art.png",
+        "kind": "risunok",
+        "author": "Navoiy Travel",
+        "caption": {
+          "uz": "Rasm: quduqlar qatori va dalaga chiqqan suv.",
+          "kk": "Сурет: құдықтар қатары мен егістікке шыққан су.",
+          "ru": "Рисунок: цепочка колодцев и вода, вышедшая к полям."
+        }
+      },
+      "text": {
+        "uz": "Tog‘ etagida suv chiqquncha quduq qazilgan. So‘ng undan dalaga tomon salgina qiya yo‘l ochilgan, suv o‘zi oqib kelgan. Har bir necha metrda yana quduq bor: tuproqni shulardan chiqarishgan, keyin yo‘lni tozalashgan. Yo‘lning o‘zi odam o‘ta oladigan kenglikda bo‘lgan.",
+        "kk": "Тау етегінде су шыққанша құдық қазылған. Содан кейін одан егістікке қарай сәл еңіс жол ашылған, су өзі ағып келген. Әр бірнеше метр сайын тағы құдық бар: топырақты солар арқылы шығарған, кейін арнаны тазалаған. Жолдың өзі адам өтетіндей болған.",
+        "ru": "У подножия гор рыли колодец до воды. Потом от него к полям вели ход с небольшим уклоном, и вода шла сама. Через каждые несколько метров был ещё один колодец: через них поднимали землю, а позже чистили канал. Сам ход делали таким, чтобы в нём мог пройти человек."
+      }
+    },
+    {
+      "title": {
+        "uz": "Har birining o‘z nomi bor",
+        "kk": "Әрқайсысының өз аты бар",
+        "ru": "У каждого своё имя"
+      },
+      "text": {
+        "uz": "Bunday yo‘lni qazish og‘ir mehnat edi, shuning uchun korizlarga daryodek nom berishgan: To‘vboy, Kunchi, Sotilg‘on. Dehqonlarning eslashicha, 1950–1960-yillarda bitta koriz 40–50 gektargacha yerni sug‘organ. Bu oltmishtacha futbol maydoni demakdir.",
+        "kk": "Мұндай арнаны қазу ауыр еңбек болған, сондықтан кәріздерге өзендей ат қойған: Товбой, Кунчи, Сатылғон. Егіншілердің айтуынша, 1950–1960 жылдары бір кәріз 40–50 гектарға дейін жер суарған. Бұл — алпыстай футбол алаңы.",
+        "ru": "Рыть такой ход было тяжело, поэтому кяризам давали имена, как рекам: Товбой, Кунчи, Сатилгон. Крестьяне вспоминали, что в 1950–1960-х годах один кяриз поил до 40–50 гектаров земли. Это примерно шестьдесят футбольных полей."
+      }
+    },
+    {
+      "title": {
+        "uz": "Hali ham oqayotgan suv",
+        "kk": "Әлі ағып жатқан су",
+        "ru": "Вода, которая ещё течёт"
+      },
+      "text": {
+        "uz": "Bugun ko‘p korizlar tashlab qo‘yilgan yoki yopilgan. Ammo Kalta korizda suv hali ham oqadi, uni sayyohlarga ko‘rsatishadi. Mahalliy yo‘lboshchi bilan boring. Eski quduq labiga yaqinlashmang va pastga tushmang: tuproq o‘pirilishi mumkin.",
+        "kk": "Бүгінде көп кәріз қараусыз қалған немесе жабылған. Бірақ Калта кәрізде су әлі ағып жатыр, оны туристерге көрсетеді. Жергілікті жолбасшымен барыңыз. Ескі құдықтың ернеуіне жақындамаңыз және төмен түспеңіз: топырақ опырылуы мүмкін.",
+        "ru": "Сегодня многие кяризы заброшены или законсервированы. Но в Калта-кяризе вода течёт до сих пор, и его показывают туристам. Идите туда с местным проводником. Не подходите к краю старых колодцев и не спускайтесь в них: земля может обвалиться."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yorug‘likka chiqqan suv",
+        "kk": "Жарыққа шыққан су",
+        "ru": "Вода, вышедшая на свет"
+      },
+      "photo": {
+        "file": "/media/foto/10-2-buloq.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_pond.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Chashma buloq hovuzi, 2012-yil.",
+          "kk": "Чашма бұлағының хауызы, 2012 жыл.",
+          "ru": "Водоём родника Чашма, 2012 год."
+        }
+      },
+      "text": {
+        "uz": "Yer osti suvini xavfsiz ko‘rmoqchi bo‘lsangiz, Chashma buloq bo‘yiga boring. Bu yerda u o‘zi yer yuziga chiqadi: tiniq, sovuqqina va jimgina. Sahifa boshidagi suratda esa majmuaning eski arig‘i. Undan suv qaysi tomonga oqayotganini toping.",
+        "kk": "Жерасты суын қауіпсіз көргіңіз келсе, Чашма бұлағының басына барыңыз. Мұнда ол жер бетіне өзі шығады: мөлдір, салқын әрі тынық. Ал беттің басындағы суретте кешеннің ескі арығы. Судың қай жаққа ағып жатқанын табыңыз.",
+        "ru": "Хотите безопасно увидеть подземную воду — подойдите к роднику Чашма. Здесь она сама выходит наверх, прозрачная и тихая. А на снимке в начале страницы — старинный канал комплекса. Найдите, в какую сторону по нему бежит вода."
+      }
+    },
+    {
+      "title": {
+        "uz": "Suv chizgan shahar",
+        "kk": "Су сызған қала",
+        "ru": "Город, который нарисовала вода"
+      },
+      "photo": {
+        "file": "/media/foto/10-3-shahar.jpg",
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurata_town.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Nurota tepalikdan, 2015-yil.",
+          "kk": "Нұрата төбеден қарағанда, 2015 жыл.",
+          "ru": "Нурата с холма, 2015 год."
+        }
+      },
+      "text": {
+        "uz": "Tepadan qarasangiz, suv qayerga yetgani darrov bilinadi: daraxtlar o‘shanda o‘sadi. Nurota shu yashil chiziqlar atrofida qurilgan. Malik sardobasiga ham suvni koriz olib kelgan. Cho‘lda bunday yashirin yo‘l shahar va karvonni bir xilda asragan.",
+        "kk": "Жоғарыдан қарасаңыз, судың қайда жеткені бірден білінеді: ағаштар сол жерде өседі. Нұрата осы жасыл сызықтардың айналасына салынған. Мәлік сардобасына да суды кәріз жеткізген. Шөлде мұндай жасырын жол қаланы да, керуенді де аман сақтаған.",
+        "ru": "Сверху сразу видно, куда дошла вода: там растут деревья. Нурата построена вокруг этих зелёных полос. Кяриз поил и сардобу Малик. В пустыне такая скрытая дорога воды берегла и город, и караваны."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://en.wikipedia.org/wiki/Nurota",
+    "https://bektour.uz/nurata",
+    "https://cyberleninka.ru/article/n/the-historical-and-natural-geographical-aspects-of-nurota"
+  ],
+  "unesco": false,
+  "source": "https://gazeta.norma.uz/publish/doc/text137408_nuratinskie_kyarizy?paper=ntv",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.55521,
+    "lng": 65.68049,
+    "approx": true
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "history",
+  "related": [
+    5,
+    3
+  ],
+  "bridge": {
+    "uz": "Somon qorong‘ida suzgan, odamlar esa yuqorida kutgan. Xo‘sh, bu suvni yer ostidan kim o‘tkazgan?",
+    "kk": "Сабан қараңғыда жүзген, ал адамдар жоғарыда күткен. Сонда бұл суды жер астымен кім жүргізген?",
+    "ru": "Соломинка плыла в темноте, а люди ждали наверху. Кто же провёл эту воду под землёй?"
+  }
+}

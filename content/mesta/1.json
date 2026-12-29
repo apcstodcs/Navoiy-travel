@@ -190,5 +190,15 @@
     "kk": false,
     "ru": false,
     "map": true
-  }
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "arch",
+  "related": [
+    13,
+    12
+  ]
 }

@@ -1,0 +1,156 @@
+{
+  "number": 29,
+  "published": true,
+  "name": {
+    "ru": "Памятник Алишеру Навои",
+    "uz": "Alisher Navoiy haykali",
+    "kk": "Әлішер Науаи ескерткіші"
+  },
+  "short": {
+    "ru": "Место встречи горожан у памятника поэту.",
+    "uz": "Shahar ahlining shoir haykali yonidagi uchrashuvi.",
+    "kk": "Қала тұрғындарының ақын ескерткіші түбіндегі кездесуі."
+  },
+  "text": {
+    "ru": "Город и поэт носят одно имя. В год 580-летия со дня рождения Алишера Навои у памятника в Навои собрались учёные, молодёжь и сотрудники горно-металлургического комбината. Встреча началась с возложения цветов.",
+    "uz": "Shahar ulug‘ shoirning nomi bilan ataladi. Alisher Navoiy tavalludining besh yuz sakson yilligi munosabati bilan shoir haykali yonida olimlar, yoshlar va kon-metallurgiya kombinati vakillari yig‘ilishgan. Tadbir haykal poyiga gullar qo‘yish bilan boshlangan.",
+    "kk": "Қалаға ұлы ақынның есімі берілген. Әлішер Науаидың туғанына бес жүз сексен жыл толғанда ескерткіш жанына ғалымдар, жастар мен кен-металлургия комбинатының өкілдері жиналған. Жиын ескерткіш түбіне гүл қоюдан басталған."
+  },
+  "audio": {
+    "ru": "/media/audio/29-ru.mp3",
+    "uz": "/media/audio/29-uz.mp3",
+    "kk": "/media/audio/29-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/29-haykal.jpg",
+    "kind": "foto",
+    "author": "Jamshid Nurkulov",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Navoi_Alisher_Navoiy_haykali.jpg",
+    "edited": true,
+    "caption": {
+      "uz": "Haykal quyosh botayotganda, 2016-yil.",
+      "kk": "Ескерткіш күн батарда, 2016 жыл.",
+      "ru": "Памятник на закате, 2016 год."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Cho‘ldagi yosh shahar",
+        "kk": "Даладағы жас қала",
+        "ru": "Молодой город в степи"
+      },
+      "photo": {
+        "file": "/media/foto/29-2-favvora.jpg",
+        "kind": "foto",
+        "author": "Uz.Baho",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:A.Navoiy_IB-3(2024).jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Navoiydagi favvora, 2024-yil.",
+          "kk": "Науаидағы субұрқақ, 2024 жыл.",
+          "ru": "Фонтан в Навои, 2024 год."
+        }
+      },
+      "text": {
+        "uz": "Shahar 1958-yil sentabrida, Karmana yaqinidagi ochiq dashtda tashkil topgan. Uni konchilar va quruvchilar uchun qurishgan. Yangi shaharga besh asr oldin yashagan shoir nomini berishgan.",
+        "kk": "Қала 1958 жылдың қыркүйегінде, Кармана маңындағы ашық далада құрылған. Оны кеншілер мен құрылысшылар үшін салған. Жаңа қалаға бес ғасыр бұрын өмір сүрген ақынның есімін берген.",
+        "ru": "Город основали в сентябре 1958 года в открытой степи рядом с Карманой. Его строили для горняков и рабочих. И дали ему имя поэта, который жил пятью веками раньше."
+      }
+    },
+    {
+      "title": {
+        "uz": "Hirotlik shoir",
+        "kk": "Гераттық ақын",
+        "ru": "Поэт из Герата"
+      },
+      "text": {
+        "uz": "Alisher Navoiy 1441-yilda Hirotda, hozirgi Afg‘onistonda tug‘ilgan. U vazir ham bo‘lgan. O‘sha davrda she’rni asosan forscha yozishgan, u esa turkiy tilda ham buyuk asarlar yaratish mumkinligini isbotlagan. Shuning uchun uni ko‘p turkiy xalqlar o‘ziniki deb biladi.",
+        "kk": "Әлішер Науаи 1441 жылы Гератта, қазіргі Ауғанстанда туған. Ол уәзір де болған. Сол дәуірде өлеңді негізінен парсыша жазған, ал ол түркі тілінде де ұлы шығармалар жазуға болатынын дәлелдеген. Сондықтан оны көп түркі халқы өзінікі деп біледі.",
+        "ru": "Алишер Навои родился в 1441 году в Герате, в нынешнем Афганистане. Он был ещё и визирем. В те времена стихи писали в основном на персидском, а он доказал, что великие книги можно создавать и на тюркском языке. Поэтому своим его считают многие тюркские народы."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ohang degan ism",
+        "kk": "Әуен деген есім",
+        "ru": "Имя-мелодия"
+      },
+      "photo": {
+        "file": "/media/foto/29-3-bog.jpg",
+        "kind": "foto",
+        "author": "Uz.Baho",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:A.Navoiy_IB-1(2024).jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Alisher Navoiy nomidagi bog‘, 2024-yil.",
+          "kk": "Әлішер Науаи атындағы саябақ, 2024 жыл.",
+          "ru": "Парк имени Алишера Навои, 2024 год."
+        }
+      },
+      "text": {
+        "uz": "«Navo» kuy, ohang degani, «Navoiy» esa shoirning taxallusi. Forscha she’rlariga u boshqa nom, Foniy deb imzo chekkan. Karmanadagi amir Abdulahad ham o‘z taxallusi bilan yozgan: Ojiz.",
+        "kk": "«Наво» — күй, әуен, ал «Науаи» — ақынның лақап аты. Парсыша өлеңдеріне ол басқа атпен, Фани деп қол қойған. Карманадағы әмір Абдулахад та өз лақап атымен жазған: Ажиз.",
+        "ru": "«Наво» значит «мелодия», а «Навои» — псевдоним поэта. Персидские стихи он подписывал другим именем, Фони. Под псевдонимом писал и эмир Абдулахад из Карманы: его звали Ожиз."
+      }
+    },
+    {
+      "title": {
+        "uz": "To‘qqiz metr",
+        "kk": "Тоғыз метр",
+        "ru": "Девять метров"
+      },
+      "text": {
+        "uz": "Haykal shoir tavalludining 560 yilligi munosabati bilan o‘rnatilgan. Balandligi to‘qqiz metr, mualliflari A. Rahmatullayev va P. Podosinnikov. Quyosh botayotganda keling: sahifa boshidagi suratdagidek, faqat qomatning o‘zi qoladi.",
+        "kk": "Ескерткіш ақынның туғанына 560 жыл толуына орай орнатылған. Биіктігі тоғыз метр, авторлары А. Рахматуллаев пен П. Подосинников. Күн батар шақта келіңіз: беттің басындағы суреттегідей, тек тұлғаның өзі қалады.",
+        "ru": "Памятник поставили к 560-летию поэта. Высота — девять метров, авторы А. Рахматуллаев и П. Подосинников. Приходите на закате: останется один силуэт, как на снимке в начале страницы."
+      }
+    },
+    {
+      "title": {
+        "uz": "9-fevral",
+        "kk": "9 ақпан",
+        "ru": "Девятое февраля"
+      },
+      "text": {
+        "uz": "Shoirning tug‘ilgan kuni, 9-fevralda bu yerga gul keltirishadi va g‘azallarini o‘qishadi. Navoiyning bir satrini biladigan odamni toping va o‘qib berishini so‘rang. Shahar qanday paydo bo‘lganini esa kombinat muzeyida bilasiz.",
+        "kk": "Ақынның туған күні, 9 ақпанда мұнда гүл әкеліп, ғазалдарын оқиды. Науаидың бір жолын білетін адамды тауып, оқып беруін сұраңыз. Ал қаланың қалай пайда болғанын комбинат мұражайынан білесіз.",
+        "ru": "В день рождения поэта, 9 февраля, сюда приносят цветы и читают его газели. Найдите человека, который знает хоть строку Навои, и попросите прочесть. А о том, как появился город, расскажет музей комбината."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://ru.wikipedia.org/wiki/%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8_(%D0%B3%D0%BE%D1%80%D0%BE%D0%B4)",
+    "https://uz.wikipedia.org/wiki/Navoiy_(shahar)",
+    "https://scholar.kokanduni.uz/index.php/rb/article/download/901/834/1667"
+  ],
+  "unesco": false,
+  "source": "https://cms.ngmk.uz/ru/home/pressa/469-navoiyda-navoiyxonlik-tadbirlari.html",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Alisher Navoiy haykali, Navoiy shahri, Uzbekistan"
+  },
+  "area": {
+    "ru": "Навои",
+    "uz": "Navoiy",
+    "kk": "Науаи"
+  },
+  "category": "culture",
+  "related": [
+    27,
+    28
+  ],
+  "bridge": {
+    "uz": "Shoir bu shaharni ko‘rmagan: ularni besh asr ajratib turadi.",
+    "kk": "Ақын бұл қаланы көрмеген: оларды бес ғасыр бөліп тұр.",
+    "ru": "Поэт этого города не видел: их разделяют пять веков."
+  }
+}

@@ -203,9 +203,9 @@
         "ru": "Перед дорогой"
       },
       "text": {
-        "uz": "Cho‘lga yolg‘iz va suvsiz kirmang. Suvni ko‘proq oling, bosh kiyim kiying, yo‘ldan uzoqlashsangiz, yo‘l boshlovchi bilan yuring. Ko‘pchilik cho‘lda suv faqat sarob bo‘ladi, deb o‘ylaydi. Keyingi bekat buning aksini ko‘rsatadi: qumlar orasida katta ko‘l yotibdi, uning nomi Aydarko‘l.",
-        "kk": "Шөлге жалғыз және сусыз кірмеңіз. Суды көбірек алыңыз, бас киім киіңіз, жолдан алыстасаңыз, жолбасшымен жүріңіз. Көпшілік шөлде су тек сағым болады деп ойлайды. Келесі аялдама керісінше екенін көрсетеді: құмдардың арасында үлкен көл жатыр, оның аты — Айдаркөл.",
-        "ru": "Не уходите в пустыню в одиночку и без воды. Берите воды с запасом, надевайте головной убор, а вдали от дороги идите только с проводником. Многие думают, что вода в пустыне бывает только миражом. Следующая остановка покажет обратное: среди песков лежит большое озеро, и зовут его Айдаркуль."
+        "uz": "Cho‘lga yolg‘iz va suvsiz kirmang. Suvni ko‘proq oling, bosh kiyim kiying, yo‘ldan uzoqlashsangiz, yo‘l boshlovchi bilan yuring. Ko‘pchilik cho‘lda suv faqat sarob bo‘ladi, deb o‘ylaydi.",
+        "kk": "Шөлге жалғыз және сусыз кірмеңіз. Суды көбірек алыңыз, бас киім киіңіз, жолдан алыстасаңыз, жолбасшымен жүріңіз. Көпшілік шөлде су тек сағым болады деп ойлайды.",
+        "ru": "Не уходите в пустыню в одиночку и без воды. Берите воды с запасом, надевайте головной убор, а вдали от дороги идите только с проводником. Многие думают, что вода в пустыне бывает только миражом."
       }
     }
   ],
@@ -231,5 +231,15 @@
     "kk": false,
     "ru": false,
     "map": false
-  }
+  },
+  "area": {
+    "ru": "Навоийская область",
+    "uz": "Navoiy viloyati",
+    "kk": "Науаи облысы"
+  },
+  "category": "nature",
+  "related": [
+    20,
+    7
+  ]
 }

@@ -1,0 +1,137 @@
+{
+  "number": 25,
+  "published": true,
+  "name": {
+    "ru": "Комплекс Шохимардон",
+    "uz": "Shohimardon majmuasi",
+    "kk": "Шахимардан кешені"
+  },
+  "short": {
+    "ru": "Мраморная чаша и надписи мастеров Газгана.",
+    "uz": "G‘ozg‘ondagi marmar kosa va bitiklar.",
+    "kk": "Ғозғондағы мәрмәр тостаған мен жазулар."
+  },
+  "text": {
+    "ru": "В начале XX века возле Газгана на месте более ранних построек возвели комплекс Шохимардон. Помимо мечети и мавзолея здесь есть мраморная чаша для воды. Среди надписей комплекса встречается призыв учиться всю жизнь.",
+    "uz": "Yigirmanchi asr boshlarida G‘ozg‘on yaqinida eski binolar o‘rniga Shohimardon majmuasi qurilgan. Bu yerda masjid va maqbaradan tashqari suv uchun marmardan ishlangan kosa ham bor. Bitiklar orasida insonni umr bo‘yi ilm olishga undaydigan so‘zlar uchraydi.",
+    "kk": "Жиырмасыншы ғасырдың басында Ғозғон маңындағы ескі ғимараттардың орнына Шахимардан кешені салынған. Мұнда мешіт пен кесенеден бөлек, мәрмәрден жасалған су тостағаны да бар. Жазулар арасынан өмір бойы білім алуға шақыратын сөздерді кездестіруге болады."
+  },
+  "audio": {
+    "ru": "/media/audio/25-ru.mp3",
+    "uz": "/media/audio/25-uz.mp3",
+    "kk": "/media/audio/25-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/25-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Mardlar shohi",
+        "kk": "Ерлер патшасы",
+        "ru": "Царь храбрых"
+      },
+      "text": {
+        "uz": "«Shohimardon» forschada «mardlar shohi» degani. Hazrati Alini shunday ulug‘lashgan. Bu yerdagi qabr ramziy: Alining o‘zi Iroqdagi Najafda dafn etilgan. Uning xotirasiga atalgan joylar Markaziy Osiyoda bir nechta.",
+        "kk": "«Шахимардан» парсыша «ерлер патшасы» дегенді білдіреді. Әзірет Әлиді осылай ұлықтаған. Мұндағы қабір рәміздік: Әлидің өзі Ирактағы Нәжафта жерленген. Оған арналған орындар Орталық Азияда бірнешеу.",
+        "ru": "«Шохимардон» по-персидски — «царь храбрых». Так почтительно называли халифа Али. Могила здесь символическая: сам Али похоронен в Наджафе, в Ираке. Мест, посвящённых его памяти, в Центральной Азии несколько."
+      }
+    },
+    {
+      "title": {
+        "uz": "Tosh ustidagi shahar",
+        "kk": "Тас үстіндегі қала",
+        "ru": "Город на камне"
+      },
+      "text": {
+        "uz": "G‘ozg‘onda marmarni qadimdan qazib olishadi. U Toshkent, Moskva va Sankt-Peterburg metrosigacha yetib borgan. Bu yerda esa marmardan masjid qurishgan. Devorga kaftingizni qo‘ying: issiq kunda ham salqinmi?",
+        "kk": "Ғозғонда мәрмәрді ежелден өндіреді. Ол Ташкент, Мәскеу және Санкт-Петербург метросына дейін жеткен. Ал мұнда мәрмәрдан мешіт салған. Қабырғаға алақаныңызды қойыңыз: ыстық күні де салқын ба?",
+        "ru": "Мрамор в Газгане добывают издавна. Он дошёл до станций метро в Ташкенте, Москве и Санкт-Петербурге. А здесь из него построили мечеть. Приложите к стене ладонь: прохладная ли она даже в жару?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Bino necha yoshda?",
+        "kk": "Ғимарат неше жаста?",
+        "ru": "Сколько лет зданию?"
+      },
+      "text": {
+        "uz": "Birinchi masjidni o‘n oltinchi asrga oid deyishadi. Hozirgisini Buxoro amirlari davrida, yigirmanchi asr boshida qurishgan. Yillari turlicha aytiladi: 1904–1908 yoki 1908–1913. Qurilish Abdulahadxon davrida boshlanib, o‘g‘li Olimxon davrida tugagan.",
+        "kk": "Алғашқы мешітті он алтыншы ғасырға жатқызады. Қазіргісін Бұхара әмірлері тұсында, жиырмасыншы ғасырдың басында салған. Жылдары әртүрлі айтылады: 1904–1908 немесе 1908–1913. Құрылыс Абдулахад хан тұсында басталып, ұлы Әлім хан кезінде аяқталған.",
+        "ru": "Первую мечеть относят к шестнадцатому веку. Нынешнюю построили в начале двадцатого, при бухарских эмирах. Годы называют разные: 1904–1908 или 1908–1913. Начали при Абдулахад-хане, а закончили уже при его сыне Алим-хане."
+      }
+    },
+    {
+      "title": {
+        "uz": "To‘rt ustun, to‘qqiz gumbaz",
+        "kk": "Төрт баған, тоғыз күмбез",
+        "ru": "Четыре столба, девять куполов"
+      },
+      "text": {
+        "uz": "Ichkarida to‘rtta tosh ustun to‘qqiz gumbazni ushlab turadi, o‘rtadagisidan esa yorug‘lik tushadi. Bu reja sizga tanishmi? Xuddi shunday tuzilish Hozoradagi Deggaron masjidida bor. Ikki binoni deyarli to‘qqiz asr ajratib turadi.",
+        "kk": "Іште төрт тас баған тоғыз күмбезді ұстап тұр, ал ортасындағысынан жарық түседі. Бұл жоспар таныс па? Дәл осындай құрылым Хазарадағы Деггарон мешітінде бар. Екі ғимаратты тоғыз ғасырға жуық уақыт бөліп тұр.",
+        "ru": "Внутри четыре каменные колонны держат девять куполов, а через средний падает свет. План кажется знакомым? Так же устроена мечеть Деггарон в Хазаре. Между двумя зданиями почти девять веков."
+      }
+    },
+    {
+      "title": {
+        "uz": "Devordagi maslahat",
+        "kk": "Қабырғадағы кеңес",
+        "ru": "Совет на стене"
+      },
+      "text": {
+        "uz": "Tashqi devorning yuqorisiga qarang: oq va qora marmarga Qur’on oyatlari va hadislar o‘yilgan. Ular 1914–1915-yillarda yozilgan. Yozuvlardan biri butun umr o‘qishga chaqiradi. Pastroqda ziyoratchilar suv ichgan tosh kosalarni toping.",
+        "kk": "Сыртқы қабырғаның жоғарғы жағына қараңыз: ақ және қара мәрмәрға Құран аяттары мен хадистер ойылған. Олар 1914–1915 жылдары жазылған. Жазулардың бірі өмір бойы оқуға шақырады. Төменірек зиярат етушілер су ішкен тас кеселерді табыңыз.",
+        "ru": "Посмотрите на верх наружной стены: на белом и чёрном мраморе вырезаны аяты Корана и хадисы. Их сделали в 1914–1915 годах. Одна из надписей призывает учиться всю жизнь. А ниже найдите каменные чаши, из которых пили паломники."
+      }
+    },
+    {
+      "title": {
+        "uz": "Usta Abdurahim",
+        "kk": "Шебер Абдурахим",
+        "ru": "Мастер Абдурахим"
+      },
+      "text": {
+        "uz": "Ishni shu yerlik toshtarosh Abdurahim Turdiyev boshqargan. Uning qo‘li Chilustun mehrobida ham, amir daxmasida ham bor. Buxorodagi amir saroyi uchun ikkita tosh sher yasagan. 1937-yilda qamoqqa olingan va bir yildan so‘ng shu yerda vafot etgan. Hunarini avlodlari davom ettirgan.",
+        "kk": "Жұмысты осы жерлік тас шебері Абдурахим Тұрдиев басқарған. Оның қолтаңбасы Чилустун михрабында да, әмір кесенесінде де бар. Бұхарадағы әмір сарайы үшін екі тас арыстан жасаған. 1937 жылы түрмеге қамалып, бір жылдан кейін сонда қайтыс болған. Өнерін ұрпақтары жалғастырған.",
+        "ru": "Работой руководил здешний камнерез Абдурахим Турдиев. Его рука видна и в михрабе Чилустуна, и в усыпальнице эмира. Для эмирского дворца под Бухарой он вырезал двух каменных львов. В 1937 году мастера арестовали, и через год он умер в тюрьме. Его ремесло продолжили потомки."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Shohimardon_masjidi",
+    "https://uz.wikipedia.org/wiki/Shohimardon_me%E2%80%99moriy_majmuasi_(Navoiy)",
+    "https://uz.wikipedia.org/wiki/Abdurahim_G%CA%BBozg%CA%BBoniy",
+    "https://uz.wikipedia.org/wiki/G%CA%BBozg%CA%BBon"
+  ],
+  "unesco": false,
+  "source": "https://society.uz/uz/news/detail/news/2301",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.60025,
+    "lng": 65.49804,
+    "approx": true
+  },
+  "area": {
+    "ru": "Газган",
+    "uz": "G‘ozg‘on",
+    "kk": "Ғозғон"
+  },
+  "category": "arch",
+  "related": [
+    8,
+    12
+  ],
+  "bridge": {
+    "uz": "Bu yerda nafaqat idish, butun bino toshdan: G‘ozg‘on marmar ustida turadi.",
+    "kk": "Мұнда ыдыс қана емес, бүкіл ғимарат тастан: Ғозғон мәрмәрдің үстінде тұр.",
+    "ru": "Здесь из камня не только чаша, но и всё здание: Газган стоит на мраморе."
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "number": 20,
+  "published": true,
+  "name": {
+    "ru": "Экопарк Канимеха",
+    "uz": "Konimex ekobog‘i",
+    "kk": "Кенимех экосаябағы"
+  },
+  "short": {
+    "ru": "Верблюжья ферма и три кулинарные традиции Канимеха.",
+    "uz": "Konimexdagi tuya fermasi va uch xalq taomlari.",
+    "kk": "Кенимехтегі түйе фермасы мен үш халықтың ас дәстүрі."
+  },
+  "text": {
+    "ru": "В 1982 году Канимехский район вошёл в состав Навоийской области. В местном экопарке есть верблюжья ферма. О культурной истории района рассказывает и местная кухня. Здесь готовят узбекские, казахские и каракалпакские блюда.",
+    "uz": "Konimex tumani ming to‘qqiz yuz sakson ikkinchi yilda Navoiy viloyati tarkibiga kirgan. Ekobog‘da tuyalar boqiladi. Tuman tarixi bilan mahalliy taomlar orqali ham tanishish mumkin. Bu yerda o‘zbek, qozoq va qoraqalpoq taomlari tayyorlanadi.",
+    "kk": "Кенимех ауданы мың тоғыз жүз сексен екінші жылы Науаи облысының құрамына кірді. Экосаябақта түйе өсіреді. Өлке тарихымен жергілікті ас мәзірі арқылы да танысуға болады. Мұнда өзбек, қазақ және қарақалпақ тағамдарын әзірлейді."
+  },
+  "audio": {
+    "ru": "/media/audio/20-ru.mp3",
+    "uz": "/media/audio/20-uz.mp3",
+    "kk": "/media/audio/20-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/20-konimex.png",
+    "kind": "ii",
+    "author": "OpenAI ImageGen"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Dasht kemasi",
+        "kk": "Дала кемесі",
+        "ru": "Корабль пустыни"
+      },
+      "text": {
+        "uz": "Tuya qanday yurishiga qarang: u bir tomondagi ikki oyog‘ini deyarli birga ko‘taradi. Shuning uchun ustidagi odam qayiqdagidek chayqaladi. Yaqinlashishdan oldin tuyachidan ruxsat so‘rang, orqa tomondan bormang.",
+        "kk": "Түйенің қалай жүретініне қараңыз: ол бір жақтағы екі аяғын бірге дерлік көтереді. Сондықтан үстіндегі адам қайықтағыдай тербеледі. Жақындамас бұрын түйешіден рұқсат сұраңыз, арт жағынан бармаңыз.",
+        "ru": "Посмотрите, как идёт верблюд: он почти одновременно поднимает обе ноги с одной стороны. Поэтому всадника качает, как в лодке. Прежде чем подойти, спросите погонщика и не заходите к животному сзади."
+      }
+    },
+    {
+      "title": {
+        "uz": "Shubat",
+        "kk": "Шұбат",
+        "ru": "Шубат"
+      },
+      "text": {
+        "uz": "Bu yerda shubat, ya’ni achitilgan tuya sutini tatib ko‘rish mumkin. U oq, nordonroq va ko‘pikli bo‘ladi. Birinchi marta ichayotgan bo‘lsangiz, ozgina quyib berishlarini so‘rang.",
+        "kk": "Мұнда шұбаттан, яғни ашытылған түйе сүтінен дәм татуға болады. Ол ақ, қышқылтым әрі көбікті болады. Алғаш рет ішіп тұрсаңыз, аздап құйып беруін сұраңыз.",
+        "ru": "Здесь можно попробовать шубат, сквашенное верблюжье молоко. Он белый, кисловатый и немного пенится. Если пьёте его впервые, попросите налить совсем чуть-чуть."
+      }
+    },
+    {
+      "title": {
+        "uz": "O‘n uchta o‘tov",
+        "kk": "Он үш киіз үй",
+        "ru": "Тринадцать юрт"
+      },
+      "text": {
+        "uz": "Bog‘da o‘n uchta o‘tov bor, eng kattasiga yigirma besh kishi sig‘adi. Ichkariga kirib, tepaga qarang: yorug‘lik va tutun uchun qoldirilgan doirani qozoqlar shangiraq deydi. U Qozog‘iston gerbida ham bor.",
+        "kk": "Саябақта он үш киіз үй бар, ең үлкеніне жиырма бес адам сыяды. Ішке кіріп, жоғары қараңыз: жарық пен түтінге арналған шеңберді қазақтар шаңырақ дейді. Ол Қазақстанның елтаңбасында да бар.",
+        "ru": "В парке тринадцать юрт, в самую большую помещаются двадцать пять человек. Зайдите внутрь и посмотрите вверх: круг для света и дыма казахи называют шаныраком. Он есть и на гербе Казахстана."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bir dasturxonda uch oshxona",
+        "kk": "Бір дастарқанда үш ас үй",
+        "ru": "Три кухни за одним столом"
+      },
+      "text": {
+        "uz": "Kirish yonidagi oshxonada o‘zbek, qozoq va qoraqalpoq taomlarini pishirishadi. Bu tasodif emas: tumanda uchala xalq yashaydi. Har biridan bittadan taom so‘rab, umumiy ta’mni toping.",
+        "kk": "Кіреберіс жанындағы асханада өзбек, қазақ және қарақалпақ тағамдарын әзірлейді. Бұл кездейсоқ емес: ауданда үш халық та тұрады. Әрқайсысынан бір тағамнан сұрап, ортақ дәмді табыңыз.",
+        "ru": "В ресторане у входа готовят узбекские, казахские и каракалпакские блюда. Это не случайно: в районе живут все три народа. Попросите по одному блюду от каждой кухни и найдите в них общее."
+      }
+    },
+    {
+      "title": {
+        "uz": "Hovuz bo‘yida",
+        "kk": "Тоған басында",
+        "ru": "У пруда"
+      },
+      "text": {
+        "uz": "Bog‘da hovuz ham bor: baliq tutib, o‘zingiz pishirishingiz mumkin. Yozda erta yoki kechqurun keling, kunduzi juda issiq. Haqiqiy cho‘l esa shu yerdan boshlanadi, uning hikoyasi Qizilqum sahifasida.",
+        "kk": "Саябақта тоған да бар: балық аулап, өзіңіз пісіруіңізге болады. Жазда ерте не кешке келіңіз, күндіз өте ыстық. Ал нағыз шөл осы жерден басталады, оның әңгімесі Қызылқұм бетінде.",
+        "ru": "Есть здесь и пруд: можно поймать рыбу и самим её приготовить. Летом приезжайте утром или вечером, днём очень жарко. А настоящая пустыня начинается рядом, её история ждёт на странице Кызылкума."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uzbekistan.travel/uz/o/konimex-ekoparki/",
+    "http://agroturizm.uz/ru/navoijskaya/25-kompleks-ecopark-konimex",
+    "https://navoiyinfo.uz/regions/konimex"
+  ],
+  "unesco": false,
+  "source": "https://app.uzbekistan.travel/ru/o/konimehskij-ekopark/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Konimex ekobog‘i, Konimex tumani, Uzbekistan"
+  },
+  "area": {
+    "ru": "Канимех",
+    "uz": "Konimex",
+    "kk": "Кенимех"
+  },
+  "category": "nature",
+  "related": [
+    19,
+    6
+  ],
+  "bridge": {
+    "uz": "To‘rt gektarda dasht hayotining deyarli hammasi bor. Eng muhim mezbondan boshlaymiz.",
+    "kk": "Төрт гектарда дала тіршілігінің бәрі дерлік бар. Ең басты иесінен бастайық.",
+    "ru": "На четырёх гектарах уместилась почти вся степная жизнь. Начнём с главного хозяина."
+  }
+}

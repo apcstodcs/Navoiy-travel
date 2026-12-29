@@ -1,0 +1,108 @@
+{
+  "number": 21,
+  "published": true,
+  "name": {
+    "ru": "Мавзолей Килич-Ота",
+    "uz": "Qilich ota maqbarasi",
+    "kk": "Қылыш ата кесенесі"
+  },
+  "short": {
+    "ru": "Как Кулшибий-Ота стал известен под именем Килич-Ота.",
+    "uz": "Qulshibiy ota ziyoratgohi qanday qilib Qilich ota nomini oldi?",
+    "kk": "Құлшы би ата зиярат орны қалай Қылыш ата атанды?"
+  },
+  "text": {
+    "ru": "В Канимехском районе у этого места сменилось имя. После смерти Кулшибия в 1825 году к его могиле стали приходить паломники. Сначала святыню называли Кулшибий-Ота, позднее — Килич-Ота. В начале XXI века жители помогли восстановить комплекс.",
+    "uz": "Konimexdagi bu ziyoratgohning nomi vaqt o‘tishi bilan o‘zgargan. Qulshibiy vafotidan keyin odamlar uning qabrini ziyorat qila boshlagan. Bu joy avval Qulshibiy ota, keyin Qilich ota deb atalgan. Majmuani tiklashda mahalliy aholi ham qatnashgan.",
+    "kk": "Кенимехтегі бұл зиярат орнының атауы уақыт өте өзгерген. Құлшы би қайтыс болған соң жұрт оның басына келе бастаған. Алғашында бұл жерді Құлшы би ата, кейін Қылыш ата деп атаған. Кешенді қалпына келтіруге жергілікті тұрғындар да атсалысқан."
+  },
+  "audio": {
+    "ru": "/media/audio/21-ru.mp3",
+    "uz": "/media/audio/21-uz.mp3",
+    "kk": "/media/audio/21-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/21-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Qulshi degan bola",
+        "kk": "Құлшы деген бала",
+        "ru": "Мальчик по имени Кулши"
+      },
+      "text": {
+        "uz": "Qulshi Artiq o‘g‘li 1763-yilda shu atrofda, To‘qqiztepada tug‘ilgan. U qipchoq urug‘idan edi. Hikoya qilishlaricha, to‘rt yoshida savod chiqargan. O‘n to‘rt yoshida otasidan ayrilib, uning o‘rniga yurtni boshqargan.",
+        "kk": "Құлшы Артықұлы 1763 жылы осы маңда, Тоқызтөбеде туған. Ол қыпшақ руынан еді. Айтуларынша, төрт жасында сауатын ашқан. Он төрт жасында әкесінен айырылып, оның орнына елді басқарған.",
+        "ru": "Кулши, сын Артыка, родился в 1763 году неподалёку, в Токкизтепе. Он был из рода кипчаков. Рассказывают, что в четыре года он уже умел читать. А в четырнадцать потерял отца и стал управлять людьми вместо него."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bekdan otaga",
+        "kk": "Бектен атаға",
+        "ru": "От бека к святому"
+      },
+      "text": {
+        "uz": "Uni Qulshibiy deb atashgan, «biy» xalq boshlig‘i va hakami degani. 1825-yilda vafot etgach, qabriga odamlar kela boshlagan. Shunda nomiga «ota» so‘zi qo‘shilgan. Nurota va Qalqon ota nomlarida ham shu hurmatni eshitasiz.",
+        "kk": "Оны Құлшыбий деп атаған, «би» — ел басшысы әрі төрешісі. 1825 жылы қайтыс болған соң қабіріне адамдар келе бастаған. Сонда атына «ата» сөзі қосылған. Нұрата мен Қалқан ата атауларынан да осы құрметті естисіз.",
+        "ru": "Его звали Кулшибий: «бий» — это глава и судья своего народа. После его смерти в 1825 году к могиле стали приходить люди. Тогда к имени добавили «ота», «отец». То же уважение слышно в названиях Нурата и Калкон-ота."
+      }
+    },
+    {
+      "title": {
+        "uz": "Nom qanday o‘zgargan",
+        "kk": "Атау қалай өзгерген",
+        "ru": "Как менялось имя"
+      },
+      "text": {
+        "uz": "Keyinchalik joyni Qilich ota deb atashgan. Nega aynan shunday, tavsifda aytilmagan. «Qulshi» va «qilich» so‘zlarini ovoz chiqarib ayting: ular o‘xshash emasmi? Balki sabab shu tovushlardadir. Mahalliy odamlardan ham so‘rab ko‘ring.",
+        "kk": "Кейін жерді Қылыш ата деп атаған. Неге дәл солай екені сипаттамада айтылмаған. «Құлшы» мен «қылыш» сөздерін дауыстап айтыңыз: олар ұқсас емес пе? Мүмкін, себеп осы дыбыстарда шығар. Жергілікті адамдардан да сұрап көріңіз.",
+        "ru": "Позже место стали называть Килич-Ота. Почему именно так, в описании не сказано. Произнесите вслух «Кулши» и «килич»: правда, похоже? Возможно, дело в этих звуках. Спросите и у местных жителей."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qayta tiklangan joy",
+        "kk": "Қайта тіктелген орын",
+        "ru": "Восстановлено сообща"
+      },
+      "text": {
+        "uz": "2002-yil aprelidan 2003-yil sentabrigacha majmua odamlar yordami bilan tiklangan, keyin ham obod qilingan. Ziyoratgohda sokin yuring. Bu yerdan Konimex uzoq emas: u yerda arxiv muzeyi va ekobog‘ bor.",
+        "kk": "2002 жылдың сәуірінен 2003 жылдың қыркүйегіне дейін кешен жұрттың көмегімен қалпына келтірілген, кейін де абаттандырылған. Зияратгоһта тыныш жүріңіз. Бұл жерден Кенимех алыс емес: онда архив мұражайы мен экосаябақ бар.",
+        "ru": "С апреля 2002-го по сентябрь 2003 года комплекс восстановили с помощью жителей, благоустраивали его и позже. Ведите себя здесь тихо. Отсюда недалеко до Канимеха: там вас ждут музей архива и экопарк."
+      }
+    }
+  ],
+  "chapterSources": [],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.29286,
+    "lng": 64.96917,
+    "approx": true
+  },
+  "area": {
+    "ru": "Канимех",
+    "uz": "Konimex",
+    "kk": "Кенимех"
+  },
+  "category": "history",
+  "related": [
+    19,
+    22
+  ],
+  "bridge": {
+    "uz": "Qilich nomidan oldin bu yerda bir odamning ismi yashagan.",
+    "kk": "Қылыш атауынан бұрын мұнда бір адамның есімі өмір сүрген.",
+    "ru": "До имени «Килич», то есть «меч», здесь жило имя человека."
+  }
+}

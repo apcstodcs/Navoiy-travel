@@ -1,0 +1,150 @@
+{
+  "number": 14,
+  "published": true,
+  "name": {
+    "ru": "Тошмасжид в Вангози",
+    "uz": "Vang‘ozi Toshmasjidi",
+    "kk": "Вангозидегі Ташмешіт"
+  },
+  "short": {
+    "ru": "Два больших купола и шестнадцать малых над залом в Вангози.",
+    "uz": "Vang‘ozida ikki katta va o‘n oltita kichik gumbaz ostidagi zal.",
+    "kk": "Вангозидегі екі үлкен және он алты кіші күмбезді зал."
+  },
+  "text": {
+    "ru": "Тошмасжид в селе Вангози построили в шестнадцатом веке. Название означает «каменная мечеть». Над входом выделяется голубой купол. А теперь попробуйте мысленно увидеть крышу целиком. Один зал перекрывают два больших и шестнадцать малых куполов.",
+    "uz": "Vang‘ozi qishlog‘idagi Toshmasjid o‘n oltinchi asrda qurilgan. Uning nomi toshdan qurilgan masjid degan ma’noni anglatadi. Kiraverishdagi moviy gumbazga e’tibor bering. Endi tomni yaxlit tasavvur qiling. Bir zalni ikkita katta va o‘n oltita kichik gumbaz yopib turadi.",
+    "kk": "Вангози ауылындағы Ташмешіт он алтыншы ғасырда салынған. Атауы тас мешіт деген мағына береді. Кіреберістегі көгілдір күмбезге назар аударыңыз. Енді бүкіл шатырды елестетіп көріңіз. Бір залды екі үлкен және он алты кіші күмбез жауып тұр."
+  },
+  "audio": {
+    "ru": "/media/audio/14-ru.mp3",
+    "uz": "/media/audio/14-uz.mp3",
+    "kk": "/media/audio/14-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/14-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Yog‘och o‘rnida g‘isht",
+        "kk": "Ағаштың орнына кірпіш",
+        "ru": "Вместо деревянной"
+      },
+      "text": {
+        "uz": "Avval bu yerda yog‘och sinchli masjid turgan. 1580-yillarda Jo‘ybor xojalari uni buzib, o‘rniga mustahkamini qurdirgan. Ish olti yil davom etgan va 1585–1586-yillarda tugagan. Yog‘och bino yonida g‘ishtlisi chindan ham «tosh»dek ko‘ringan bo‘lsa kerak.",
+        "kk": "Бұрын бұл жерде ағаш қаңқалы мешіт тұрған. 1580-жылдары Жойбар қожалары оны бұзып, орнына берігін салдырған. Жұмыс алты жылға созылып, 1585–1586 жылдары аяқталған. Ағаш ғимараттың қасында кірпіштен салынғаны шынымен де «тастай» көрінген болар.",
+        "ru": "Раньше здесь стояла мечеть на деревянном каркасе. В 1580-х годах влиятельные джуйбарские ходжи велели разобрать её и построить прочную. Работа заняла шесть лет и закончилась в 1585–1586 годах. Рядом с деревянными домами кирпичная мечеть, наверное, и правда казалась каменной."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qo‘lyozmadagi masjid",
+        "kk": "Қолжазбадағы мешіт",
+        "ru": "Мечеть в рукописи"
+      },
+      "text": {
+        "uz": "Buni qayerdan bilamiz? Xojalarning kotibi Badriddin Kashmiriy 1589-yilda tugatgan kitobida qurilishni yozib qoldirgan. Asarning nomi «Jannat bog‘i» deb boshlanadi. Uning qo‘lyozmasi Toshkentdagi Sharqshunoslik institutida saqlanadi.",
+        "kk": "Мұны қайдан білеміз? Қожалардың хатшысы Бадриддин Кашмири 1589 жылы аяқтаған кітабында құрылысты жазып қалдырған. Шығарманың аты «Жәннат бағы» деп басталады. Оның қолжазбасы Ташкенттегі Шығыстану институтында сақталады.",
+        "ru": "Откуда это известно? О стройке рассказал Бадриддин Кашмири, секретарь ходжей, в книге, которую закончил в 1589 году. Её название начинается словами «Райский сад». Рукопись хранится в Ташкенте, в Институте востоковедения."
+      }
+    },
+    {
+      "title": {
+        "uz": "Tepadan tushgan yorug‘lik",
+        "kk": "Жоғарыдан түскен жарық",
+        "ru": "Свет сверху"
+      },
+      "text": {
+        "uz": "Yuzasi 24 ga 40 metrli zalga kirsangiz, qator ustunlarni ko‘rasiz. Kichik gumbazlar shularga tayanadi. Devordagi mayda darchalar va to‘qqizta eshik zalni yoritadi. Bir joyda turib, yorug‘lik qaysi tomondan kelayotganini kuzating.",
+        "kk": "Ауданы 24-ке 40 метр залға кірсеңіз, қатар-қатар бағандарды көресіз. Кіші күмбездер соларға сүйенеді. Қабырғадағы ұсақ терезелер мен тоғыз есік залды жарықтандырады. Бір орында тұрып, жарықтың қай жақтан түсетінін бақылаңыз.",
+        "ru": "Зал размером 24 на 40 метров заполняют ряды столбов. На них опираются малые купола. Свет идёт через небольшие окошки в стенах и девять дверей. Постойте на месте и проследите, откуда он падает."
+      }
+    },
+    {
+      "title": {
+        "uz": "Buxorocha minora",
+        "kk": "Бұхара үлгісіндегі мұнара",
+        "ru": "Минарет по-бухарски"
+      },
+      "text": {
+        "uz": "Tashqarida sizni baland minora kutadi. Manbalarda uning bo‘yi 24 metr deyilgan, bu sakkiz qavatli uydek. Ichida tut yog‘ochidan yasalgan 56 zina bor. Shakli va g‘isht belbog‘lari Vobkent minorasini eslatadi, u esa to‘rt asr katta.",
+        "kk": "Сыртта сізді биік мұнара күтеді. Деректерде оның биіктігі 24 метр делінген, бұл сегіз қабатты үймен шамалас. Ішінде тұт ағашынан жасалған 56 баспалдақ бар. Пішіні мен кірпіш белдеулері Вабкент мұнарасын еске салады, ал ол төрт ғасырға жуық үлкен.",
+        "ru": "Снаружи вас ждёт высокий минарет. Чаще всего пишут о 24 метрах, это примерно восьмиэтажный дом. Внутри 56 ступеней из тутового дерева. Формой и кирпичными поясами он напоминает минарет в Вабкенте, а тот старше почти на четыре века."
+      }
+    },
+    {
+      "title": {
+        "uz": "Minora necha yoshda?",
+        "kk": "Мұнара неше жаста?",
+        "ru": "Сколько лет минарету?"
+      },
+      "text": {
+        "uz": "Bu savolda olimlar bir fikrda emas. Birlari minorani masjid bilan tengdosh, 1581-yilda qurilgan deydi. Me’moriy tadqiqotchi Vladimir Nilsen uni XVIII asrga oid deb hisoblagan. Eski chizmada esa 1877-yilga to‘g‘ri keladigan sana bor, bu balki ta’mir yilidir.",
+        "kk": "Бұл сұрақта ғалымдар бір пікірде емес. Біреулері мұнараны мешітпен құрдас, 1581 жылы салынған дейді. Сәулет зерттеушісі Владимир Нильсен оны XVIII ғасырға жатқызған. Ал ескі сызбада 1877 жылға сәйкес келетін күн бар, бұл, мүмкін, жөндеу жылы.",
+        "ru": "Здесь учёные расходятся. Одни считают минарет ровесником мечети и называют 1581 год. Исследователь архитектуры Владимир Нильсен относил его к XVIII веку. А на старом чертеже стоит дата, которая соответствует 1877 году. Возможно, это год ремонта."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘qolgan qal’a",
+        "kk": "Жоғалған қамал",
+        "ru": "Исчезнувшая крепость"
+      },
+      "text": {
+        "uz": "Bir asr oldin masjid atrofida butun boshli qal’a bor edi. Uni aylanasi ikki kilometrcha devor o‘ragan, darvozasi bitta bo‘lgan. Ichkarida madrasa, hammom, qozixona va usti yopiq bozor joylashgan. Ularning ko‘pi saqlanmagan, masjid va minora esa turibdi.",
+        "kk": "Бір ғасыр бұрын мешіттің айналасында тұтас қамал болған. Оны ұзындығы екі шақырымдай қабырға қоршаған, қақпасы біреу болған. Ішінде медресе, монша, қазы үйі және төбесі жабық базар орналасқан. Олардың көбі сақталмаған, ал мешіт пен мұнара тұр.",
+        "ru": "Ещё сто лет назад вокруг мечети стояла целая крепость. Её окружала стена длиной около двух километров с единственными воротами. Внутри были медресе, баня, дом судьи и крытый базар. Почти всё это исчезло, а мечеть и минарет остались."
+      }
+    },
+    {
+      "title": {
+        "uz": "Muzeydan yana masjidga",
+        "kk": "Мұражайдан қайтадан мешітке",
+        "ru": "От музея к мечети"
+      },
+      "text": {
+        "uz": "1986-yilda bu yerda xo‘jalik muzeyi ochilgan, 2002-yilda majmua besh oyda ta’mirlangan. Bugun bu qishloqning jome masjidi. Bezakning yana bir turi, g‘isht girihlarini Karmanadagi Mir Said Bahrom maqbarasida ko‘rasiz.",
+        "kk": "1986 жылы мұнда шаруашылық мұражайы ашылған, 2002 жылы кешен бес айда жөнделген. Бүгінде бұл — ауылдың жұма мешіті. Безендірудің тағы бір түрін, кірпіш гирихтерді Карманадағы Мир Саид Бахром кесенесінен көресіз.",
+        "ru": "В 1986 году здесь открыли музей хозяйства, а в 2002-м за пять месяцев комплекс отремонтировали. Сегодня это снова соборная мечеть села. А другой вид кирпичного убора, узоры гирих, вы увидите в Кармане, на мавзолее Мир Саид Бахрома."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Toshmasjid_majmuasi",
+    "https://uz.wikipedia.org/wiki/Vang%CA%BBozi_minorasi",
+    "https://karmana.ucoz.ru/index/0-17",
+    "https://muslim.uz/uz/e/post/6040-toshmasjid-me-moriy-majmuasi-xvi-asr",
+    "https://uzbekistan.travel/uz/o/navoiy-viloyati/"
+  ],
+  "unesco": false,
+  "source": "https://uza.uz/oz/posts/fotofakt-toshmasjid-haqida-bilasizmi-03-06-2020",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": true
+  },
+  "map": {
+    "lat": 40.02696,
+    "lng": 64.76272,
+    "approx": false
+  },
+  "area": {
+    "ru": "Кызылтепа",
+    "uz": "Qiziltepa",
+    "kk": "Қызылтөбе"
+  },
+  "category": "arch",
+  "related": [
+    22,
+    11
+  ],
+  "bridge": {
+    "uz": "Gumbazlarni sanadingiz. Lekin masjid nomida bir sir bor: «tosh» deyilgan bu bino aslida pishiq g‘ishtdan.",
+    "kk": "Күмбездерді санадыңыз. Бірақ мешіттің атауында бір құпия бар: «тас» аталған бұл ғимарат шын мәнінде күйген кірпіштен тұрғызылған.",
+    "ru": "Купола вы сосчитали. Но в названии есть загадка: «каменная» мечеть на самом деле сложена из обожжённого кирпича."
+  }
+}

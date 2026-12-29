@@ -1,0 +1,169 @@
+{
+  "number": 28,
+  "published": true,
+  "name": {
+    "ru": "Областной музей истории и культуры",
+    "uz": "Viloyat tarixi va madaniyati muzeyi",
+    "kk": "Облыстық тарих және мәдениет музейі"
+  },
+  "short": {
+    "ru": "Монеты, купюры и фотографии из фондов областного музея.",
+    "uz": "Viloyat muzeyi fondidagi tangalar, qog‘oz pullar va fotosuratlar.",
+    "kk": "Облыстық музей қорындағы тиындар, қағаз ақша мен фотосуреттер."
+  },
+  "text": {
+    "ru": "В собрании Навоийского областного музея истории и культуры есть монеты, бумажные деньги и старые фотографии. Сравните монету и банкноту в каталоге. Где мастер поместил дату и как он обозначил достоинство денег на такой разной поверхности?",
+    "uz": "Navoiy viloyati tarixi va madaniyati muzeyi to‘plamida tangalar, qog‘oz pullar va eski fotosuratlar bor. Katalogdagi bir tanga bilan qog‘oz pulni solishtiring. Usta sanani qayerga joylashtirgan? Pulning qiymati metall va qog‘ozda qanday ko‘rsatilgan?",
+    "kk": "Науаи облыстық тарих және мәдениет музейінің қорында тиындар, қағаз ақшалар және ескі фотосуреттер бар. Каталогтағы бір тиын мен қағаз ақшаны салыстырыңыз. Шебер жылын қай жерге жазған? Ақшаның құны металл мен қағазда қалай көрсетілген?"
+  },
+  "audio": {
+    "ru": "/media/audio/28-ru.mp3",
+    "uz": "/media/audio/28-uz.mp3",
+    "kk": "/media/audio/28-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/28-muzey.jpg",
+    "kind": "foto",
+    "author": "Jamshid Nurkulov",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Viloyat_tarixiy_muzeyi_Karmana.jpg",
+    "edited": true,
+    "caption": {
+      "uz": "Muzey binosi, 2022-yil.",
+      "kk": "Мұражай ғимараты, 2022 жыл.",
+      "ru": "Здание музея, 2022 год."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Viloyat bilan tengdosh",
+        "kk": "Облыспен құрдас",
+        "ru": "Ровесник области"
+      },
+      "text": {
+        "uz": "Muzey 1992-yil 30-yanvarda tashkil etilgan. O‘sha yil boshida Navoiy viloyati ham qayta tiklangan: 1982-yilda tuzilgan, 1988-yilda tugatilgan edi. Yangi viloyatga o‘z xotirasi kerak bo‘lgan.",
+        "kk": "Мұражай 1992 жылғы 30 қаңтарда құрылған. Сол жылдың басында Науаи облысы да қайта тіктелген: 1982 жылы құрылып, 1988 жылы таратылған еді. Жаңа облысқа өз жады керек болған.",
+        "ru": "Музей основали 30 января 1992 года. В начале того же года восстановили и саму Навоийскую область: её создали в 1982-м, а в 1988-м упразднили. Новой области понадобилась собственная память."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yer ostidagi uy",
+        "kk": "Жер астындағы үй",
+        "ru": "Дом из-под земли"
+      },
+      "photo": {
+        "file": "/media/foto/28-2-hunar.jpg",
+        "kind": "foto",
+        "author": "Azimjon1978",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B84.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Amaliy san’at zali, 2021-yil.",
+          "kk": "Қолданбалы өнер залы, 2021 жыл.",
+          "ru": "Зал прикладного искусства, 2021 год."
+        }
+      },
+      "text": {
+        "uz": "Karmana va atrofidan topilgan ko‘zalar, xumlar, pichoq va xanjarlar shu yerda saqlanadi. Xum don yoki suv saqlanadigan katta idish. Eng kattasini toping: unga bola sig‘armidi?",
+        "kk": "Кармана мен маңайдан табылған құмыралар, құмдар, пышақтар мен қанжарлар осында сақталады. Құм — астық не су сақтайтын үлкен ыдыс. Ең үлкенін табыңыз: оған бала сыяр ма еді?",
+        "ru": "Здесь хранят кувшины, хумы, ножи и кинжалы, найденные в Кармане и вокруг неё. Хум — это большой сосуд для зерна или воды. Найдите самый крупный: поместился бы в нём ребёнок?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Tangadagi yozuv",
+        "kk": "Тиындағы жазу",
+        "ru": "Надпись на монете"
+      },
+      "text": {
+        "uz": "Tangalarda ko‘pincha odam emas, yozuv ko‘rinadi: hukmdor nomi va zarb qilingan shahar. Olim uchun bu kichik xat. Bitta tangani tanlab, yozuv qayerdan boshlanishini topishga urining.",
+        "kk": "Тиындарда көбіне адам емес, жазу көрінеді: билеушінің аты және соғылған қала. Ғалым үшін бұл — шағын хат. Бір тиынды таңдап, жазудың қай жерден басталатынын табуға тырысыңыз.",
+        "ru": "На восточных монетах чаще видишь не портрет, а надпись: имя правителя и город, где их чеканили. Для учёного это маленькое письмо. Выберите одну монету и попробуйте найти, где начинается текст."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qoyalar va obidalar",
+        "kk": "Жартастар мен ескерткіштер",
+        "ru": "Скалы и памятники"
+      },
+      "photo": {
+        "file": "/media/foto/28-3-zal.jpg",
+        "kind": "foto",
+        "author": "Azimjon1978",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B82.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Birinchi zal, 2021-yil.",
+          "kk": "Бірінші зал, 2021 жыл.",
+          "ru": "Первый зал, 2021 год."
+        }
+      },
+      "text": {
+        "uz": "Muzey Sarmishsoy qoya suratlari va viloyat obidalari haqida ham hikoya qiladi. Safarni shu yerdan boshlash qulay: xaritadan borgan yoki bormoqchi bo‘lgan joylaringizni toping.",
+        "kk": "Мұражай Сармышсай жартас суреттері мен облыс ескерткіштері туралы да әңгімелейді. Сапарды осы жерден бастау қолайлы: барған не баратын орындарыңызды залдардан табыңыз.",
+        "ru": "Музей рассказывает и о наскальных рисунках Сармышсая, и о памятниках области. С него удобно начинать поездку: найдите в залах места, где вы уже были или куда собираетесь."
+      }
+    },
+    {
+      "title": {
+        "uz": "Eshikdan chiqib",
+        "kk": "Есіктен шыққанда",
+        "ru": "За дверью музея"
+      },
+      "photo": {
+        "file": "/media/foto/28-4-etnografiya.jpg",
+        "kind": "foto",
+        "author": "Azimjon1978",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B83.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Etnografiya zali: liboslar va so‘zana.",
+          "kk": "Этнография залы: киімдер мен сүзана.",
+          "ru": "Зал этнографии: костюмы и сюзане."
+        }
+      },
+      "text": {
+        "uz": "Muzey Karmanada, Sadoqat ko‘chasida. Qosim Shayx majmuasi shu yerning o‘zida, yonida amir Abdulahad daxmasi. Muzeyda ko‘rgan naqshlaringizni endi devorlardan izlang.",
+        "kk": "Мұражай Карманада, Садоқат көшесінде. Қасым шейх кешені осы маңда, қасында әмір Абдулахад кесенесі. Мұражайда көрген өрнектеріңізді енді қабырғалардан іздеңіз.",
+        "ru": "Музей стоит в Кармане, на улице Садокат. Комплекс Касым-Шейха на той же улице, а рядом с ним усыпальница эмира Абдулахада. Узоры, которые вы видели в залах, поищите теперь на стенах."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Navoiy_viloyati_tarixi_va_madaniyati_davlat_muzeyi",
+    "https://uz.wikipedia.org/wiki/Karmana",
+    "https://uz.wikipedia.org/wiki/Navoiy_viloyati"
+  ],
+  "unesco": false,
+  "source": "https://muzeykatalog.uz/uz/museums/navoiy-viloyati-tarixi-va-madaniyati-davlat-muzeyi",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Navoiy viloyati tarixi va madaniyati davlat muzeyi, Karmana, Uzbekistan"
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "culture",
+  "related": [
+    19,
+    12
+  ],
+  "bridge": {
+    "uz": "Pul qo‘ldan qo‘lga o‘tadi, muzeyda esa to‘xtaydi va gapira boshlaydi.",
+    "kk": "Ақша қолдан қолға өтеді, ал мұражайда тоқтап, сөйлей бастайды.",
+    "ru": "Деньги переходят из рук в руки, а в музее останавливаются и начинают рассказывать."
+  }
+}

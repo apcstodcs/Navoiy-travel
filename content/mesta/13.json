@@ -1,0 +1,196 @@
+{
+  "number": 13,
+  "published": true,
+  "name": {
+    "ru": "Дахма эмира Абдулахада",
+    "uz": "Amir Abdulahadxon daxmasi",
+    "kk": "Әмір Абдулахадтың кесенесі"
+  },
+  "short": {
+    "ru": "Семейная история бухарского эмира в Кармане.",
+    "uz": "Buxoro amiri oilasining Karmana bilan bog‘liq tarixi.",
+    "kk": "Бұхара әмірі әулетінің Карманамен байланысты тарихы."
+  },
+  "text": {
+    "ru": "К западу от ханаки Касым-Шейха находится захоронение бухарского эмира Абдулахада. В Кармане он родился и получил первое образование. После смерти эмира его сын Алимхан распорядился похоронить отца здесь. Позднее вокруг могилы возвели мемориальные постройки.",
+    "uz": "Qosim Shayx xonaqosining g‘arb tomonida Buxoro amiri Abdulahadxon dafn etilgan. U Karmanada tug‘ilib, ilk ta’limini shu yerda olgan. Amir vafotidan so‘ng o‘g‘li Olimxon otasini shu yerga dafn ettirgan. Keyinchalik qabr atrofi obod qilingan.",
+    "kk": "Қасым шейх ханакасының батысында Бұхара әмірі Абдулахад жерленген. Ол Карманада туып, алғашқы білімін осында алған. Әмір қайтыс болған соң ұлы Әлім хан әкесін осы жерге жерлеткен. Кейін қабірдің айналасына ескерткіш құрылыстар салынған."
+  },
+  "audio": {
+    "ru": "/media/audio/13-ru.mp3",
+    "uz": "/media/audio/13-uz.mp3",
+    "kk": "/media/audio/13-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/01-2-usypalnitsa.jpg",
+    "caption": {
+      "uz": "G‘arb tomondan ko‘rinish. O‘ngdagi devor ortida amir daxmasi.",
+      "kk": "Батыс жақтан көрініс. Оң жақтағы қабырғаның ар жағында әмір кесенесі тұр.",
+      "ru": "Вид с запада. Справа за стеной — усыпальница эмира."
+    },
+    "kind": "foto",
+    "author": "Kraftabbas",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8.%D0%A5%D0%BE%D0%BD%D0%B0%D0%BA%D0%BE_%D0%9A%D0%B0%D1%81%D0%B8%D0%BC-%D0%A8%D0%B5%D0%B9%D1%85.jpg",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Karmanalik bola",
+        "kk": "Карманалық бала",
+        "ru": "Мальчик из Карманы"
+      },
+      "text": {
+        "uz": "Abdulahad 1850-yillar oxirida Karmanada tug‘ilgan, manbalarda 1857-yil ham, 1859-yil ham uchraydi. Bu yerda o‘qigan, tillar qatorida rus va fransuz tillarini ham o‘rgangan. Yoshligidayoq otasi uni Karmanaga bek qilib tayinlagan. Buxoro taxtiga esa 1885-yilda chiqqan.",
+        "kk": "Абдулахад 1850-жылдардың соңында Карманада туған, деректерде 1857 жыл да, 1859 жыл да кездеседі. Осында оқыған, тілдердің қатарында орыс және француз тілдерін де үйренген. Жас кезінде-ақ әкесі оны Карманаға бек етіп тағайындаған. Ал Бұхара тағына 1885 жылы отырған.",
+        "ru": "Абдулахад родился в Кармане в конце 1850-х годов: в источниках встречаются и 1857, и 1859 год. Здесь он учился, среди языков были русский и французский. Ещё юношей отец назначил его беком Карманы. А на бухарский трон он взошёл в 1885 году."
+      }
+    },
+    {
+      "title": {
+        "uz": "Poytaxtdan uzoqda",
+        "kk": "Астанадан алыс",
+        "ru": "Подальше от столицы"
+      },
+      "text": {
+        "uz": "Amir bo‘lgach ham u Karmanani unutmagan. Ruhoniylar bilan munosabati buzilgach, 1890-yillarda Buxorodan shu yerga ko‘chgan va amirlikni shu yerdan boshqargan. Shunday qilib, sokin Karmana bir muddat hukmdor qarorgohiga aylangan.",
+        "kk": "Әмір болғаннан кейін де ол Кармананы ұмытпаған. Дін басыларымен арасы бұзылған соң, 1890-жылдары Бұхарадан осында көшіп, әмірлікті осы жерден басқарған. Сөйтіп тыныш Кармана біраз уақыт билеушінің резиденциясы болған.",
+        "ru": "Став эмиром, он не забыл Карману. Поссорившись с духовенством, в 1890-х годах он переехал сюда из Бухары и правил эмиратом отсюда. Так тихая Кармана на время стала резиденцией правителя."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bekor qilingan jazolar",
+        "kk": "Жойылған жазалар",
+        "ru": "Отменённые казни"
+      },
+      "text": {
+        "uz": "Hukmdor sifatida u ayrim eski tartiblarni o‘zgartirgan. Unga qullikni bekor qilish va yerosti zindonini yopishni nisbat berishadi. Muzeyda aytishlaricha, mahkumlarni Kalon minorasidan tashlashni ham u taqiqlagan.",
+        "kk": "Билеуші ретінде ол кейбір ескі тәртіптерді өзгерткен. Оған құлдықты жою мен жерасты зынданын жабуды телиді. Мұражайда айтылуынша, сотталғандарды Калян мұнарасынан лақтыруға да ол тыйым салған.",
+        "ru": "Как правитель он изменил некоторые старые порядки. Ему приписывают отмену рабства и закрытие подземной тюрьмы. В музее рассказывают, что он запретил и сбрасывать осуждённых с минарета Калян."
+      }
+    },
+    {
+      "title": {
+        "uz": "Taxtdagi shoir",
+        "kk": "Тақтағы ақын",
+        "ru": "Поэт на троне"
+      },
+      "text": {
+        "uz": "Davlat ishlaridan tashqari u forschada she’r yozgan va Ojiz, ya’ni «zaif» deb imzo chekkan. 1883-yilda, hali shahzodaligida, Moskvada imperator Aleksandr III ning toj kiyish marosimida bo‘lgan. Peterburgdagi jome masjidi qurilishiga ham pul bergan.",
+        "kk": "Мемлекет ісінен бөлек ол парсыша өлең жазып, Ажиз, яғни «әлсіз» деп қол қойған. 1883 жылы, әлі ханзада кезінде, Мәскеуде император III Александрдың таққа отыру рәсіміне қатысқан. Петербургтегі мешіттің құрылысына да қаржы берген.",
+        "ru": "Кроме государственных дел, он писал стихи на персидском и подписывался именем Ожиз, «немощный». В 1883 году, ещё наследником, он был в Москве на коронации Александра III. Дал он деньги и на соборную мечеть в Петербурге."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kulrang marmar",
+        "kk": "Сұр мәрмәр",
+        "ru": "Серый мрамор"
+      },
+      "photo": {
+        "file": "/media/foto/13-2-daxma.jpg",
+        "kind": "foto",
+        "author": "Jamshid Nurkulov",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Tomb_of_Abdulahad_Khan_01.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Amir Abdulahadxon qabri, 2022-yil.",
+          "kk": "Әмір Абдулахад ханның қабірі, 2022 жыл.",
+          "ru": "Надгробие эмира Абдулахад-хана, 2022 год."
+        }
+      },
+      "text": {
+        "uz": "Amir 1910-yil oxirida vafot etgan. O‘g‘li Olimxon uni Qosim Shayx yoniga dafn ettirgan va 1911-yilga kelib qabr ustiga daxma qurdirgan. Kulrang marmarli bu to‘rtburchak tosh sag‘ananing har tomoni uch metrcha, balandligi ikki metrcha. Undagi yozuvlarni tuz yemirgan, endi o‘qib bo‘lmaydi.",
+        "kk": "Әмір 1910 жылдың соңында қайтыс болған. Ұлы Әлім хан оны Қасым шейхтің жанына жерлетіп, 1911 жылға қарай қабірдің үстіне кесене салдырған. Сұр мәрмәрлі бұл төртбұрышты тас сағананың әр жағы үш метрдей, биіктігі екі метрдей. Ондағы жазуларды тұз жеген, енді оқу мүмкін емес.",
+        "ru": "Эмир умер в конце 1910 года. Его сын Алим-хан похоронил отца рядом с Касым-Шейхом и к 1911 году построил над могилой усыпальницу. Квадратное надгробие из серого мрамора примерно три на три метра и около двух метров в высоту. Надписи на нём разъела соль, прочесть их уже нельзя."
+      }
+    },
+    {
+      "title": {
+        "uz": "Oltin haqidagi mish-mish",
+        "kk": "Алтын туралы өсек",
+        "ru": "Слух о золоте"
+      },
+      "photo": {
+        "file": "/media/foto/13-3-majmua.jpg",
+        "kind": "foto",
+        "author": "Jamshid Nurkulov",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Tomb_of_Abdulahad_Khan.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Amir daxmasi binosi, 2022-yil.",
+          "kk": "Әмір кесенесінің ғимараты, 2022 жыл.",
+          "ru": "Здание усыпальницы эмира, 2022 год."
+        }
+      },
+      "text": {
+        "uz": "Bunday sokin joyni ham tinch qo‘yishmagan. Olimxon oltinini otasining qabriga yashirgan, degan gap tarqalgan. Qabrni ikki marta ochishgan: 1940-yillarda va 1984-yilda. Xazina topilmagan. 2000-yillar boshida majmua ta’mirlangan.",
+        "kk": "Осындай тыныш жерді де жайына қалдырмаған. Әлім хан алтынын әкесінің қабіріне жасырған деген сөз тараған. Қабірді екі рет ашқан: 1940-жылдары және 1984 жылы. Қазына табылмаған. 2000-жылдардың басында кешен қалпына келтірілген.",
+        "ru": "Даже такое тихое место не оставили в покое. Пошёл слух, что Алим-хан спрятал своё золото в могиле отца. Её вскрывали дважды: в 1940-х годах и в 1984-м. Сокровищ не нашли. В начале 2000-х комплекс отреставрировали."
+      }
+    },
+    {
+      "title": {
+        "uz": "Shayxning qo‘shnisi",
+        "kk": "Шейхтің көршісі",
+        "ru": "Сосед шейха"
+      },
+      "photo": {
+        "file": "/media/foto/13-4-xonaqoh.jpg",
+        "kind": "foto",
+        "author": "Jamshid Nurkulov",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Abd_al-Ahad_Khan_mausoleum_01.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Qosim Shayx xonaqosi, 2022-yil.",
+          "kk": "Қасым шейх ханакасы, 2022 жыл.",
+          "ru": "Ханака Касым-Шейха, 2022 год."
+        }
+      },
+      "text": {
+        "uz": "Endi yashil gumbazga qarang. Qosim Shayx xonaqosi daxmadan uch asrdan ko‘proq katta. Shoh bilan so‘fiy yonma-yon yotibdi va ziyoratchilar avval shayxnikiga boradi. Uning hikoyasini xonaqoh yonida eshiting.",
+        "kk": "Енді жасыл күмбезге қараңыз. Қасым шейх ханакасы кесенеден үш ғасырдан астам үлкен. Билеуші мен сопы қатар жатыр, ал зиярат етушілер алдымен шейхке барады. Оның әңгімесін ханаканың жанында тыңдаңыз.",
+        "ru": "Теперь посмотрите на бирюзовый купол. Ханака Касым-Шейха старше усыпальницы больше чем на три века. Правитель и суфий лежат рядом, и паломники сначала идут к шейху. Его историю послушайте у ханаки."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://en.wikipedia.org/wiki/%27Abd_al-Ahad_Khan_mausoleum",
+    "https://en.wikipedia.org/wiki/%CA%BDAbd_al-Ahad_Khan",
+    "https://whc.unesco.org/en/list/1675/",
+    "https://whc.unesco.org/en/list/1675/maps/"
+  ],
+  "unesco": true,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.13298,
+    "lng": 65.36779,
+    "approx": true
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "history",
+  "related": [
+    1,
+    28
+  ],
+  "bridge": {
+    "uz": "Buxoro hukmdori nega Buxoroda emas, shu yerda yotibdi? Javob uning bolaligidan boshlanadi.",
+    "kk": "Бұхара билеушісі неге Бұхарада емес, осы жерде жатыр? Жауабы оның балалық шағынан басталады.",
+    "ru": "Почему правитель Бухары лежит не в Бухаре, а здесь? Ответ начинается с его детства."
+  }
+}

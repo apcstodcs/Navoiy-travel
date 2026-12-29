@@ -6,10 +6,13 @@ const dir = path.join(import.meta.dirname, 'dist')
 const types = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', webp: 'image/webp', mp3: 'audio/mpeg', woff2: 'font/woff2', webmanifest: 'application/manifest+json', txt: 'text/plain; charset=utf-8', xml: 'text/xml' }
 const csp = fs.readFileSync(path.join(dir, '_headers'), 'utf8').match(/Content-Security-Policy: (.*)/)[1]
 http.createServer((q, r) => {
-  let u = decodeURIComponent(q.url.split('?')[0]), f = path.join(dir, path.normalize(u)), code = 200
+  let u
+  try { u = decodeURIComponent(q.url.split('?')[0]) } catch { r.writeHead(400).end(); return }
+  if(u.includes('\0')) {r.writeHead(400).end();return}
+  let f = path.join(dir, path.normalize(u)), code = 200
   if (!f.startsWith(dir)) { r.writeHead(403).end(); return }
   if (fs.existsSync(f) && fs.statSync(f).isDirectory()) {
-    if (!u.endsWith('/')) { r.writeHead(308, { Location: u + '/' }).end(); return }
+    if (!u.endsWith('/')) { r.writeHead(308, { Location: q.url.split('?')[0] + '/' + q.url.slice(q.url.split('?')[0].length) }).end(); return }
     f = path.join(f, 'index.html')
   }
   if (!fs.existsSync(f)) { f = path.join(dir, '404.html'); code = 404 }

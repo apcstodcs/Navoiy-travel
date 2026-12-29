@@ -1,42 +1,167 @@
 {
-  "langs": { "uz": "O‘zbekcha", "kk": "Қазақша", "ru": "Русский" },
-  "places": { "uz": "Maskanlar", "kk": "Орындар", "ru": "Места" },
-  "routes": { "uz": "Yo‘nalishlar", "kk": "Бағыттар", "ru": "Маршруты" },
+  "langs": {
+    "uz": "O‘zbekcha",
+    "kk": "Қазақша",
+    "ru": "Русский"
+  },
+  "places": {
+    "uz": "Maskanlar",
+    "kk": "Орындар",
+    "ru": "Места"
+  },
+  "routes": {
+    "uz": "Yo‘nalishlar",
+    "kk": "Бағыттар",
+    "ru": "Маршруты"
+  },
   "routeNote": {
     "uz": "Bu — sayohat g‘oyasi. Yo‘lga chiqishdan oldin yo‘l holati va kirish tartibini aniqlang.",
     "kk": "Бұл — сапар идеясы. Жолға шығар алдында жол жағдайы мен кіру тәртібін нақтылаңыз.",
     "ru": "Это идея для поездки. Перед выездом уточните дорогу и режим посещения."
   },
-  "save": { "uz": "Gidni yuklab olish", "kk": "Гидті жүктеп алу", "ru": "Скачать гид" },
-  "saveHint": {
-    "uz": "Internetsiz ishlashi uchun yo‘lga chiqishdan bir kun oldin yuklab oling.",
-    "kk": "Интернетсіз жұмыс істеуі үшін жолға шығардан бір күн бұрын жүктеп алыңыз.",
-    "ru": "Чтобы гид работал без интернета, скачайте его накануне поездки."
+  "save": {
+    "uz": "Gidni yuklab olish",
+    "kk": "Гидті жүктеп алу",
+    "ru": "Скачать гид"
   },
-  "saving": { "uz": "Yuklanmoqda", "kk": "Жүктелуде", "ru": "Загрузка" },
-  "saved": { "uz": "Gid saqlandi. Internetsiz ham ochiladi.", "kk": "Гид сақталды. Интернетсіз де ашылады.", "ru": "Гид сохранён. Он откроется и без интернета." },
-  "saveFail": { "uz": "Yuklab bo‘lmadi. Internetni tekshirib, yana bosing.", "kk": "Жүктелмеді. Интернетті тексеріп, қайта басыңыз.", "ru": "Не удалось скачать. Проверьте интернет и нажмите ещё раз." },
-  "mb": { "uz": "MB", "kk": "МБ", "ru": "МБ" },
-  "noAudio": { "uz": "Bu tilda audioyozuv hali yo‘q. Matnni o‘qing.", "kk": "Бұл тілде аудиожазба әзірге жоқ. Мәтінді оқыңыз.", "ru": "На этом языке записи пока нет. Прочитайте текст." },
-  "audioOffline": { "uz": "Audioyozuv ochilmadi. Internet yo‘q bo‘lsa, matnni o‘qing.", "kk": "Аудиожазба ашылмады. Интернет болмаса, мәтінді оқыңыз.", "ru": "Запись не открылась. Если нет интернета, прочитайте текст." },
-  "map": { "uz": "Xaritada ochish", "kk": "Картадан ашу", "ru": "Открыть на карте" },
+  "saveHint": {
+    "ru": "Сохраните фото и аудио на выбранном языке для поездки без интернета.",
+    "uz": "Internetsiz sayohat uchun suratlar va tanlangan tildagi audioni saqlang.",
+    "kk": "Интернетсіз сапарға суреттер мен таңдалған тілдегі аудионы сақтаңыз."
+  },
+  "saving": {
+    "uz": "Yuklanmoqda",
+    "kk": "Жүктелуде",
+    "ru": "Загрузка"
+  },
+  "saved": {
+    "uz": "Gid saqlandi. Internetsiz ham ochiladi.",
+    "kk": "Гид сақталды. Интернетсіз де ашылады.",
+    "ru": "Гид сохранён. Он откроется и без интернета."
+  },
+  "saveFail": {
+    "uz": "Yuklab bo‘lmadi. Internetni tekshirib, yana bosing.",
+    "kk": "Жүктелмеді. Интернетті тексеріп, қайта басыңыз.",
+    "ru": "Не удалось скачать. Проверьте интернет и нажмите ещё раз."
+  },
+  "mb": {
+    "uz": "MB",
+    "kk": "МБ",
+    "ru": "МБ"
+  },
+  "noAudio": {
+    "uz": "Bu tilda audioyozuv hali yo‘q. Matnni o‘qing.",
+    "kk": "Бұл тілде аудиожазба әзірге жоқ. Мәтінді оқыңыз.",
+    "ru": "На этом языке записи пока нет. Прочитайте текст."
+  },
+  "audioOffline": {
+    "uz": "Audioyozuv ochilmadi. Internet yo‘q bo‘lsa, matnni o‘qing.",
+    "kk": "Аудиожазба ашылмады. Интернет болмаса, мәтінді оқыңыз.",
+    "ru": "Запись не открылась. Если нет интернета, прочитайте текст."
+  },
+  "map": {
+    "uz": "Xaritada ochish",
+    "kk": "Картадан ашу",
+    "ru": "Открыть на карте"
+  },
   "approx": {
     "uz": "Xaritadagi nuqta taxminiy. Yo‘lni gid yoki haydovchi bilan kelishib oling.",
     "kk": "Картадағы нүкте шамамен көрсетілген. Жолды гидпен немесе жүргізушімен келісіп алыңыз.",
     "ru": "Точка на карте примерная. О дороге договоритесь с гидом или водителем."
   },
-  "next": { "uz": "Keyingi maskan", "kk": "Келесі орын", "ru": "Следующее место" },
-  "home": { "uz": "Bosh sahifa", "kk": "Басты бет", "ru": "Главная" },
-  "all": { "uz": "Barcha maskanlar", "kk": "Барлық орындар", "ru": "Все места" },
-  "unesco": { "uz": "YUNESKO Butunjahon merosi", "kk": "ЮНЕСКО Бүкіләлемдік мұрасы", "ru": "Всемирное наследие ЮНЕСКО" },
-  "foto": { "uz": "Foto", "kk": "Фото", "ru": "Фото" },
-  "risunok": { "uz": "Rasm", "kk": "Сурет", "ru": "Рисунок" },
-  "ii": { "uz": "Sun’iy intellekt yaratgan tasvir", "kk": "Жасанды интеллект жасаған сурет", "ru": "Изображение создано искусственным интеллектом" },
-  "source": { "uz": "Manba", "kk": "Дереккөз", "ru": "Источник" },
-  "sources": { "uz": "Manbalar", "kk": "Дереккөздер", "ru": "Источники" },
-  "edited": { "uz": "ishlov berilgan", "kk": "өңделген", "ru": "обработано" },
-  "about": { "uz": "Loyiha haqida", "kk": "Жоба туралы", "ru": "О проекте" },
-  "language": { "uz": "Til", "kk": "Тіл", "ru": "Язык" },
-  "notFound": { "uz": "Bunday sahifa yo‘q", "kk": "Мұндай бет жоқ", "ru": "Такой страницы нет" },
-  "scan": { "uz": "Skanerlang va tinglang", "kk": "Сканерлеп, тыңдаңыз", "ru": "Отсканируйте и слушайте" }
+  "next": {
+    "uz": "Keyingi maskan",
+    "kk": "Келесі орын",
+    "ru": "Следующее место"
+  },
+  "home": {
+    "uz": "Bosh sahifa",
+    "kk": "Басты бет",
+    "ru": "Главная"
+  },
+  "all": {
+    "uz": "Barcha maskanlar",
+    "kk": "Барлық орындар",
+    "ru": "Все места"
+  },
+  "unesco": {
+    "uz": "YUNESKO Butunjahon merosi",
+    "kk": "ЮНЕСКО Бүкіләлемдік мұрасы",
+    "ru": "Всемирное наследие ЮНЕСКО"
+  },
+  "foto": {
+    "uz": "Foto",
+    "kk": "Фото",
+    "ru": "Фото"
+  },
+  "risunok": {
+    "uz": "Rasm",
+    "kk": "Сурет",
+    "ru": "Рисунок"
+  },
+  "ii": {
+    "uz": "Sun’iy intellekt yaratgan tasvir",
+    "kk": "Жасанды интеллект жасаған сурет",
+    "ru": "Изображение создано искусственным интеллектом"
+  },
+  "source": {
+    "uz": "Manba",
+    "kk": "Дереккөз",
+    "ru": "Источник"
+  },
+  "sources": {
+    "uz": "Manbalar",
+    "kk": "Дереккөздер",
+    "ru": "Источники"
+  },
+  "edited": {
+    "uz": "ishlov berilgan",
+    "kk": "өңделген",
+    "ru": "обработано"
+  },
+  "about": {
+    "uz": "Loyiha haqida",
+    "kk": "Жоба туралы",
+    "ru": "О проекте"
+  },
+  "language": {
+    "uz": "Til",
+    "kk": "Тіл",
+    "ru": "Язык"
+  },
+  "notFound": {
+    "uz": "Bunday sahifa yo‘q",
+    "kk": "Мұндай бет жоқ",
+    "ru": "Такой страницы нет"
+  },
+  "scan": {
+    "uz": "Skanerlang va tinglang",
+    "kk": "Сканерлеп, тыңдаңыз",
+    "ru": "Отсканируйте и слушайте"
+  },
+  "more": {
+    "ru": "Открыть рассказ",
+    "uz": "Hikoyani ochish",
+    "kk": "Әңгімені ашу"
+  },
+  "intro": {
+    "ru": "Вступление",
+    "uz": "Kirish",
+    "kk": "Кіріспе"
+  },
+  "position": {
+    "ru": "Время записи",
+    "uz": "Yozuv vaqti",
+    "kk": "Жазба уақыты"
+  },
+  "listen": {
+    "ru": "Слушать",
+    "uz": "Tinglash",
+    "kk": "Тыңдау"
+  },
+  "pause": {
+    "ru": "Пауза",
+    "uz": "Pauza",
+    "kk": "Кідірту"
+  }
 }

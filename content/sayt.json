@@ -1,13 +1,13 @@
 {
   "title": {
-    "uz": "Navoiyga sayohat",
-    "kk": "Науаиға саяхат",
-    "ru": "Путешествие в Навои"
+    "ru": "Путешествие по Навоийской области",
+    "uz": "Navoiy viloyati bo‘ylab sayohat",
+    "kk": "Науаи облысына саяхат"
   },
   "lead": {
-    "uz": "Viloyat maskanlari haqida qisqa audiogid. Tabeladagi raqamni toping yoki QR-kodni skanerlang.",
-    "kk": "Облыстың көрікті жерлері туралы қысқа аудиогид. Тақтайшадағы нөмірді табыңыз немесе QR-кодты сканерлеңіз.",
-    "ru": "Короткий аудиогид по местам области. Найдите номер с таблички или отсканируйте QR-код."
+    "ru": "Выберите место по названию или введите номер с таблички, чтобы послушать аудиогид.",
+    "uz": "Manzilni tanlang yoki lavhadagi raqam bilan toping.",
+    "kk": "Орынды таңдаңыз немесе тақтайшадағы нөмірмен табыңыз."
   },
   "cover": "/media/foto/01-qosim-shayx.jpg",
   "routes": [
@@ -62,6 +62,60 @@
       "stops": [
         4,
         5
+      ]
+    },
+    {
+      "name": {
+        "ru": "Вокруг родника Чашма",
+        "uz": "Chashma bo‘ylab",
+        "kk": "Чашма маңында"
+      },
+      "text": {
+        "ru": "Начните с отражения мечети в воде, рассмотрите резьбу в Чилустуне и завершите прогулку видом на крепость.",
+        "uz": "Avval suvdagi aksga, so‘ng Chilustun naqshlariga qarang. Sayr oxirida qal’aga nazar tashlang.",
+        "kk": "Алдымен судағы бейнеге, кейін Чилустун өрнектеріне қараңыз. Соңында қамалға көз салыңыз."
+      },
+      "days": 1,
+      "stops": [
+        5,
+        8,
+        16,
+        9
+      ]
+    },
+    {
+      "name": {
+        "ru": "Кармана в деталях",
+        "uz": "Karmana naqshlari",
+        "kk": "Кармана өрнектері"
+      },
+      "text": {
+        "ru": "От кирпичных узоров мавзолея пройдите к изразцам ханаки и усыпальнице эмира.",
+        "uz": "Maqbaradagi g‘isht naqshlaridan xonaqoh koshinlariga va amir daxmasiga o‘ting.",
+        "kk": "Кесененің кірпіш өрнектерінен ханака тақташалары мен әмір кесенесіне өтіңіз."
+      },
+      "days": 1,
+      "stops": [
+        12,
+        1,
+        13
+      ]
+    },
+    {
+      "name": {
+        "ru": "Канимех за один день",
+        "uz": "Konimexda bir kun",
+        "kk": "Кенимехте бір күн"
+      },
+      "text": {
+        "ru": "Узнайте историю района в архивном музее и познакомьтесь с местной кухней в экопарке.",
+        "uz": "Arxiv muzeyida tuman tarixini, ekobog‘da mahalliy taomlarni kashf eting.",
+        "kk": "Архив музейінде аудан тарихымен, экосаябақта жергілікті тағамдармен танысыңыз."
+      },
+      "days": 1,
+      "stops": [
+        19,
+        20
       ]
     }
   ],

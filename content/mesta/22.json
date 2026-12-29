@@ -1,0 +1,120 @@
+{
+  "number": 22,
+  "published": true,
+  "name": {
+    "ru": "Мечеть Баязида Бистами",
+    "uz": "Boyazid Bistomiy masjidi",
+    "kk": "Баязид Бистами мешіті"
+  },
+  "short": {
+    "ru": "Два открытых айвана в махалле Бустон.",
+    "uz": "Bo‘ston mahallasidagi ikki ochiq ayvon.",
+    "kk": "Бостан махалласындағы екі ашық айван."
+  },
+  "text": {
+    "ru": "В махалле Бустон в Кызылтепинском районе в 1990 году заново построили мечеть Баязида Бистами. В строительстве участвовали жители. Отыщите два айвана. Один обращён на север, другой на восток. Под куполом находится символическое надгробие.",
+    "uz": "Qiziltepaning Bo‘ston mahallasida Boyazid Bistomiy masjidi ming to‘qqiz yuz to‘qsoninchi yilda aholi ko‘magida qayta qurilgan. Ayvonlarning biri shimolga, ikkinchisi sharqqa qaragan. Gumbaz ostida ramziy qabr bor.",
+    "kk": "Қызылтөбенің Бостан махалласында Баязид Бистами мешіті мың тоғыз жүз тоқсаныншы жылы тұрғындардың көмегімен қайта салынған. Екі айванның бірі солтүстікке, екіншісі шығысқа қарайды. Күмбез астында символдық қабір бар."
+  },
+  "audio": {
+    "ru": "/media/audio/22-ru.mp3",
+    "uz": "/media/audio/22-uz.mp3",
+    "kk": "/media/audio/22-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/22-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Bistomlik so‘fiy",
+        "kk": "Бистамдық сопы",
+        "ru": "Суфий из Бистама"
+      },
+      "text": {
+        "uz": "Boyazid Bistomiy to‘qqizinchi asrda, hozirgi Erondagi Bistom shahrida yashagan. Uni ilk so‘fiylarning eng mashhurlaridan biri deb bilishadi. Rivoyatda aytilishicha, u bir yuz o‘n uch ustozdan saboq olgan.",
+        "kk": "Баязид Бистами тоғызыншы ғасырда, қазіргі Ирандағы Бистам қаласында өмір сүрген. Оны алғашқы сопылардың ең атақтыларының бірі деп біледі. Аңыз бойынша, ол жүз он үш ұстаздан тәлім алған.",
+        "ru": "Баязид Бистами жил в девятом веке в городе Бистам, в нынешнем Иране. Его считают одним из самых известных ранних суфиев. По преданию, он учился у ста тринадцати наставников."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yodgor joy",
+        "kk": "Ескерткіш орын",
+        "ru": "Место памяти"
+      },
+      "text": {
+        "uz": "Uning nomi bilan bog‘liq ziyoratgoh qadimgi Bo‘ston qishlog‘ida ham bo‘lgan. Bunday joyni qadamjo deyishadi: odam dafn etilmagan, lekin uni eslashadi. Gumbaz ostidagi ramziy tosh ham shuni bildiradi.",
+        "kk": "Оның есімімен байланысты зияратгоһ ежелгі Бостон ауылында да болған. Мұндай жерді қадамжай дейді: адам жерленбеген, бірақ оны еске алады. Күмбез астындағы рәміздік тас та соны білдіреді.",
+        "ru": "Святое место, связанное с его именем, было и в старом селении Бустон. Такие места называют кадамджо: человек здесь не похоронен, но его помнят. Об этом говорит и символическое надгробие под куполом."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘qolgan masjid",
+        "kk": "Жоғалған мешіт",
+        "ru": "Исчезнувшая мечеть"
+      },
+      "text": {
+        "uz": "1925-yilgacha bu yerda eski masjid turgan, keyin u buzib tashlangan. Oltmish yildan ortiq vaqt o‘tib, 1990-yilda odamlar pul yig‘ib, yangisini qurgan. Bir avlod ko‘rmagan binoni keyingisi qaytargan.",
+        "kk": "1925 жылға дейін мұнда ескі мешіт тұрған, кейін ол бұзылған. Алпыс жылдан астам уақыт өткен соң, 1990 жылы адамдар ақша жинап, жаңасын салған. Бір ұрпақ көрмеген ғимаратты келесісі қайтарған.",
+        "ru": "До 1925 года здесь стояла старая мечеть, потом её разрушили. Прошло больше шестидесяти лет, и в 1990 году люди собрали деньги и построили новую. То, чего не видело одно поколение, вернуло следующее."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ikki ayvon, bitta quyosh",
+        "kk": "Екі айван, бір күн",
+        "ru": "Два айвана и одно солнце"
+      },
+      "text": {
+        "uz": "Ayvonlarning biri shimolga, biri sharqqa qaragan. Ertalab sharqiysiga quyosh tushadi, tushdan keyin ikkalasida ham soya. Hozir qaysi birida salqinroq? Hovlida qadimgi quduq ham bor. Uni shifobaxsh deyishadi, ammo bu davolanish o‘rnini bosmaydi.",
+        "kk": "Айвандардың бірі солтүстікке, бірі шығысқа қараған. Таңертең шығыстағысына күн түседі, түстен кейін екеуінде де көлеңке. Қазір қайсысы салқынырақ? Аулада көне құдық та бар. Оны шипалы дейді, бірақ бұл емнің орнын баспайды.",
+        "ru": "Один айван смотрит на север, другой на восток. Утром в восточный заглядывает солнце, а после полудня тень в обоих. В каком прохладнее сейчас? Во дворе есть и старый колодец. Его воду считают целебной, но лечения она не заменит."
+      }
+    },
+    {
+      "title": {
+        "uz": "Tumanning bosh masjidi",
+        "kk": "Ауданның бас мешіті",
+        "ru": "Главная мечеть района"
+      },
+      "text": {
+        "uz": "2016-yilda bino yangi loyiha bo‘yicha ta’mirlangan. Bugun bu Qiziltepa tumanining bosh masjidi, shuning uchun juma kuni odam ko‘p bo‘ladi. Undan ancha eski masjidni ko‘rmoqchi bo‘lsangiz, Vang‘ozidagi Toshmasjidga boring.",
+        "kk": "2016 жылы ғимарат жаңа жоба бойынша жөнделген. Бүгінде бұл — Қызылтөбе ауданының бас мешіті, сондықтан жұма күні адам көп болады. Одан әлдеқайда ескі мешітті көргіңіз келсе, Вангозидегі Ташмешітке барыңыз.",
+        "ru": "В 2016 году здание обновили по новому проекту. Сегодня это главная мечеть Кызылтепинского района, и по пятницам здесь многолюдно. Хотите увидеть мечеть намного старше — поезжайте в Вангози, к Тошмасжиду."
+      }
+    }
+  ],
+  "chapterSources": [],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.06619,
+    "lng": 64.81624,
+    "approx": true
+  },
+  "area": {
+    "ru": "Кызылтепа",
+    "uz": "Qiziltepa",
+    "kk": "Қызылтөбе"
+  },
+  "category": "arch",
+  "related": [
+    14,
+    30
+  ],
+  "bridge": {
+    "uz": "Qabr ramziy ekan, demak, Bistomiyning o‘zi boshqa yerda. Xo‘sh, u kim edi?",
+    "kk": "Қабір рәміздік болса, демек, Бистамидің өзі басқа жерде. Сонда ол кім еді?",
+    "ru": "Надгробие символическое, значит, сам Бистами лежит не здесь. Кем же он был?"
+  }
+}

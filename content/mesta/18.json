@@ -1,0 +1,111 @@
+{
+  "number": 18,
+  "published": true,
+  "name": {
+    "ru": "Качающийся камень Сангиджумон",
+    "uz": "Sangijumon toshi",
+    "kk": "Сангижумонның тербелетін тасы"
+  },
+  "short": {
+    "ru": "Шестиметровый валун у подножия гор Актау.",
+    "uz": "Oqtov etagidagi olti metrlik xarsang.",
+    "kk": "Ақтау етегіндегі алты метрлік алып тас."
+  },
+  "text": {
+    "ru": "Село Сангиджумон у подножия Актау получило имя от необычного валуна. Рядом с ручьём лежит глыба высотой около шести метров. Она способна слегка раскачиваться. Взгляните на её основание. Какая часть камня касается опоры?",
+    "uz": "Oqtov etagidagi Sangijumon qishlog‘iga shu yerdagi g‘aroyib tosh nomi berilgan. Soy bo‘yidagi bu xarsangning balandligi olti metrga yaqin. U o‘z joyida sekin tebrana oladi. Pastiga qarang. Toshning qaysi qismi tayanchga tegib turibdi?",
+    "kk": "Ақтау етегіндегі Сангижумон ауылы осы жердегі ерекше тастың атымен аталған. Сай бойындағы алып тастың биіктігі алты метрдей. Ол орнында сәл тербеле алады. Төменгі жағына қараңыз. Тастың қай тұсы тірекке тиіп тұр?"
+  },
+  "audio": {
+    "ru": "/media/audio/18-ru.mp3",
+    "uz": "/media/audio/18-uz.mp3",
+    "kk": "/media/audio/18-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/18-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Nomi ham harakatda",
+        "kk": "Атының өзі қозғалыста",
+        "ru": "Имя в движении"
+      },
+      "text": {
+        "uz": "«Sangijumon» forschada «qimirlaydigan tosh» degani. Qishloq ham shu nomni olgan. Tosh soy bo‘yida, dengiz sathidan 900 metrcha balandda turadi, aylanasi yigirma metrga yaqin. Uni qo‘l ushlashib aylanib chiqish uchun nechta odam kerak?",
+        "kk": "«Сангижумон» парсыша «тербелетін тас» дегенді білдіреді. Ауыл да осы атты алған. Тас сай жағасында, теңіз деңгейінен 900 метрдей биікте тұр, айналасы жиырма метрге жуық. Оны қол ұстасып қоршау үшін неше адам керек?",
+        "ru": "«Сангиджумон» по-персидски значит «качающийся камень». Это имя получило и село. Камень стоит у ручья, на высоте около 900 метров, в обхвате он почти двадцать метров. Сколько людей нужно, чтобы взяться за руки вокруг него?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Cho‘p bilan tajriba",
+        "kk": "Шыбықпен тәжірибе",
+        "ru": "Опыт с палочкой"
+      },
+      "text": {
+        "uz": "Aytishlaricha, uni hatto o‘smir ham tebrata oladi. Harakat juda kichik, ko‘z ilg‘amaydi. Shuning uchun toshga quruq cho‘p tirab qo‘yishadi: cho‘p egilsa, tosh qimirlagan bo‘ladi. Tosh ostiga qo‘l va oyoq tiqmang, bolalarni nazoratsiz qoldirmang.",
+        "kk": "Айтуларынша, оны тіпті жасөспірім де тербете алады. Қозғалысы өте аз, көзге ілінбейді. Сондықтан тасқа құрғақ шыбық тіреп қояды: шыбық иілсе, тас қозғалған болады. Тастың астына қол-аяғыңызды сұқпаңыз, балаларды қараусыз қалдырмаңыз.",
+        "ru": "Говорят, раскачать его может даже подросток. Движение такое слабое, что глазом его не поймать. Поэтому к камню приставляют сухую палочку: если она согнулась, камень качнулся. Не подсовывайте под него руки и ноги и не оставляйте детей без присмотра."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yer ostidan kelgan",
+        "kk": "Жер астынан келген",
+        "ru": "Из глубины земли"
+      },
+      "text": {
+        "uz": "Bunday tosh qayerdan paydo bo‘lgan? Olimlar uning yoshini 250–280 million yil deb taxmin qiladi. Qaynoq magma yer ostida sekin sovigan. Keyin suv, shamol va vaqt ustidagi jinslarni yemirib, yumaloq xarsangni ochib qo‘ygan.",
+        "kk": "Мұндай тас қайдан пайда болған? Ғалымдар оның жасын 250–280 миллион жыл деп болжайды. Қайнаған магма жер астында баяу суыған. Кейін су, жел және уақыт үстіндегі жыныстарды мүжіп, жұмыр тасты ашып тастаған.",
+        "ru": "Откуда взялся такой камень? Учёные оценивают его возраст в 250–280 миллионов лет. Горячая магма медленно остыла под землёй. Потом вода, ветер и время разрушили породы над ней и открыли округлую глыбу."
+      }
+    },
+    {
+      "title": {
+        "uz": "Teshikli toshlar",
+        "kk": "Тесік тастар",
+        "ru": "Камни с отверстиями"
+      },
+      "text": {
+        "uz": "Atrofdagi ayrim xarsanglarda odam sig‘adigan teshiklar bor. Mahalliy rivoyatda ulardan o‘tgan odamning suyak og‘rig‘i qoladi deyishadi. Bu faqat rivoyat, davo emas. Shaklini tomosha qiling, ammo tor joyga kirmang.",
+        "kk": "Маңайдағы кейбір тастарда адам сыятын тесіктер бар. Жергілікті аңызда олардан өткен адамның сүйек ауруы басылады дейді. Бұл — тек аңыз, ем емес. Пішінін тамашалаңыз, бірақ тар жерге кірмеңіз.",
+        "ru": "В некоторых глыбах рядом есть отверстия, в которые поместится человек. По местному поверью, у того, кто пролезет сквозь них, пройдёт боль в костях. Это только поверье, а не лечение. Полюбуйтесь формой, но в узкие места не забирайтесь."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uzbekistan.travel/uz/o/sangijumon-tebranuvchi-tosh/",
+    "https://meros.uz/object/chayqalayotgan-sangijum%D0%BEn-toshi",
+    "https://darakchi.uz/oz/51075",
+    "https://uza.uz/oz/posts/sahro-javohiri_699966"
+  ],
+  "unesco": false,
+  "source": "https://uza.uz/oz/posts/sangijumondagi-ogirligi-280-tonnadan-ziyod-tosh-haqida-eshitganmisiz_697232",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Sangijumon toshi, Xatirchi tumani, Uzbekistan"
+  },
+  "area": {
+    "ru": "Хатырчи",
+    "uz": "Xatirchi",
+    "kk": "Хатыршы"
+  },
+  "category": "nature",
+  "related": [
+    17,
+    4
+  ],
+  "bridge": {
+    "uz": "Uning og‘irligi 280 tonnadan ortiq, shunday bo‘lsa ham joyidan qimirlaydi.",
+    "kk": "Оның салмағы 280 тоннадан асады, сонда да орнынан қозғалады.",
+    "ru": "Он весит больше 280 тонн и всё-таки качается."
+  }
+}

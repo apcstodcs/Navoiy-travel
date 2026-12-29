@@ -1,0 +1,204 @@
+{
+  "number": 11,
+  "published": true,
+  "name": {
+    "ru": "Мечеть Деггарон",
+    "uz": "Deggaron masjidi",
+    "kk": "Деггарон мешіті"
+  },
+  "short": {
+    "ru": "Старинная мечеть в селении Хазара и ремесло местных гончаров.",
+    "uz": "Hazoraning qadimiy masjidi va mahalliy kulollar hunari.",
+    "kk": "Хазараның көне мешіті мен жергілікті қыш шеберлерінің өнері."
+  },
+  "text": {
+    "ru": "В селении Хазара сохранилась мечеть Деггарон. Её название напоминает о местных гончарах. Во время раскопок здесь обнаружили следы более ранней мечети, а поблизости — остатки поселения. Так одно здание помогло прочитать историю целого селения.",
+    "uz": "Hazora qishlog‘ida Deggaron masjidi saqlanib qolgan. Uning nomi mahalliy kulollarni eslatadi. Qazishmalar paytida bu yerda avvalgi masjidning izlari, yaqin atrofda esa qadimgi manzilgoh qoldiqlari topilgan. Bir bino butun qishloq tarixini o‘rganishga yordam berdi.",
+    "kk": "Хазара ауылында Деггарон мешіті сақталған. Оның атауы жергілікті қыш шеберлерін еске салады. Қазба кезінде осы жерден бұрынғы мешіттің іздері, ал маңайдан көне қоныстың қалдықтары табылған. Бір ғимарат тұтас ауылдың тарихын зерттеуге көмектесті."
+  },
+  "audio": {
+    "ru": "/media/audio/11-ru.mp3",
+    "uz": "/media/audio/11-uz.mp3",
+    "kk": "/media/audio/11-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/11-deggaron.jpg",
+    "kind": "foto",
+    "author": "Kraftabbas",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB._%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%94%D0%B5%D0%B3%D0%B3%D0%B0%D1%80%D0%BE%D0%BD%D0%B8%D0%B9.jpg",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Qozon yasovchilar",
+        "kk": "Қазан жасаушылар",
+        "ru": "Мастера котлов"
+      },
+      "text": {
+        "uz": "«Deg» qozon degani, «deggaron» esa qozon yasovchilar. Hozora ustalari loydan katta qozonlar kuydirgan. Masjid devoriga qarang: uni ham loy va olov yaratgan, chunki g‘isht ham xuddi idishdek xumdonda pishadi.",
+        "kk": "«Дег» — қазан, ал «деггарон» — қазан жасаушылар. Хазара шеберлері саздан үлкен қазандар күйдірген. Мешіт қабырғасына қараңыз: оны да саз бен от жаратқан, өйткені кірпіш те ыдыс сияқты пеште күйеді.",
+        "ru": "«Дег» значит «котёл», а «деггарон» — те, кто делает котлы. Мастера Хазары обжигали большие котлы из глины. Посмотрите на кирпич мечети: его тоже создали глина и огонь, ведь он обжигается в печи, как посуда."
+      }
+    },
+    {
+      "title": {
+        "uz": "To‘rt ustun",
+        "kk": "Төрт баған",
+        "ru": "Четыре столба"
+      },
+      "photo": {
+        "file": "/media/foto/11-2-ustunlar.jpg",
+        "kind": "foto",
+        "author": "Kraftabbas",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB.%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%94%D0%B5%D0%B3%D0%B3%D0%B0%D1%80%D0%BE%D0%BD._%D0%98%D0%BD%D1%82%D0%B5%D1%80%D1%8A%D0%B5%D1%80.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Deggaron masjidining ichi.",
+          "kk": "Деггарон мешітінің іші.",
+          "ru": "Внутри мечети Деггарон."
+        }
+      },
+      "text": {
+        "uz": "Ichkariga kirsangiz, ko‘zingiz darrov ustunlarga tushadi. Ular to‘rtta, yumaloq, g‘ishtdan terilgan va tosh asosda turadi. Har birining yo‘g‘onligi bir metrdan ortiq. Ustunlardan ravoqlar ko‘tariladi va to‘qqiz gumbazni ushlab turadi. Eng kattasi o‘rtada.",
+        "kk": "Ішке кірсеңіз, көзіңіз бірден бағандарға түседі. Олар төртеу, жұмыр, кірпіштен қаланған, тас табанда тұр. Әрқайсысының жуандығы бір метрден асады. Бағандардан аркалар көтеріліп, тоғыз күмбезді ұстап тұр. Ең үлкені ортасында.",
+        "ru": "Войдите, и взгляд сразу упрётся в столбы. Их четыре, круглые, из кирпича, на каменных основаниях. Каждый толще метра. От столбов расходятся арки, а на арках лежат девять куполов. Самый большой — в середине."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yupqa devorlar siri",
+        "kk": "Жұқа қабырғалар құпиясы",
+        "ru": "Загадка тонких стен"
+      },
+      "text": {
+        "uz": "Shuncha og‘ir g‘isht tomni nima ushlab turibdi? Devorlar xom loydan, ya’ni paxsadan qurilgan va bunday yuk uchun ancha yupqa. Temir ham, qo‘shimcha tayanch ham yo‘q. Asosiy og‘irlik ustunlarga tushadi, bu hisob mutaxassislarni hali ham hayratga soladi.",
+        "kk": "Осынша ауыр кірпіш төбені не ұстап тұр? Қабырғалар шикі саздан, яғни пахсадан тұрғызылған және мұндай жүкке едәуір жұқа. Темір де, қосымша тірек те жоқ. Негізгі салмақ бағандарға түседі, бұл есеп мамандарды әлі таңғалдырады.",
+        "ru": "Что держит такую тяжёлую кирпичную крышу? Стены сложены из сырой глины, пахсы, и для такого груза они довольно тонкие. Ни железа, ни дополнительных подпорок нет. Главный вес принимают столбы, и этот расчёт до сих пор удивляет специалистов."
+      }
+    },
+    {
+      "title": {
+        "uz": "Olis qarindoshlar",
+        "kk": "Алыс туыстар",
+        "ru": "Дальняя родня"
+      },
+      "text": {
+        "uz": "Bunday reja kam uchraydi. O‘xshashlarini Termizdagi Chor-Sutun va Balxdagi Nuh-Gumbad masjidlaridan topishgan. Ayrim olimlar to‘rt ustunli xonani undan ham qadimgi ibodatxonalarga qiyoslaydi. Ustalar eski shaklni yangi binoda davom ettirgan bo‘lsa kerak.",
+        "kk": "Мұндай жоспар сирек кездеседі. Ұқсастарын Термездегі Чор-Сутун мен Балхтағы Нұх-Гумбад мешіттерінен тапқан. Кейбір ғалымдар төрт бағанды бөлмені одан да көне ғибадатханалармен салыстырады. Шеберлер ескі пішінді жаңа ғимаратта жалғастырған болса керек.",
+        "ru": "Такой план встречается редко. Похожие мечети нашли в Термезе, это Чор-Сутун, и в Балхе, это Нух-Гумбад. Некоторые учёные сравнивают зал на четырёх столбах с ещё более древними храмами. Возможно, мастера перенесли старую форму в новое здание."
+      }
+    },
+    {
+      "title": {
+        "uz": "1934-yilgi topilma",
+        "kk": "1934 жылғы олжа",
+        "ru": "Находка 1934 года"
+      },
+      "text": {
+        "uz": "Fan bu masjidni ancha kech payqagan. 1934-yilda bu yerga Aleksandr Yakubovskiy boshchiligidagi Ermitaj ekspeditsiyasi kelgan. Shundan so‘ng Deggaron O‘rta Osiyoning eng qadimiy saqlangan masjidlari qatoriga kirgan.",
+        "kk": "Ғылым бұл мешітті едәуір кеш байқаған. 1934 жылы мұнда Александр Якубовский бастаған Эрмитаж экспедициясы келген. Содан кейін Деггарон Орта Азияның ең көне сақталған мешіттерінің қатарына енген.",
+        "ru": "Наука заметила эту мечеть довольно поздно. В 1934 году сюда приехала экспедиция Эрмитажа под руководством Александра Якубовского. С тех пор Деггарон называют среди древнейших мечетей Средней Азии, дошедших до нас."
+      }
+    },
+    {
+      "title": {
+        "uz": "Dasht chetidagi devor",
+        "kk": "Дала шетіндегі қабырға",
+        "ru": "Стена на краю степи"
+      },
+      "photo": {
+        "file": "/media/foto/11-3-devor.jpg",
+        "kind": "foto",
+        "author": "Tsoytimofey",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Deggaroni_Mosque_3.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Masjid qadimgi qo‘rg‘on devorlari tomondan, 2013-yil.",
+          "kk": "Мешіт көне қорған қабырғалары жағынан, 2013 жыл.",
+          "ru": "Мечеть со стороны стен городища, 2013 год."
+        }
+      },
+      "text": {
+        "uz": "Ekspeditsiyani masjid atrofidagi xarobalar ham qiziqtirgan. Hazora Buxoro vohasining chetida turgan va uni dasht tomondan qo‘riqlagan. Yaqindan vohani o‘ragan Kampirduvol devori o‘tgan. Suratdagi loy devorlar o‘sha ko‘hna qo‘rg‘ondan qolgan.",
+        "kk": "Экспедицияны мешіт маңындағы қирандылар да қызықтырған. Хазара Бұхара алқабының шетінде тұрып, оны дала жағынан күзеткен. Жақын жерден алқапты қоршаған Кампырдуал қабырғасы өткен. Суреттегі саз қабырғалар сол көне қорғаннан қалған.",
+        "ru": "Учёных привлекли и руины вокруг. Хазара стояла на краю Бухарского оазиса и охраняла его со стороны степи. Рядом проходила Кампыр-дувал, длинная стена вокруг оазиса. Глиняные стены на снимке остались от старого городища."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ustoz qabri",
+        "kk": "Ұстаз қабірі",
+        "ru": "Могила наставника"
+      },
+      "text": {
+        "uz": "Bu yerga nafaqat me’morlik uchun kelishadi. Masjid yonida Mavlono Orif Deggaroniy dafn etilgan. Uni Bahouddin Naqshbandning ustozlaridan biri deb bilishadi. Orif ham kulollar qishlog‘ining nomi bilan mashhur bo‘lgan.",
+        "kk": "Мұнда тек сәулет үшін келмейді. Мешіттің жанында Мәулана Ариф Деггарони жерленген. Оны Бахауаддин Нақшбандтың ұстаздарының бірі деп біледі. Ариф те қыш шеберлері ауылының атымен танылған.",
+        "ru": "Сюда приезжают не только ради архитектуры. Рядом с мечетью похоронен Мавлоно Ариф Деггарони. Его считают одним из наставников Бахауддина Накшбанда. Имя «Деггарони» он тоже получил от селения гончаров."
+      }
+    },
+    {
+      "title": {
+        "uz": "Shom payti",
+        "kk": "Кешкі уақыт",
+        "ru": "На закате"
+      },
+      "photo": {
+        "file": "/media/foto/11-4-shom.jpg",
+        "kind": "foto",
+        "author": "Kraftabbas",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%B2%D0%BE%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB._%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%94%D0%B5%D0%B3%D0%B3%D0%B0%D1%80%D0%BE%D0%BD.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Quyosh botayotganda.",
+          "kk": "Күн батқан шақта.",
+          "ru": "Мечеть на закате."
+        }
+      },
+      "text": {
+        "uz": "Masjid hozir ham ishlaydi, shuning uchun namoz vaqtida ichkariga suratga olish uchun kirmang va past ovozda gapiring. Iloji bo‘lsa, quyosh botguncha qoling. Mayda-chuydalar yo‘qoladi, osmon fonida faqat gumbazlar qoladi. Ming yil oldin ham yo‘lovchi ularni shunday ko‘rgan.",
+        "kk": "Мешіт қазір де жұмыс істейді, сондықтан намаз уақытында ішке суретке түсіруге кірмеңіз және ақырын сөйлеңіз. Мүмкін болса, күн батқанша қалыңыз. Ұсақ-түйек көрінбей, аспан аясында тек күмбездер қалады. Ғасырлар бұрын да жолаушы оларды осылай көрген.",
+        "ru": "Мечеть действует и сейчас, поэтому во время молитвы не заходите внутрь ради снимков и говорите тихо. Если можете, останьтесь до заката. Мелочи исчезнут, и на фоне неба останутся только купола. Такими их видел путник и много веков назад."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://ru.wikipedia.org/wiki/%D0%9C%D0%B5%D1%87%D0%B5%D1%82%D1%8C_%D0%94%D0%B5%D0%B3%D0%B3%D0%B0%D1%80%D0%BE%D0%BD",
+    "https://society.uz/ru/news/detail/news/2528",
+    "https://uzbloknot.com/2020/11/10/mechet-deggaron/",
+    "https://karmana.ucoz.ru/index/0-20",
+    "https://whc.unesco.org/en/list/1675/maps/"
+  ],
+  "unesco": true,
+  "source": "https://app.uzbekistan.travel/ru/o/mechet-deggaron/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": true
+  },
+  "map": {
+    "lat": 40.15504,
+    "lng": 65.01158,
+    "approx": false
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "arch",
+  "related": [
+    12,
+    14
+  ],
+  "bridge": {
+    "uz": "Kulollarning o‘zi ketgan, lekin nomi va masjidi qolgan. U qariyb ming yildan beri to‘rt ustunda turibdi.",
+    "kk": "Қыш шеберлерінің өзі кеткен, бірақ аты мен мешіті қалған. Ол мың жылға жуық төрт бағанға сүйеніп тұр.",
+    "ru": "Самих гончаров давно нет, а имя и мечеть остались. Почти тысячу лет она держится на четырёх столбах."
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "number": 24,
+  "published": true,
+  "name": {
+    "ru": "Куймазарское водохранилище",
+    "uz": "Quyimozor suv ombori",
+    "kk": "Құйымазар су қоймасы"
+  },
+  "short": {
+    "ru": "Как водохранилище в пустыне связано с Бухарой и Каганом.",
+    "uz": "Cho‘ldagi suv ombori Buxoro va Kogon bilan qanday bog‘liq?",
+    "kk": "Шөлдегі су қоймасының Бұхара мен Каганға қандай қатысы бар?"
+  },
+  "text": {
+    "ru": "У двух соседних водоёмов разная история использования. Вода Куймазара менее солёная, чем в Тудакуле. Куймазар служит источником питьевой воды для Бухары и Кагана. Воду Тудакуля используют для рыбоводства и орошения.",
+    "uz": "Yonma-yon joylashgan ikki suv omboridan turlicha foydalaniladi. Quyimozorning suvi To‘dako‘l suviga qaraganda kamroq sho‘r. Quyimozor Buxoro va Kogon aholisini ichimlik suvi bilan ta’minlaydi. To‘dako‘l suvidan esa baliqchilikda va ekinlarni sug‘orishda foydalaniladi.",
+    "kk": "Көршілес екі су қоймасының атқаратын қызметі әртүрлі. Құйымазардың суында Тұдакөлге қарағанда тұз аз. Құйымазар Бұхара мен Каган қалаларын ауызсумен қамтамасыз етеді. Ал Тұдакөлдің суын балық өсіруге және егін суаруға пайдаланады."
+  },
+  "audio": {
+    "ru": "/media/audio/24-ru.mp3",
+    "uz": "/media/audio/24-uz.mp3",
+    "kk": "/media/audio/24-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/23-3-yuqoridan.jpg",
+    "kind": "foto",
+    "author": "Kagansky",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B5%D1%88%D0%B5%D0%B5%D0%BA_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83_%D0%A2%D1%83%D0%B4%D0%B0%D0%BA%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%BC_%D0%B8_%D0%9A%D1%83%D0%B9%D0%B8%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D1%81%D0%BA%D0%B8.jpeg",
+    "edited": true,
+    "caption": {
+      "uz": "To‘dako‘l bilan Quyimozor orasidagi quruqlik, 2025-yil.",
+      "kk": "Тұдакөл мен Құйымазар арасындағы құрлық, 2025 жыл.",
+      "ru": "Перешеек между Тудакулем и Куймазаром, 2025 год."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Ko‘tarilgan qirg‘oqlar",
+        "kk": "Көтерілген жағалаулар",
+        "ru": "Поднятые берега"
+      },
+      "text": {
+        "uz": "1958-yilda Zarafshonning quyi qismidagi tabiiy chuqurlik atrofi ko‘tarilib, suv bilan to‘ldirilgan. O‘n yildan keyin marzalarni yana ikki metrdan ortiq balandlatishgan. Suv bu yerga o‘n sakkiz kilometrlik kanal orqali kelgan.",
+        "kk": "1958 жылы Зарафшанның төменгі ағысындағы табиғи ойпаттың айналасы көтеріліп, суға толтырылған. Он жылдан кейін жағалауларды тағы екі метрден астам биіктеткен. Су мұнда ұзындығы он сегіз шақырым канал арқылы келген.",
+        "ru": "В 1958 году естественную впадину в низовьях Зарафшана обнесли валом и наполнили водой. Через десять лет валы подняли ещё больше чем на два метра. Воду вели сюда по каналу длиной восемнадцать километров."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kichik, lekin chuqur",
+        "kk": "Кішкентай, бірақ терең",
+        "ru": "Маленький, но глубокий"
+      },
+      "text": {
+        "uz": "Quyimozor Tudakuldan o‘n barobardan ham kichik, ammo ancha chuqur: o‘rtacha o‘n yetti, eng chuqur joyi qirq metrgacha. Qirq metr taxminan o‘n uch qavatli uy. Tashqaridan buni bilib bo‘lmaydi.",
+        "kk": "Құйымазар Тұдакөлден он еседен астам кіші, бірақ әлдеқайда терең: орта есеппен он жеті, ең терең жері қырық метрге дейін. Қырық метр — шамамен он үш қабатты үй. Сырттан қарап мұны білу мүмкін емес.",
+        "ru": "Куймазар больше чем в десять раз меньше Тудакуля, зато намного глубже: в среднем семнадцать метров, а местами до сорока. Сорок метров — это примерно тринадцатиэтажный дом. С берега об этом не догадаться."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ikki shahar ichadigan suv",
+        "kk": "Екі қала ішетін су",
+        "ru": "Вода для двух городов"
+      },
+      "text": {
+        "uz": "Bu yerdagi suv qo‘shnisinikidan chuchukroq. Uni Buxoro va Kogonga ichimlik suvi sifatida yetkazishadi. Shuning uchun qirg‘oqda axlat qoldirmang va suvga hech narsa tashlamang: kimdir uni kechqurun choyga qaynatadi.",
+        "kk": "Мұндағы су көршісінікінен тұщырақ. Оны Бұхара мен Қағанға ауызсу ретінде жеткізеді. Сондықтан жағада қоқыс қалдырмаңыз және суға ештеңе тастамаңыз: біреу оны кешке шайға қайнатады.",
+        "ru": "Вода здесь преснее, чем у соседа. Её подают в Бухару и Каган как питьевую. Поэтому не оставляйте на берегу мусор и ничего не бросайте в воду: вечером кто-то заварит на ней чай."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kosmosdan ko‘rinishi",
+        "kk": "Ғарыштан көрінісі",
+        "ru": "Вид из космоса"
+      },
+      "photo": {
+        "file": "/media/foto/24-2-kosmosdan.jpg",
+        "kind": "foto",
+        "author": "NASA",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:Tudakul_and_Kuymazar_reservoirs_NASA.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "To‘dako‘l va Quyimozor kosmosdan.",
+          "kk": "Тұдакөл мен Құйымазар ғарыштан.",
+          "ru": "Тудакуль и Куймазар из космоса."
+        }
+      },
+      "text": {
+        "uz": "Bu surat sun’iy yo‘ldoshdan olingan. Katta ko‘l — To‘dako‘l, chapdagi kichigi — Quyimozor. Qirg‘oqlarini solishtiring: tekis chiziq, ehtimol, marza o‘tgan joy, egri-bugri qo‘ltiqlar esa eski tabiiy chuqurlikni eslatadi.",
+        "kk": "Бұл сурет жерсеріктен түсірілген. Үлкен көл — Тұдакөл, сол жақтағы кішісі — Құйымазар. Жағалауларын салыстырыңыз: тегіс сызық, бәлкім, бөгет өткен жер, ал ирек шығанақтар ескі табиғи ойпатты еске салады.",
+        "ru": "Этот снимок сделан со спутника. Большое озеро — Тудакуль, маленькое слева — Куймазар. Сравните их берега: ровная линия, возможно, отмечает насыпь, а извилистые заливы напоминают о прежней впадине."
+      }
+    },
+    {
+      "title": {
+        "uz": "Cho‘lga yo‘l",
+        "kk": "Шөлге бастар жол",
+        "ru": "Дорога воды"
+      },
+      "photo": {
+        "file": "/media/foto/24-3-nasos.jpg",
+        "kind": "foto",
+        "author": "Mirzoulugʻbek",
+        "license": "CC0",
+        "link": "https://commons.wikimedia.org/wiki/File:Quyimozor_nasos_stansiyasi0.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Quyimozor nasos stansiyasi yonidagi yo‘l, 2023-yil.",
+          "kk": "Құйымазар сорғы стансасының жанындағы жол, 2023 жыл.",
+          "ru": "Дорога у Куймазарской насосной станции, 2023 год."
+        }
+      },
+      "text": {
+        "uz": "Yig‘ilgan suv kanallar bo‘ylab dalalarga ham tarqaladi. Nurotada suvni yer ostidan korizlar olib kelgan, bu yerda esa nasoslar ko‘taradi. Maqsad bitta: cho‘lda suvni yo‘qotmaslik.",
+        "kk": "Жиналған су каналдар бойымен егістікке де тарайды. Нұратада суды жер астымен кәріздер жеткізген, ал мұнда сорғылар көтереді. Мақсат біреу: шөлде суды жоғалтпау.",
+        "ru": "Отсюда вода по каналам расходится и на поля. В Нурате её вели под землёй кяризы, а здесь поднимают насосы. Цель одна и та же: не потерять воду в пустыне."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Quyimozor_suv_ombori",
+    "https://rsis.ramsar.org/ris/2433"
+  ],
+  "unesco": false,
+  "source": "https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-Uzbekistan.pdf?1647505458=#page=2",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Quyimozor suv ombori, Qiziltepa, Uzbekistan"
+  },
+  "area": {
+    "ru": "Кызылтепа",
+    "uz": "Qiziltepa",
+    "kk": "Қызылтөбе"
+  },
+  "category": "nature",
+  "related": [
+    23,
+    10
+  ],
+  "bridge": {
+    "uz": "Ikki qo‘shni ko‘l: biri tasodifan paydo bo‘lgan, ikkinchisini odamlar o‘ylab qurgan.",
+    "kk": "Екі көрші көл: бірі кездейсоқ пайда болған, екіншісін адамдар ойластырып салған.",
+    "ru": "Два соседних водоёма: один появился случайно, другой люди построили по плану."
+  }
+}

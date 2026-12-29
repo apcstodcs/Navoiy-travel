@@ -1,0 +1,194 @@
+{
+  "number": 15,
+  "published": true,
+  "name": {
+    "ru": "Комплекс Калкон-ота",
+    "uz": "Qalqon ota majmuasi",
+    "kk": "Қалқан ата кешені"
+  },
+  "short": {
+    "ru": "Круглая крепостная стена и единственные ворота.",
+    "uz": "Aylana qal’a devori va yagona darvoza.",
+    "kk": "Дөңгелек қамал қабырғасы мен жалғыз қақпасы."
+  },
+  "text": {
+    "ru": "В селении Калкон-ота в начале одиннадцатого века стояла крепость. Её окружала круглая стена с единственными воротами. По описанию исторического места, длина стены достигала примерно двух километров. Сегодня здесь можно увидеть мечеть и мавзолей.",
+    "uz": "Qalqon ota qishlog‘ida o‘n birinchi asr boshlarida qal’a bo‘lgan. Uni bitta darvozali aylana devor o‘rab turgan. Tarixiy joy tavsifiga ko‘ra, devorning uzunligi qariyb ikki kilometrga yetgan. Hozir bu yerda masjid va maqbarani ko‘rish mumkin.",
+    "kk": "Қалқан ата ауылында он бірінші ғасырдың басында қамал болған. Оны жалғыз қақпасы бар дөңгелек қабырға қоршап тұрған. Тарихи орынның сипаттамасына қарағанда қабырғаның ұзындығы екі шақырымға жуық болған. Қазір мұнда мешіт пен кесенені көруге болады."
+  },
+  "audio": {
+    "ru": "/media/audio/15-ru.mp3",
+    "uz": "/media/audio/15-uz.mp3",
+    "kk": "/media/audio/15-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/15-maqbara.jpg",
+    "kind": "foto",
+    "author": "Jamshid Nurkulov",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Abul_Hasan_Haraqoniy_mqbr.jpg",
+    "edited": true,
+    "caption": {
+      "uz": "Abul Hasan Xaraqoniy maqbarasi.",
+      "kk": "Әбу-л-Хасан Харақани кесенесі.",
+      "ru": "Мавзолей Абуль-Хасана Харакани."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Qo‘shinni to‘xtatgan so‘z",
+        "kk": "Әскерді тоқтатқан сөз",
+        "ru": "Слово, которое остановило войско"
+      },
+      "text": {
+        "uz": "Rivoyatda aytilishicha, X asrda bu yerlarga dushman bostirib kelgan. Shayx Abul Hasan Haraqoniy qilich bilan emas, so‘z bilan chiqqan va qo‘shinni ortga qaytishga ko‘ndirgan. Shundan so‘ng xalq uni Qalqon ota deb atagan. Bu tarixiy hujjat emas, qishloqning o‘z hikoyasi.",
+        "kk": "Аңыз бойынша, X ғасырда бұл жерге жау басып кірген. Шейх Абул Хасан Харақани қылышпен емес, сөзбен шығып, әскерді кері қайтуға көндірген. Содан кейін халық оны Қалқан ата деп атаған. Бұл тарихи құжат емес, ауылдың өз әңгімесі.",
+        "ru": "Предание рассказывает, что в X веке на эти земли напал враг. Шейх Абуль-Хасан Харакани вышел к нему не с мечом, а со словом и убедил войско повернуть назад. С тех пор народ звал его Калкон-ота. Это не исторический документ, а рассказ самого селения."
+      }
+    },
+    {
+      "title": {
+        "uz": "Shayx qayerda yotibdi?",
+        "kk": "Шейх қайда жатыр?",
+        "ru": "Где покоится шейх?"
+      },
+      "text": {
+        "uz": "Qabristondagi maqbara shu shayxga atalgan. Ammo Haraqoniy qabrini Eron va Turkiyada ham ko‘rsatishadi. Shuning uchun ayrimlar bu yerdagi maqbarani ramziy deb biladi. Ziyoratchilar uchun esa bu joy baribir aziz: bu yerda sokin turing va suratga olishdan oldin so‘rang.",
+        "kk": "Зираттағы кесене осы шейхқа арналған. Бірақ Харақанидің қабірін Иран мен Түркияда да көрсетеді. Сондықтан кейбіреулер мұндағы кесенені рәміздік деп санайды. Ал зиярат етушілер үшін бұл жер бәрібір қастерлі: мұнда тыныш тұрыңыз және суретке түсірмес бұрын сұраңыз.",
+        "ru": "Мавзолей на здешнем кладбище посвящён этому шейху. Но могилу Харакани показывают и в Иране, и в Турции. Поэтому некоторые считают здешний мавзолей символическим. Для паломников место всё равно дорогое: ведите себя тихо и спрашивайте разрешения, прежде чем снимать."
+      }
+    },
+    {
+      "title": {
+        "uz": "Suvdan kelgan nom",
+        "kk": "Судан шыққан атау",
+        "ru": "Имя от воды"
+      },
+      "text": {
+        "uz": "Nomning yana bir izohi bor. O‘rta asr mualliflari bu yerda Harqonrud degan ariq va qishloqni tilga oladi. «Haraqoniy» ham, «Qalqon» ham shu so‘zdan kelib chiqqan bo‘lishi mumkin. Bir xil tovushlardan rivoyat ham, tarix ham o‘sib chiqqan.",
+        "kk": "Атаудың тағы бір түсіндірмесі бар. Орта ғасыр авторлары бұл жерде Харқанруд деген арық пен ауылды атайды. «Харақани» де, «Қалқан» да осы сөзден шыққан болуы мүмкін. Ұқсас дыбыстардан аңыз да, тарих та өсіп шыққан.",
+        "ru": "Есть у имени и другое объяснение. Средневековые авторы упоминают здесь канал и селение Харканруд. Возможно, и «Харакани», и «Калкон» выросли из этого слова. Похожие звуки дали начало и легенде, и истории."
+      }
+    },
+    {
+      "title": {
+        "uz": "Eng qadimgi tepalik",
+        "kk": "Ең көне төбе",
+        "ru": "Самый старый холм"
+      },
+      "photo": {
+        "file": "/media/foto/15-2-tepa.jpg",
+        "kind": "foto",
+        "author": "Alpasli",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Qo%CA%BBzmontepa.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Qo‘zimontepa.",
+          "kk": "Қозимонтепа.",
+          "ru": "Холм Кузимонтепа."
+        }
+      },
+      "text": {
+        "uz": "Agar qal’a izini izlasangiz, qishloqdan janubga qarang. U yerda balandligi 16 metrcha bo‘lgan tepalik bor, uni Qo‘zimontepa deyishadi. 1975–1977-yillarda arxeologlar bu yerda qo‘rg‘on va shahar o‘rnini topgan. Ular eng qadimgi izlarni miloddan avvalgi VI asrga bog‘lagan.",
+        "kk": "Қамалдың ізін іздесеңіз, ауылдың оңтүстігіне қараңыз. Онда биіктігі 16 метрдей төбе бар, оны Қозимонтепа дейді. 1975–1977 жылдары археологтар бұл жерден қорған мен қаланың орнын тапқан. Олар ең көне іздерді біздің заманымыздан бұрынғы VI ғасырға жатқызған.",
+        "ru": "Если ищете следы древних стен, посмотрите к югу от селения. Там есть холм высотой около 16 метров, Кузимонтепа. В 1975–1977 годах археологи нашли здесь место крепости и города. Самые ранние следы они отнесли к шестому веку до нашей эры."
+      }
+    },
+    {
+      "title": {
+        "uz": "Adirlardagi uch yuz qabr",
+        "kk": "Адырлардағы үш жүз оба",
+        "ru": "Триста курганов"
+      },
+      "text": {
+        "uz": "Shimoldagi adirlarda esa odamlarni dafn etishgan. U yerda uch yuzga yaqin katta-kichik qo‘rg‘on hisoblangan. Ularni dafn odatiga qarab bir necha guruhga ajratishgan: demak, bu yerda turli davr odamlari yashab o‘tgan.",
+        "kk": "Ал солтүстіктегі адырларда адамдарды жерлеген. Онда үш жүзге жуық үлкенді-кішілі оба саналған. Оларды жерлеу салтына қарай бірнеше топқа бөлген: демек, мұнда әр дәуірдің адамдары өмір сүрген.",
+        "ru": "А на холмах к северу хоронили людей. Там насчитали около трёхсот курганов, больших и малых. По обряду погребения их разделили на несколько групп: значит, здесь жили люди разных эпох."
+      }
+    },
+    {
+      "title": {
+        "uz": "Amir masjidi",
+        "kk": "Әмір мешіті",
+        "ru": "Мечеть эмира"
+      },
+      "photo": {
+        "file": "/media/foto/15-3-yangi-masjid.jpg",
+        "kind": "foto",
+        "author": "Alpasli",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Qalqondagi_yangi_masjid.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Qishloqdagi yangi masjid.",
+          "kk": "Ауылдағы жаңа мешіт.",
+          "ru": "Новая мечеть в селении."
+        }
+      },
+      "text": {
+        "uz": "Yangi davr ham bu yerda iz qoldirgan. 1900-yilda Buxoro amiri Abdulahad ziyoratgoh yonida masjid qurdirgan. U nuragach, 1960-yilda odamlar hashar bilan qayta tiklagan. 2019-yilda esa olti yuz kishilik yangi masjid ochilgan, uni moviy gumbazidan taniysiz. Amirning o‘zi Karmanada yotibdi.",
+        "kk": "Жаңа дәуір де мұнда із қалдырған. 1900 жылы Бұхара әмірі Абдулахад зияратгоһ жанынан мешіт салдырған. Ол тозған соң, 1960 жылы жұрт асарлатып қайта тұрғызған. Ал 2019 жылы алты жүз кісілік жаңа мешіт ашылған, оны көгілдір күмбезінен танисыз. Әмірдің өзі Карманада жатыр.",
+        "ru": "Оставило здесь след и новое время. В 1900 году бухарский эмир Абдулахад построил у святого места мечеть. Когда она обветшала, в 1960-м жители восстановили её сообща, хашаром. А в 2019 году открыли новую мечеть на шестьсот человек, её узнают по бирюзовым куполам. Сам эмир похоронен в Кармане."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kanal bo‘ylab",
+        "kk": "Канал бойымен",
+        "ru": "Вдоль канала"
+      },
+      "photo": {
+        "file": "/media/foto/15-4-kanal.jpg",
+        "kind": "foto",
+        "author": "Alpasli",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Qalqonota_kanalining_yuqoridan_ko%CA%BBrinishi.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Qalqonota kanali yuqoridan.",
+          "kk": "Қалқан ата каналы жоғарыдан.",
+          "ru": "Канал Калкон-ота сверху."
+        }
+      },
+      "text": {
+        "uz": "Bugun maqbara yonidan kanal oqadi. U qadimgi Harqonrud o‘zani bo‘ylab qazilgan. Shahar ham, qal’a ham o‘zgardi, suv esa yo‘lini saqlab qoldi. Bu yerdan yo‘l Sarmishsoyga boradi, u yerdagi qoyalarda yana ham qadimgi izlar bor.",
+        "kk": "Бүгінде кесененің жанынан канал ағады. Ол көне Харқанрудтың арнасы бойымен қазылған. Қала да, қамал да өзгерді, ал су өз жолын сақтап қалды. Бұл жерден жол Сармышсайға апарады, ондағы жартастарда бұдан да көне іздер бар.",
+        "ru": "Сегодня рядом с мавзолеем течёт канал. Его прорыли по руслу древнего Харканруда. Менялись и город, и крепость, а вода сохранила свой путь. Отсюда дорога ведёт к Сармышсаю, где на скалах остались ещё более древние следы."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Qalqonota",
+    "https://uz.wikipedia.org/wiki/Abul_Hasan_Haraqoniy"
+  ],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": true
+  },
+  "map": {
+    "lat": 40.21661,
+    "lng": 65.38873,
+    "approx": false
+  },
+  "area": {
+    "uz": "Navbahor",
+    "kk": "Навбахор",
+    "ru": "Навбахор"
+  },
+  "category": "history",
+  "related": [
+    4,
+    13
+  ],
+  "bridge": {
+    "uz": "Qal’a yo‘qolgan, lekin nomi himoyani eslatadi: «qalqon ota» degani. Xo‘sh, kim qalqon bo‘lgan?",
+    "kk": "Қамал жоғалған, бірақ атауы қорғанысты еске салады: «қалқан ата». Сонда кім қалқан болған?",
+    "ru": "Крепости нет, но о защите напоминает имя: «калкон-ота» значит «отец-щит». Кто же был этим щитом?"
+  }
+}

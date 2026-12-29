@@ -39,6 +39,15 @@ content:
         type: number
         required: true
         options: { min: 1, max: 99 }
+      - name: area
+        type: object
+        label: Населённый пункт или район
+        fields:
+          - { name: ru, type: string, required: true }
+          - { name: uz, type: string, required: true }
+          - { name: kk, type: string, required: true }
+      - { name: category, label: Категория, type: select, options: {values: [arch, history, nature, culture]} }
+      - { name: related, label: Связанные места по номеру, type: number, list: true }
       - name: published
         label: Показывать на сайте
         type: boolean
@@ -95,7 +104,7 @@ content:
           - { name: edited, label: Фото обработано, type: boolean, default: false }
       - name: bridge
         label: Переход к продолжению
-        description: "Одно-два предложения между рассказом и главами. Нужны, если есть главы."
+        description: "Одно-два предложения между рассказом и главами. Необязательно."
         type: object
         fields:
           - { name: uz, label: O‘zbekcha, type: text }
@@ -103,10 +112,17 @@ content:
           - { name: ru, label: Русский, type: text }
       - name: chapters
         label: Продолжение, главы
-        description: "Короткие главы с фактами. Глава с фотографией начинает новый разворот."
+        description: "Первые две главы выводятся отдельно. В длинной экскурсии новая фотография начинает следующую остановку."
         type: object
         list: true
         fields:
+          - name: stop
+            label: Название остановки
+            type: object
+            fields:
+              - { name: ru, type: string }
+              - { name: uz, type: string }
+              - { name: kk, type: string }
           - name: title
             label: Заголовок
             type: object
@@ -152,8 +168,9 @@ content:
         label: Точка на карте
         type: object
         fields:
-          - { name: lat, label: Широта, type: number, required: true, description: "Около 40, например 40.12308" }
-          - { name: lng, label: Долгота, type: number, required: true, description: "Около 65, например 65.14816" }
+          - { name: query, label: Поиск по названию вместо координат, type: string }
+          - { name: lat, label: Широта, type: number, required: false, description: "Около 40, например 40.12308" }
+          - { name: lng, label: Долгота, type: number, required: false, description: "Около 65, например 65.14816" }
           - { name: approx, label: Точка примерная, type: boolean, default: false, description: "Включите для пустыни, озера, ущелья без точного входа." }
       - { name: source, label: Ссылка на источник сведений, type: string }
       - name: checked

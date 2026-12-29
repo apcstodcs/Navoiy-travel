@@ -1,0 +1,177 @@
+{
+  "number": 16,
+  "published": true,
+  "name": {
+    "ru": "Мечеть Кук-Гумбаз",
+    "uz": "Ko‘k Gumbaz masjidi",
+    "kk": "Көк күмбез мешіті"
+  },
+  "short": {
+    "ru": "Почему у мечети в Нурате несколько названий?",
+    "uz": "Nega Nurotadagi bu masjidning bir nechta nomi bor?",
+    "kk": "Нұратадағы бұл мешіттің неліктен бірнеше атауы бар?"
+  },
+  "text": {
+    "ru": "У этой мечети в Нурате несколько имён. Одно из них — Панджвакта. По распоряжению Абдулла-хана Второго в 1582 году здесь возвели зал для молитв. Сравните его с открытыми айванами по бокам. Их пристроили в середине XIX века.",
+    "uz": "Nurotadagi bu masjidni Panjvaqta deb ham atashadi. Xonaqoh o‘n oltinchi asrda Abdullaxon Ikkinchining farmoni bilan tiklangan. Ikki yonidagi ochiq ayvonlarga qarang. Ular ancha keyin, o‘n to‘qqizinchi asr o‘rtalarida qurilgan.",
+    "kk": "Нұратадағы бұл мешітті Панжвақта деп те атайды. Намаз оқитын зал он алтыншы ғасырда Екінші Абдолла ханның жарлығымен салынған. Екі жақтағы ашық айвандарға қараңыз. Оларды кейінірек, он тоғызыншы ғасырдың ортасында қосқан."
+  },
+  "audio": {
+    "ru": "/media/audio/16-ru.mp3",
+    "uz": "/media/audio/16-uz.mp3",
+    "kk": "/media/audio/16-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/05-4-chilustun.jpg",
+    "kind": "foto",
+    "author": "Faqscl",
+    "license": "CC BY-SA 3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Tchil_Ustun_mosque_2.JPG",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Besh vaqt",
+        "kk": "Бес уақыт",
+        "ru": "Пять раз в день"
+      },
+      "text": {
+        "uz": "«Panj» besh, «vaqt» esa namoz vaqti degani: bu yerga har kuni besh mahal namozga kelishgan. Katta juma namozi esa yonidagi Chilustunda o‘qilgan. Masjidni yana Katta Gumbaz ham deyishadi, sababi ko‘rinib turibdi.",
+        "kk": "«Панж» — бес, ал «вақт» — намаз уақыты: мұнда күніне бес мезгіл намазға келген. Үлкен жұма намазы көршілес Чилустунда оқылған. Мешітті Катта Гумбаз, яғни «үлкен күмбез» деп те атайды, себебі көрініп тұр.",
+        "ru": "«Пандж» значит «пять», а «вакт» — время молитвы: сюда приходили на ежедневный намаз, пять раз в день. На большую пятничную молитву собирались в соседнем Чилустуне. Зовут мечеть и Катта-Гумбаз, «большой купол», и видно почему."
+      }
+    },
+    {
+      "title": {
+        "uz": "1582-yilgi zal",
+        "kk": "1582 жылғы зал",
+        "ru": "Зал 1582 года"
+      },
+      "photo": {
+        "file": "/media/foto/16-2-peshtoq.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_Tchil_Ustun_mosque_1.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Kirish peshtoqi va g‘isht gumbaz, 2012-yil.",
+          "kk": "Кіреберіс қақпа мен кірпіш күмбез, 2012 жыл.",
+          "ru": "Входной портал и кирпичный купол, 2012 год."
+        }
+      },
+      "text": {
+        "uz": "Peshtoqqa yaqinlashing. Gumbazli zal Buxoro xoni Abdullaxon II farmoni bilan 1582-yilda tiklangan. Karmanadagi Qosim Shayx xonaqosini ham o‘sha xon qurdirgan. Uning ikki binosini solishtiring: qaysi biri soddaroq?",
+        "kk": "Қақпаға жақындаңыз. Күмбезді зал Бұхара ханы Абдолла хан II-нің жарлығымен 1582 жылы тұрғызылған. Карманадағы Қасым шейх ханакасын да сол хан салдырған. Оның екі ғимаратын салыстырыңыз: қайсысы қарапайымырақ?",
+        "ru": "Подойдите к порталу. Зал под куполом возвели в 1582 году по указу бухарского хана Абдуллы II. Он же построил ханаку Касым-Шейха в Кармане. Сравните два здания одного хана: какое из них проще?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Qirq kunlik xonalar",
+        "kk": "Қырық күндік бөлмелер",
+        "ru": "Комнаты на сорок дней"
+      },
+      "text": {
+        "uz": "Zal yonida ilgari ikkita chillaxona bo‘lgan. Bu odam qirq kun yolg‘iz qolib, ibodat qiladigan kichik xona. Masjid tavsifida shunday xonalar uni boshqa masjidlardan ajratib turgani aytiladi.",
+        "kk": "Залдың жанында бұрын екі чиллахана болған. Бұл — адам қырық күн жалғыз қалып, құлшылық ететін шағын бөлме. Мешіт сипаттамасында осындай бөлмелер оны басқа мешіттерден ерекшелегені айтылады.",
+        "ru": "Рядом с залом раньше были две чиллаханы. Так называют маленькую комнату, где человек сорок дней проводил один, в молитве. В описании мечети сказано, что этим она отличалась от других."
+      }
+    },
+    {
+      "title": {
+        "uz": "Soyali ayvonlar",
+        "kk": "Көлеңкелі айвандар",
+        "ru": "Айваны в тени"
+      },
+      "photo": {
+        "file": "/media/foto/05-chashma.jpg",
+        "kind": "foto",
+        "author": "TwoWings",
+        "license": "CC BY 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_mosque_and_source.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Buloq ustidagi ayvon, 2008-yil.",
+          "kk": "Бұлақ үстіндегі айван, 2008 жыл.",
+          "ru": "Айван над родником, 2008 год."
+        }
+      },
+      "text": {
+        "uz": "Zalga hamma sig‘magan, shuning uchun XIX asr o‘rtalarida ikki tomoniga ayvon qo‘shilgan. Ustunlari tut va qayrag‘och yog‘ochidan, tagiga marmar qo‘yilgan: tosh yog‘ochni namdan asraydi. Yozda shu yerda turib, haroratni quyoshdagisi bilan solishtiring.",
+        "kk": "Залға бәрі сыймаған, сондықтан XIX ғасырдың ортасында екі жағына айван қосылған. Бағандары тұт пен қарағаштан, астына мәрмәр қойылған: тас ағашты ылғалдан қорғайды. Жазда осында тұрып, ауаны күн көзіндегімен салыстырыңыз.",
+        "ru": "Зал вмещал не всех, и в середине XIX века по бокам пристроили айваны. Колонны сделаны из тутовника и карагача, а под ними мрамор: камень бережёт дерево от сырости. Летом постойте здесь и сравните, насколько на солнце жарче."
+      }
+    },
+    {
+      "title": {
+        "uz": "Xarobadan qaytgan",
+        "kk": "Қирандыдан оралған",
+        "ru": "Вернулась из руин"
+      },
+      "text": {
+        "uz": "Sovet davrida masjid tashlandiq holga kelgan. Gumbaz ichidagi naqshlardan faqat geometrik qismi saqlangan. Mustaqillikdan keyin bino ta’mirlangan. Ichkariga kirsangiz, eski naqsh bo‘laklarini izlab ko‘ring.",
+        "kk": "Кеңес дәуірінде мешіт қаңырап қалған. Күмбездің ішіндегі өрнектерден тек геометриялық бөлігі сақталған. Тәуелсіздіктен кейін ғимарат жөнделген. Ішке кірсеңіз, ескі өрнектің бөліктерін іздеп көріңіз.",
+        "ru": "В советское время мечеть пришла в запустение. От узоров внутри купола уцелела только геометрическая часть. После обретения независимости здание восстановили. Если войдёте, поищите фрагменты старого орнамента."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ko‘k gumbaz qayerda?",
+        "kk": "Көк күмбез қайда?",
+        "ru": "Где же голубой купол?"
+      },
+      "photo": {
+        "file": "/media/foto/10-3-shahar.jpg",
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurata_town.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Chapda Panjvaqta, o‘ngda Chilustun, 2015-yil.",
+          "kk": "Сол жақта Панжвақта, оң жақта Чилустун, 2015 жыл.",
+          "ru": "Слева Панджвакта, справа Чилустун, 2015 год."
+        }
+      },
+      "text": {
+        "uz": "Ko‘k Gumbaz degan nom bugun jumboqdek: bu masjidning gumbazi g‘ishtrang, moviy gumbazlar esa qo‘shni Chilustunda. Tepadan ikkalasi yaxshi ko‘rinadi. Chashmadan sal nariroqda esa uchinchi masjid, Domilla bor.",
+        "kk": "Көк күмбез деген атау бүгін жұмбақтай: бұл мешіттің күмбезі кірпіш түстес, ал көгілдір күмбездер көрші Чилустунда. Төбеден екеуі де жақсы көрінеді. Чашмадан сәл әріректе үшінші мешіт — Домилла тұр.",
+        "ru": "Имя Кук-Гумбаз, «голубой купол», сегодня звучит как загадка: здесь купол кирпичный, а бирюзовые — у соседнего Чилустуна. С холма хорошо видно оба здания. А чуть дальше от родника стоит третья мечеть, Домилла."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Chashma_majmuasi",
+    "https://old.navoi.uz/uz/view/160-viloyatdagi-diqqatga-sazovor-joylar.html"
+  ],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.55506,
+    "lng": 65.68014,
+    "approx": true
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "arch",
+  "related": [
+    8,
+    30
+  ],
+  "bridge": {
+    "uz": "Ismlaridan boshlaymiz: ularning har biri bino haqida nimadir aytadi.",
+    "kk": "Атауларынан бастайық: олардың әрқайсысы ғимарат туралы бірдеңе айтады.",
+    "ru": "Начнём с имён: каждое из них что-то говорит о здании."
+  }
+}

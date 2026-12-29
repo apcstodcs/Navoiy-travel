@@ -1,0 +1,160 @@
+{
+  "number": 26,
+  "published": true,
+  "name": {
+    "ru": "Озеро Фазильман",
+    "uz": "Fozilmon ko‘li",
+    "kk": "Фазылман көлі"
+  },
+  "short": {
+    "ru": "Горное озеро с двумя названиями над Сентобом.",
+    "uz": "Sentob tepasidagi ikki nomli tog‘ ko‘li.",
+    "kk": "Сентоб үстіндегі екі атауы бар тау көлі."
+  },
+  "text": {
+    "ru": "У горного озера Фазильман есть второе имя — Сентябкуль. Оно напоминает о селении Сентяб, на землях которого лежит озеро. Из него не вытекает ни одна река. Во время перелётов на соседнем плато останавливаются стаи серых гусей.",
+    "uz": "Tog‘dagi Fozilmon ko‘lining yana bir nomi bor. Uni Sentyabko‘l deb ham atashadi. Bu nom ko‘l joylashgan hududdagi Sentyab qishlog‘ini eslatadi. Ko‘ldan daryo oqib chiqmaydi. Qushlar ko‘chadigan paytda yaqin atrofdagi yassi tog‘likka kulrang g‘ozlar galasi qo‘nadi.",
+    "kk": "Таудағы Фазылман көлін Сентябкөл деп те атайды. Бұл атау көл орналасқан жердегі Сентяб ауылын еске салады. Көлден ешбір өзен ағып шықпайды. Құстар қоныс аударған кезде жақын маңдағы үстіртке сұр қаздар топтанып қонады."
+  },
+  "audio": {
+    "ru": "/media/audio/26-ru.mp3",
+    "uz": "/media/audio/26-uz.mp3",
+    "kk": "/media/audio/26-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/26-fozilmon.jpg",
+    "kind": "foto",
+    "author": "Carpodacus",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Fazilman_lake_(overview).jpg",
+    "edited": true,
+    "caption": {
+      "uz": "Fozilmon ko‘li, 2015-yil may.",
+      "kk": "Фазылман көлі, 2015 жылғы мамыр.",
+      "ru": "Озеро Фазильман, май 2015 года."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Osmonga yaqin ko‘l",
+        "kk": "Аспанға жақын көл",
+        "ru": "Озеро у неба"
+      },
+      "text": {
+        "uz": "Fozilmon tog‘ tizmasining deyarli ustida, 1640 metrcha balandda yotadi. Uzunligi uch yuz metr, eni bir yuz ellik. Chuqurligi esa bor-yo‘g‘i bir yarim metr. Suv yer osti buloqlari, yomg‘ir va qordan yig‘iladi.",
+        "kk": "Фазылман тау жотасының дәл үстінде дерлік, 1640 метрдей биікте жатыр. Ұзындығы үш жүз метр, ені бір жүз елу. Ал тереңдігі бар болғаны бір жарым метр. Су жерасты бұлақтарынан, жаңбыр мен қардан жиналады.",
+        "ru": "Фазильман лежит почти на гребне хребта, на высоте около 1640 метров. Он триста метров в длину и сто пятьдесят в ширину. А глубина всего полтора метра. Воду дают подземные ключи, дождь и снег."
+      }
+    },
+    {
+      "title": {
+        "uz": "Muz qoldirgan kosa",
+        "kk": "Мұз қалдырған тостаған",
+        "ru": "Чаша, оставленная льдом"
+      },
+      "text": {
+        "uz": "Ayrim tadqiqotchilar ko‘l o‘rnini muz davri yaratgan deb hisoblaydi: sovuq va qor tog‘ yonini o‘yib, kosa hosil qilgan. Qirg‘oqdan aylanib qarang, chindan ham kosaga o‘xshaydimi?",
+        "kk": "Кейбір зерттеушілер көл орнын мұз дәуірі жасаған деп санайды: суық пен қар тау бөктерін ойып, тостаған пішін қалдырған. Жағадан айнала қараңыз, шынымен де тостағанға ұқсай ма?",
+        "ru": "Некоторые исследователи считают, что место для озера приготовил ледниковый период: холод и снег выточили в горе чашу. Осмотритесь с берега: правда ли похоже на чашу?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘qolib qoladigan suv",
+        "kk": "Жоғалып кететін су",
+        "ru": "Вода, которая исчезает"
+      },
+      "photo": {
+        "file": "/media/foto/26-2-tolqin.jpg",
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Fazilman_lake._Waves.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Suv shu qadar sayozki, tubi ko‘rinadi.",
+          "kk": "Су таяз, түбі көрініп тұр.",
+          "ru": "У берега видно дно."
+        }
+      },
+      "text": {
+        "uz": "Sayoz ko‘l har doim ham bir xil emas: qurg‘oq yillari u qurib ham qoladi. Shuning uchun baliqlar yo‘q, qirg‘oqda ko‘l baqalari sayraydi. Siz kelganda suv qayergacha yetgan ekan? Eski qirg‘oq izini toping.",
+        "kk": "Таяз көл әрдайым бірдей емес: құрғақ жылдары ол кеуіп те қалады. Сондықтан балық жоқ, жағада көл бақалары шулайды. Сіз келгенде су қай жерге дейін жеткен екен? Ескі жағаның ізін табыңыз.",
+        "ru": "Мелкое озеро всякий раз другое: в сухие годы оно может и пересохнуть. Поэтому рыбы здесь нет, зато на берегу слышны озёрные лягушки. Докуда дошла вода сейчас? Найдите след прежнего берега."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kulrang g‘ozlar",
+        "kk": "Сұр қаздар",
+        "ru": "Серые гуси"
+      },
+      "photo": {
+        "file": "/media/foto/26-3-qamish.jpg",
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Fazilman_lake._Reed_islands.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Ko‘l o‘rtasidagi qamish orolchalari.",
+          "kk": "Көл ортасындағы қамыс аралшықтары.",
+          "ru": "Тростниковые островки на озере."
+        }
+      },
+      "text": {
+        "uz": "Uchib o‘tish va qishlash davrida platoda bir necha o‘nlab kulrang g‘oz dam oladi. Baland tog‘dagi suv ular uchun bekatdek. Ko‘rsangiz, to‘xtang va durbindan qarang: cho‘chigan qush kuchini behuda sarflaydi.",
+        "kk": "Ұшып өту және қыстау кезінде үстіртте бірнеше ондаған сұр қаз тынығады. Биік таудағы су олар үшін аялдама сияқты. Көрсеңіз, тоқтап, дүрбімен қараңыз: үріккен құс күшін босқа жұмсайды.",
+        "ru": "Во время перелётов и зимовки на плато отдыхают несколько десятков серых гусей. Вода высоко в горах для них как станция. Увидите их — остановитесь и смотрите в бинокль: вспугнутая птица зря тратит силы."
+      }
+    },
+    {
+      "title": {
+        "uz": "Yo‘lga tayyorlaning",
+        "kk": "Жолға дайындалыңыз",
+        "ru": "Собирайтесь в путь"
+      },
+      "text": {
+        "uz": "Sentobdan ko‘lgacha o‘n sakkiz kilometrcha, borib-kelishga butun kun ketadi. Erta chiqing, suv, qalpoq va issiq kiyim oling, yo‘lboshchi bilan boring. Tog‘da ob-havo tez o‘zgaradi. Qaytishda qoyalardagi eski rasmlarni ham ko‘rasiz.",
+        "kk": "Сентобтан көлге дейін он сегіз шақырымдай, барып-қайтуға тұтас күн кетеді. Ерте шығыңыз, су, бас киім және жылы киім алыңыз, жолбасшымен барыңыз. Тауда ауа райы тез өзгереді. Қайтарда жартастағы ескі суреттерді де көресіз.",
+        "ru": "От Сентоба до озера около восемнадцати километров, на дорогу туда и обратно уйдёт весь день. Выходите рано, возьмите воду, шапку и тёплую одежду, идите с проводником. Погода в горах меняется быстро. А в Сентобе вас ждут старые рисунки на скалах."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://tourism-villages.unwto.org/en/villages/sentob/",
+    "https://ru.wikipedia.org/wiki/%D0%A4%D0%B0%D0%B7%D0%B8%D0%BB%D1%8C%D0%BC%D0%B0%D0%BD_(%D0%BE%D0%B7%D0%B5%D1%80%D0%BE)",
+    "https://www.plantarium.ru/page/landscape/id/67513.html",
+    "https://mdktravel.com/ru/places/lake-fazilman",
+    "https://oxusroad.com/ru/travel-guide/nochyovka-v-nuratau/"
+  ],
+  "unesco": false,
+  "source": "https://t.me/s/navoitourism/10546",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": true
+  },
+  "map": {
+    "lat": 40.55083,
+    "lng": 66.58917,
+    "approx": false
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "nature",
+  "related": [
+    17,
+    7
+  ],
+  "bridge": {
+    "uz": "Suv qayerdan keladi-yu, qayerga ketadi? Tepalikdagi ko‘lning o‘z sirlari bor.",
+    "kk": "Су қайдан келіп, қайда кетеді? Биіктегі көлдің өз құпиялары бар.",
+    "ru": "Откуда же берётся вода и куда уходит? У озера на вершине свои секреты."
+  }
+}

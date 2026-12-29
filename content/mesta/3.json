@@ -178,9 +178,9 @@
         "ru": "Сегодня"
       },
       "text": {
-        "uz": "Sardobaning yoshi bahsli. Odatda uni saroy bilan tengdosh, ya’ni o‘n birinchi asrda qurilgan deyishadi, ammo kirish yonidagi lavhada o‘n to‘rtinchi asr ko‘rsatilgan edi. Bir hisobga ko‘ra, Amudaryo bilan Sirdaryo oralig‘ida 44 ta sardoba bo‘lgan, Karmanada esa atigi bitta. 2023-yildan u Raboti Malik bilan birga YUNESKO Butunjahon merosi ro‘yxatida. Keyingi bekat ancha qadimiyroq: Sarmishsoy qoyalaridagi rasmlar.",
-        "kk": "Сардобаның жасы даулы. Әдетте оны сараймен құрдас, яғни он бірінші ғасырда салынған дейді, бірақ кіреберістегі тақтайшада он төртінші ғасыр көрсетілген еді. Бір есеп бойынша, Әмудария мен Сырдария аралығында 44 сардоба болған, ал Карманада біреу ғана. 2023 жылдан бері ол Рабат-и Мәлікпен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізімінде. Келесі аялдама әлдеқайда көне: Сармысай жартастарындағы суреттер.",
-        "ru": "О возрасте сардобы спорят. Обычно её считают ровесницей дворца, то есть относят к одиннадцатому веку, но на табличке у входа значился четырнадцатый. По одному подсчёту, между Амударьёй и Сырдарьёй было 44 сардобы, а в Кармане только одна. С 2023 года она вместе с Рабат-и-Маликом входит в список Всемирного наследия ЮНЕСКО. Следующая остановка намного древнее: рисунки на скалах Сармышсая."
+        "uz": "Sardobaning yoshi bahsli. Odatda uni saroy bilan tengdosh, ya’ni o‘n birinchi asrda qurilgan deyishadi, ammo kirish yonidagi lavhada o‘n to‘rtinchi asr ko‘rsatilgan edi. Bir hisobga ko‘ra, Amudaryo bilan Sirdaryo oralig‘ida 44 ta sardoba bo‘lgan, Karmanada esa atigi bitta. 2023-yildan u Raboti Malik bilan birga YUNESKO Butunjahon merosi ro‘yxatida.",
+        "kk": "Сардобаның жасы даулы. Әдетте оны сараймен құрдас, яғни он бірінші ғасырда салынған дейді, бірақ кіреберістегі тақтайшада он төртінші ғасыр көрсетілген еді. Бір есеп бойынша, Әмудария мен Сырдария аралығында 44 сардоба болған, ал Карманада біреу ғана. 2023 жылдан бері ол Рабат-и Мәлікпен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізімінде.",
+        "ru": "О возрасте сардобы спорят. Обычно её считают ровесницей дворца, то есть относят к одиннадцатому веку, но на табличке у входа значился четырнадцатый. По одному подсчёту, между Амударьёй и Сырдарьёй было 44 сардобы, а в Кармане только одна. С 2023 года она вместе с Рабат-и-Маликом входит в список Всемирного наследия ЮНЕСКО."
       }
     }
   ],
@@ -205,5 +205,15 @@
     "kk": false,
     "ru": false,
     "map": true
-  }
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "arch",
+  "related": [
+    2,
+    10
+  ]
 }

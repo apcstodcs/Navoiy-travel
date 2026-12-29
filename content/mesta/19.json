@@ -1,0 +1,122 @@
+{
+  "number": 19,
+  "published": true,
+  "name": {
+    "ru": "Музей архива Канимеха",
+    "uz": "Konimex davlat arxivi muzeyi",
+    "kk": "Кенимех архивінің музейі"
+  },
+  "short": {
+    "ru": "Век истории Канимехского района в архивных материалах.",
+    "uz": "Konimexning yuz yillik tarixi arxiv materiallarida.",
+    "kk": "Кенимех ауданының бір ғасырлық тарихы архив деректерінде."
+  },
+  "text": {
+    "ru": "При государственном архиве Канимехского района открыли музей. Его экспонаты охватывают целый век местной истории. Выберите самый ранний год, который заметите на выставке. Что происходило в это время в вашей семье?",
+    "uz": "Konimex tumani davlat arxivida muzey ochilgan. Bu yerdagi eksponatlar tumanning yuz yillik tarixini aks ettiradi. Ko‘rgazmada ko‘zingizga tushgan eng qadimgi sanani toping. O‘sha vaqtda oilangizda qanday voqealar bo‘lganini bilasizmi?",
+    "kk": "Кенимех аудандық мемлекеттік архивінде музей ашылған. Мұндағы жәдігерлер ауданның жүз жылдық тарихын қамтиды. Көрмеден көзіңізге түскен ең ерте жылды табыңыз. Сол кезде отбасыңызда қандай оқиғалар болғанын білесіз бе?"
+  },
+  "audio": {
+    "ru": "/media/audio/19-ru.mp3",
+    "uz": "/media/audio/19-uz.mp3",
+    "kk": "/media/audio/19-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/19-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Yubileyga ochilgan",
+        "kk": "Мерейтойға ашылған",
+        "ru": "Открыт к юбилею"
+      },
+      "text": {
+        "uz": "Muzey 2025-yil noyabrida, Konimex tumanining yubileyi kunlarida ochilgan. Tuman 1920-yillar o‘rtasida tashkil topgan. Eng eski hujjatni toping va unda tuman qanday atalganiga qarang.",
+        "kk": "Мұражай 2025 жылдың қарашасында, Кенимех ауданының мерейтойы күндері ашылған. Аудан 1920-жылдардың ортасында құрылған. Ең ескі құжатты тауып, онда ауданның қалай аталғанына қараңыз.",
+        "ru": "Музей открыли в ноябре 2025 года, в дни юбилея Канимехского района. Сам район появился в середине 1920-х годов. Найдите самый старый документ и посмотрите, как район называли тогда."
+      }
+    },
+    {
+      "title": {
+        "uz": "Uch xalq tumani",
+        "kk": "Үш халықтың ауданы",
+        "ru": "Район трёх народов"
+      },
+      "text": {
+        "uz": "Dastlab bu qozoq-qoraqalpoq avtonom tumani bo‘lgan. Bugun ham bu yerda o‘zbek, qozoq va qoraqalpoqlar yonma-yon yashaydi. Hujjat va suratlarda qaysi tillar uchrashiga e’tibor bering.",
+        "kk": "Алғашында бұл қазақ-қарақалпақ автономиялық ауданы болған. Бүгін де мұнда өзбектер, қазақтар және қарақалпақтар қатар тұрады. Құжаттар мен суреттерде қай тілдер кездесетініне назар аударыңыз.",
+        "ru": "Сначала это был казахско-каракалпакский автономный район. И сегодня здесь рядом живут узбеки, казахи и каракалпаки. Обратите внимание, на каких языках написаны документы и подписи."
+      }
+    },
+    {
+      "title": {
+        "uz": "Nom siri",
+        "kk": "Атау құпиясы",
+        "ru": "Загадка имени"
+      },
+      "text": {
+        "uz": "«Konimex» so‘zini ko‘pincha ikkiga bo‘lishadi: «kon» yoki «kom» ariq, «mex» esa «mug‘», ya’ni otashparast. Shunda «otashparastlar arig‘i» chiqadi. Bu taxmin, lekin suv bilan bog‘liq qismi rost: shaharcha hali ham Zarafshondan kelgan ariqdan suv ichadi.",
+        "kk": "«Кенимех» сөзін көбіне екіге бөледі: «кон» не «ком» — арық, ал «мех» — «муғ», яғни отқа табынушы. Сонда «отқа табынушылар арығы» шығады. Бұл — болжам, бірақ суға қатысты бөлігі рас: кент әлі де Зарафшаннан келген арықтан су ішеді.",
+        "ru": "Слово «Канимех» часто делят на две части: «кон» или «ком» — канал, а «мех» — «муг», огнепоклонник. Получается «канал огнепоклонников». Это только версия, но про воду всё верно: посёлок и сейчас получает её по каналу из Зарафшана."
+      }
+    },
+    {
+      "title": {
+        "uz": "Nega arxiv?",
+        "kk": "Неге архив?",
+        "ru": "Почему архив?"
+      },
+      "text": {
+        "uz": "Muzey davlat arxivi qoshida ochilgan. Arxivda buyum emas, qog‘oz so‘zlaydi: ariza, ro‘yxat, xat. Bitta hujjat tanlang va uni kim, kimga, nima uchun yozganini topishga urining.",
+        "kk": "Мұражай мемлекеттік архив жанынан ашылған. Архивте зат емес, қағаз сөйлейді: өтініш, тізім, хат. Бір құжатты таңдап, оны кім, кімге, не үшін жазғанын табуға тырысыңыз.",
+        "ru": "Музей открыли при государственном архиве. А в архиве говорят не вещи, а бумаги: заявления, списки, письма. Выберите один документ и попробуйте понять, кто его написал, кому и зачем."
+      }
+    },
+    {
+      "title": {
+        "uz": "Oilangiz arxivi",
+        "kk": "Отбасыңыздың архиві",
+        "ru": "Архив вашей семьи"
+      },
+      "text": {
+        "uz": "Borishdan oldin ish vaqtini bilib oling. Uyga qaytgach, o‘z suratlaringiz orqasiga ism va yilni yozib qo‘ying: yuz yildan keyin ular ham hujjat bo‘ladi. Tuman hayotini esa Konimex ekobog‘ida davom ettiring.",
+        "kk": "Барар алдында жұмыс уақытын біліп алыңыз. Үйге қайтқан соң өз суреттеріңіздің артына есім мен жылды жазып қойыңыз: жүз жылдан кейін олар да құжат болады. Ал аудан тіршілігін Кенимех экосаябағында жалғастырыңыз.",
+        "ru": "Перед поездкой узнайте часы работы. А дома подпишите на обороте своих фотографий имена и год: через сто лет и они станут документами. Живую сторону района ищите в экопарке Канимеха."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Konimex_tumani",
+    "https://uz.wikipedia.org/wiki/Konimex_(shaharcha)",
+    "https://www.konimex.uz/uz/"
+  ],
+  "unesco": false,
+  "source": "https://gov.uz/oz/archive/news/view/102833",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Konimex tuman davlat arxivi, Konimex, Uzbekistan"
+  },
+  "area": {
+    "ru": "Канимех",
+    "uz": "Konimex",
+    "kk": "Кенимех"
+  },
+  "category": "culture",
+  "related": [
+    20,
+    21
+  ],
+  "bridge": {
+    "uz": "Bu muzeyning o‘zi yosh, lekin hikoyasi yuz yillik.",
+    "kk": "Бұл мұражайдың өзі жас, бірақ әңгімесі жүз жылдық.",
+    "ru": "Сам музей молодой, а история в нём столетняя."
+  }
+}

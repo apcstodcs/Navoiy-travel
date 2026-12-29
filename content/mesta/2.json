@@ -178,9 +178,9 @@
         "ru": "Время караванов"
       },
       "text": {
-        "uz": "Mo‘g‘ullar kelganidan keyin saroy karvonsaroyga aylandi. Bu yerda savdogarlar, elchilar to‘xtagan, rivoyatlarga ko‘ra, Amir Temur ham bo‘lgan. Karvonlar o‘n sakkizinchi asr boshigacha kelib turgan. 2023-yilda Raboti Malik qo‘shni sardoba bilan birga YUNESKO Butunjahon merosi ro‘yxatiga kirdi. Keyingi bekatimiz ana shu sardoba.",
-        "kk": "Моңғолдар келгеннен кейін сарай керуен сарайға айналды. Мұнда саудагерлер мен елшілер тоқтаған, айтуларға қарағанда, Әмір Темір де болған. Керуендер он сегізінші ғасырдың басына дейін келіп тұрған. 2023 жылы Рабат-и Мәлік көрші сардобамен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізіміне енді. Келесі аялдамамыз — сол сардоба.",
-        "ru": "После прихода монголов дворец стал караван-сараем. Здесь останавливались купцы и послы, а по рассказам, и Амир Темур. Караваны приходили сюда до начала восемнадцатого века. В 2023 году Рабат-и-Малик вошёл в список Всемирного наследия ЮНЕСКО вместе с соседней сардобой. Она и будет следующей остановкой."
+        "uz": "Mo‘g‘ullar kelganidan keyin saroy karvonsaroyga aylandi. Bu yerda savdogarlar, elchilar to‘xtagan, rivoyatlarga ko‘ra, Amir Temur ham bo‘lgan. Karvonlar o‘n sakkizinchi asr boshigacha kelib turgan. 2023-yilda Raboti Malik qo‘shni sardoba bilan birga YUNESKO Butunjahon merosi ro‘yxatiga kirdi.",
+        "kk": "Моңғолдар келгеннен кейін сарай керуен сарайға айналды. Мұнда саудагерлер мен елшілер тоқтаған, айтуларға қарағанда, Әмір Темір де болған. Керуендер он сегізінші ғасырдың басына дейін келіп тұрған. 2023 жылы Рабат-и Мәлік көрші сардобамен бірге ЮНЕСКО-ның Бүкіләлемдік мұра тізіміне енді.",
+        "ru": "После прихода монголов дворец стал караван-сараем. Здесь останавливались купцы и послы, а по рассказам, и Амир Темур. Караваны приходили сюда до начала восемнадцатого века. В 2023 году Рабат-и-Малик вошёл в список Всемирного наследия ЮНЕСКО вместе с соседней сардобой."
       }
     }
   ],
@@ -205,5 +205,15 @@
     "kk": false,
     "ru": false,
     "map": true
-  }
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "history",
+  "related": [
+    3,
+    15
+  ]
 }

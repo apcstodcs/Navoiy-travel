@@ -1,0 +1,166 @@
+{
+  "number": 17,
+  "published": true,
+  "name": {
+    "ru": "Горное село Сентоб",
+    "uz": "Sentob qishlog‘i",
+    "kk": "Сентоб ауылы"
+  },
+  "short": {
+    "ru": "Каменные ограды, сады и горные тропы Сентоба.",
+    "uz": "Sentobning tosh devorlari, bog‘lari va tog‘ yo‘llari.",
+    "kk": "Сентобтың тас қоршаулары, бақтары мен тау соқпақтары."
+  },
+  "text": {
+    "ru": "В Сентобе из камня складывали и стены домов, и ограды. Пройдите вдоль одной из них. Где кончается двор и начинается дом? В 2023 году Всемирная туристская организация включила Сентоб в число лучших туристических сёл мира.",
+    "uz": "Sentobda toshdan ham uy devorlarini, ham hovli atrofidagi to‘siqlarni qurishgan. Ko‘cha bo‘ylab yuring. Hovli devori qayerda tugab, uy qayerdan boshlanadi? Ikki ming yigirma uchinchi yilda Sentob dunyoning eng yaxshi turizm qishloqlari qatoriga kirdi.",
+    "kk": "Сентобта үйдің қабырғасын да, ауланың қоршауын да тастан қалаған. Көшемен жүріп көріңіз. Қоршау қай жерде аяқталып, үй қай жерден басталады? Екі мың жиырма үшінші жылы Сентоб әлемдегі үздік туристік ауылдардың қатарына қосылды."
+  },
+  "audio": {
+    "ru": "/media/audio/17-ru.mp3",
+    "uz": "/media/audio/17-uz.mp3",
+    "kk": "/media/audio/17-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/17-commons.jpg",
+    "kind": "foto",
+    "author": "Clemens Schmillen",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sentob_valley.jpg",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Oyoq ostidagi qurilish",
+        "kk": "Аяқ астындағы құрылыс материалы",
+        "ru": "Стройка из-под ног"
+      },
+      "photo": {
+        "file": "/media/foto/17-2-commons.jpg",
+        "kind": "foto",
+        "author": "Dilorom7999",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Sintob_to%27g%27lari.jpg",
+        "edited": true,
+        "caption": {
+          "ru": "Горы у Сентоба",
+          "uz": "Sentob tog‘lari",
+          "kk": "Сентоб таулары"
+        }
+      },
+      "text": {
+        "uz": "Tog‘da daraxt kam, tosh esa ko‘p, shuning uchun uyni yassi toshlardan terishgan. Devorga yaqinroq qarang: toshlar bir-biriga qanday moslanganini ko‘rasiz. Qaysi toshni avval, qaysinisini keyin qo‘yishgan?",
+        "kk": "Тауда ағаш аз, тас көп, сондықтан үйді жалпақ тастардан қалаған. Қабырғаға жақыннан қараңыз: тастардың бір-біріне қалай қиыстырылғанын көресіз. Қай тасты бұрын, қайсысын кейін қойған?",
+        "ru": "В горах мало дерева, зато много камня, и дома складывали из плоских плит. Посмотрите на стену вблизи, как подогнаны друг к другу камни. Какой из них положили раньше, а какой позже?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Qoyadagi eski qishloq",
+        "kk": "Жартастағы ескі ауыл",
+        "ru": "Старая деревня на скале"
+      },
+      "photo": {
+        "file": "/media/foto/17-3-eski-qishloq.jpg",
+        "kind": "foto",
+        "author": "Clemens Schmillen",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Sentob_old_village_ruins.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Eski qishloq xarobalari, 2021-yil.",
+          "kk": "Ескі ауылдың қирандылары, 2021 жыл.",
+          "ru": "Развалины старой деревни, 2021 год."
+        }
+      },
+      "text": {
+        "uz": "Soy bo‘ylab yuqoriga yursangiz, qoya ustida xarobalar ko‘rinadi. Ilgari odamlar xavfsizlik uchun shu balandlikda yashagan. Keyin bu uylar bo‘shab qolgan, qaytganlar esa pastroqqa, suvga yaqin joyga ko‘chgan.",
+        "kk": "Сай бойымен жоғары жүрсеңіз, жартас үстінде қирандылар көрінеді. Бұрын адамдар қауіпсіздік үшін осы биікте тұрған. Кейін бұл үйлер бос қалған, ал оралғандар төменірек, суға жақын жерге қоныстанған.",
+        "ru": "Поднимитесь вдоль ручья, и на скале покажутся развалины. Раньше люди жили на этой высоте ради безопасности. Потом дома опустели, а те, кто вернулся, поселились ниже, ближе к воде."
+      }
+    },
+    {
+      "title": {
+        "uz": "Kamonchilar va suvoriylar",
+        "kk": "Садақшылар мен салт аттылар",
+        "ru": "Лучники и всадники"
+      },
+      "photo": {
+        "file": "/media/foto/17-4-petroglif.jpg",
+        "kind": "foto",
+        "author": "Clemens Schmillen",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Sentob_pedroglyphs.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Sentob qoyasidagi suratlar va yozuvlar, 2021-yil.",
+          "kk": "Сентоб жартасындағы суреттер мен жазулар, 2021 жыл.",
+          "ru": "Рисунки и надписи на скале в Сентобе, 2021 год."
+        }
+      },
+      "text": {
+        "uz": "Xarobalar ostidagi qoyalarda bronza davri rasmlari bor: buqa, bug‘u, yovvoyi qo‘y va kamon tutgan odamlar. Yonida o‘rta asr suvoriylari va arabcha yozuvlar. Qo‘l tegizmang, suv ham sepmang: faqat ko‘z bilan toping.",
+        "kk": "Қирандылар астындағы жартастарда қола дәуірінің суреттері бар: өгіз, бұғы, жабайы қой және садақ ұстаған адамдар. Қасында орта ғасыр салт аттылары мен арабша жазулар. Қол тигізбеңіз, су да шашпаңыз: тек көзбен табыңыз.",
+        "ru": "На скалах под руинами есть рисунки бронзового века: быки, олени, дикие бараны и люди с луками. Рядом средневековые всадники и арабские надписи. Не трогайте их и не поливайте водой, ищите только глазами."
+      }
+    },
+    {
+      "title": {
+        "uz": "Bog‘ va hovli",
+        "kk": "Бау мен аула",
+        "ru": "Сад и двор"
+      },
+      "text": {
+        "uz": "Vodiy tubidagi yer bog‘larga ajratilgan: yong‘oq, pista, o‘rik, tut. Odamlar asalari ham boqadi. Mezbondan hozir nima pishganini va qishga nimani quritishlarini so‘rang.",
+        "kk": "Аңғар табанындағы жер бау-бақшаға берілген: жаңғақ, пісте, өрік, тұт. Адамдар ара да өсіреді. Үй иесінен қазір не пісіп жатқанын және қысқа не кептіретінін сұраңыз.",
+        "ru": "Землю на дне долины отдали садам: здесь растут грецкий орех, фисташка, абрикос и шелковица. Держат и пчёл. Спросите хозяев, что поспело сейчас и что они сушат на зиму."
+      }
+    },
+    {
+      "title": {
+        "uz": "Mehmon bo‘lib qoling",
+        "kk": "Қонақ болып қалыңыз",
+        "ru": "Останьтесь в гостях"
+      },
+      "text": {
+        "uz": "Sentobda ikki mingdan ortiq odam yashaydi, yigirmadan ziyod oila uyida mehmon kutadi. Oldindan bron qiling. Bu yerdan tog‘dagi Fozilmon ko‘liga yo‘l bor, borib-kelishga butun kun ketadi.",
+        "kk": "Сентобта екі мыңнан астам адам тұрады, жиырмадан астам отбасы үйінде қонақ қабылдайды. Алдын ала брондаңыз. Бұл жерден таудағы Фазылман көліне жол бар, барып-қайтуға тұтас күн кетеді.",
+        "ru": "В Сентобе живёт чуть больше двух тысяч человек, и больше двадцати семей принимают гостей дома. Договоритесь заранее. Отсюда идёт путь к горному озеру Фазильман, на дорогу туда и обратно нужен целый день."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://en.wikipedia.org/wiki/Sentob",
+    "https://www.uzbekistan-travel.com/guide/destination/village-sentob",
+    "https://oxusroad.com/en/travel-guide/nuratau-trip/"
+  ],
+  "unesco": false,
+  "source": "https://tourism-villages.unwto.org/en/villages/sentob/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.6,
+    "lng": 66.7167,
+    "approx": true
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "culture",
+  "related": [
+    26,
+    18
+  ],
+  "bridge": {
+    "uz": "Bu yerda tosh hamma narsani eslab qoladi: uyni ham, rasmni ham, yo‘lni ham.",
+    "kk": "Мұнда тас бәрін есте сақтайды: үйді де, суретті де, жолды да.",
+    "ru": "Камень здесь помнит всё: и дома, и рисунки, и дороги."
+  }
+}

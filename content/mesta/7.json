@@ -215,5 +215,15 @@
     "kk": false,
     "ru": false,
     "map": false
-  }
+  },
+  "area": {
+    "ru": "Навоийская область",
+    "uz": "Navoiy viloyati",
+    "kk": "Науаи облысы"
+  },
+  "category": "nature",
+  "related": [
+    23,
+    26
+  ]
 }

@@ -1,0 +1,170 @@
+{
+  "number": 27,
+  "published": true,
+  "name": {
+    "ru": "Музей истории НГМК",
+    "uz": "Navoiy kon-metallurgiya kombinati tarixi muzeyi",
+    "kk": "Науаи кен-металлургия комбинатының тарих музейі"
+  },
+  "short": {
+    "ru": "Как добыча золота изменила Кызылкум.",
+    "uz": "Oltin qazib olish Qizilqumni qanday o‘zgartirdi?",
+    "kk": "Алтын өндіру Қызылқұмды қалай өзгертті?"
+  },
+  "text": {
+    "ru": "В Навои в музее истории горно-металлургического комбината встречаются две истории. Старинные предметы знакомят с древним прошлым Кызылкума. Экспонаты, посвящённые комбинату, показывают, как менялось производство в пустыне.",
+    "uz": "Navoiy kon-metallurgiya kombinati tarixi muzeyida Qizilqumning turli davrlari bilan tanishasiz. Qadimiy ashyolar cho‘lning olis o‘tmishidan so‘zlaydi. Kombinatga bag‘ishlangan eksponatlar esa bu yerda ishlab chiqarish qanday o‘zgarganini ko‘rsatadi.",
+    "kk": "Науаи кен-металлургия комбинатының тарих музейінде Қызылқұмның әр дәуірімен танысасыз. Көне жәдігерлер шөлдің ертедегі тарихынан сыр шертеді. Комбинатқа арналған экспонаттар осы өңірде өндірістің қалай өзгергенін көрсетеді."
+  },
+  "audio": {
+    "ru": "/media/audio/27-ru.mp3",
+    "uz": "/media/audio/27-uz.mp3",
+    "kk": "/media/audio/27-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/27-farhod.jpg",
+    "kind": "foto",
+    "author": "Alpasli",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Navoiy_shahridagi_Farhod_madaniyat_saroyi_203.jpg",
+    "edited": true,
+    "caption": {
+      "uz": "«Farhod» madaniyat saroyi, 2023-yil.",
+      "kk": "«Фархад» мәдениет сарайы, 2023 жыл.",
+      "ru": "Дворец культуры «Фархад», 2023 год."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Saroydagi muzey",
+        "kk": "Сарайдағы мұражай",
+        "ru": "Музей во дворце"
+      },
+      "text": {
+        "uz": "Muzey «Farhod» madaniyat saroyining ikkinchi qavatida, 2013-yil dekabridan beri ishlaydi. Bu yerda besh yuzdan ortiq buyum bor. Farhod Alisher Navoiy dostonidagi qahramon: u ham tog‘ qazib, tosh kesgan.",
+        "kk": "Мұражай «Фархад» мәдениет сарайының екінші қабатында, 2013 жылдың желтоқсанынан бері жұмыс істейді. Мұнда бес жүзден астам жәдігер бар. Фархад — Әлішер Науаи дастанының кейіпкері: ол да тау қазып, тас қашаған.",
+        "ru": "Музей работает с декабря 2013 года на втором этаже дворца культуры «Фархад». В нём больше пятисот экспонатов. Фархад — герой поэмы Алишера Навои, и он тоже рубил камень и пробивал горы."
+      }
+    },
+    {
+      "title": {
+        "uz": "Uch quduq",
+        "kk": "Үш құдық",
+        "ru": "Три колодца"
+      },
+      "text": {
+        "uz": "1952-yilda geologlar karvon yo‘lidagi uchta quduq yonida katta uran konini topgan. Kon ham, keyingi shahar ham Uchquduq deb atalgan. Kombinat 1958-yilda, Navoiy shahri bilan bir yilda paydo bo‘lgan.",
+        "kk": "1952 жылы геологтар керуен жолындағы үш құдықтың қасынан ірі уран кенішін тапқан. Кеніш те, кейінгі қала да Үшқұдық деп аталған. Комбинат 1958 жылы, Науаи қаласымен бір жылда пайда болған.",
+        "ru": "В 1952 году геологи нашли большое месторождение урана возле трёх колодцев на караванном пути. И месторождение, и город назвали Учкудук, «три колодца». Комбинат появился в 1958 году, в один год с городом Навои."
+      }
+    },
+    {
+      "title": {
+        "uz": "Birinchi yombi",
+        "kk": "Алғашқы құйма",
+        "ru": "Первый слиток"
+      },
+      "photo": {
+        "file": "/media/foto/27-2-kosmosdan.jpg",
+        "kind": "foto",
+        "author": "NASA Earth Observatory",
+        "license": "Public domain",
+        "link": "https://commons.wikimedia.org/wiki/File:Muruntau_Au_mine_2022.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Muruntov kosmosdan, 2022-yil iyul.",
+          "kk": "Мұрынтау ғарыштан, 2022 жылғы шілде.",
+          "ru": "Мурунтау из космоса, июль 2022 года."
+        }
+      },
+      "text": {
+        "uz": "Oltin tarixi Muruntovdan boshlangan. 1967-yilda karyerda birinchi portlatish bo‘lgan, 1969-yilda esa birinchi oltin yombi olingan. Uning og‘irligi 11 kilogramm 820 gramm. Bu bir chelak suvdan sal og‘irroq, hajmi esa kichik shisha bankacha.",
+        "kk": "Алтын тарихы Мұрынтаудан басталған. 1967 жылы карьерде алғашқы жарылыс болған, ал 1969 жылы алғашқы алтын құйма алынған. Оның салмағы 11 килограмм 820 грамм. Бұл бір шелек судан сәл ауыр, ал көлемі шағын шыны банкідей ғана.",
+        "ru": "История золота началась с Мурунтау. В 1967 году в карьере прогремел первый взрыв, а в 1969-м получили первый слиток. Он весил 11 килограммов 820 граммов. Это чуть тяжелее ведра воды, а по объёму — небольшая стеклянная банка."
+      }
+    },
+    {
+      "title": {
+        "uz": "Karyer zinalari",
+        "kk": "Карьер баспалдақтары",
+        "ru": "Ступени карьера"
+      },
+      "photo": {
+        "file": "/media/foto/06-5-muruntov.jpg",
+        "caption": {
+          "uz": "Muruntov koni, 2010-yil.",
+          "kk": "Мұрынтау кеніші, 2010 жыл.",
+          "ru": "Карьер Мурунтау, 2010 год."
+        },
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Muruntov_mine.JPG",
+        "edited": true
+      },
+      "text": {
+        "uz": "Suratda Muruntov, 2010-yil. Har bir «zina» yuk mashinasi sig‘adigan yo‘l. Muzeyda konning maketi bor: avval suratga, keyin maketga qarab, yo‘l qayerdan boshlanishini toping.",
+        "kk": "Суретте Мұрынтау, 2010 жыл. Әр «баспалдақ» — жүк көлігі сыятын жол. Мұражайда кеніштің макеті бар: алдымен суретке, кейін макетке қарап, жол қай жерден басталатынын табыңыз.",
+        "ru": "На снимке — Мурунтау в 2010 году. Каждая «ступенька» так широка, что по ней проходит грузовик. В музее есть макет карьера. Посмотрите на снимок, потом на макет и найдите, где начинается дорога вниз."
+      }
+    },
+    {
+      "title": {
+        "uz": "Eng eski konchilar",
+        "kk": "Ең көне кеншілер",
+        "ru": "Самые древние горняки"
+      },
+      "text": {
+        "uz": "Bir bo‘limda Qizilqumda topilgan qadimgi konchilik buyumlari turadi. Demak, bu yerda ruda va toshni bizdan ancha oldin ham izlashgan. Eng eski asbobni toping va uni bugungi texnika bilan solishtiring.",
+        "kk": "Бір бөлімде Қызылқұмнан табылған көне кеншілік бұйымдар тұр. Демек, мұнда кен мен тасты бізден әлдеқайда бұрын да іздеген. Ең ескі құралды тауып, оны бүгінгі техникамен салыстырыңыз.",
+        "ru": "В одном из разделов собраны древние находки, связанные с горным делом Кызылкума. Значит, руду и камень искали здесь задолго до нас. Найдите самый старый инструмент и сравните его с нынешней техникой."
+      }
+    },
+    {
+      "title": {
+        "uz": "Borishdan oldin",
+        "kk": "Барар алдында",
+        "ru": "Перед визитом"
+      },
+      "text": {
+        "uz": "Ish vaqti va kirish tartibini oldindan bilib oling. Shahar nomi berilgan shoirning haykali ham shu shaharda. Cho‘lning o‘zi haqida esa Qizilqum sahifasida o‘qing.",
+        "kk": "Жұмыс уақыты мен кіру тәртібін алдын ала біліп алыңыз. Қалаға есімі берілген ақынның ескерткіші де осы қалада. Ал шөлдің өзі туралы Қызылқұм бетінен оқыңыз.",
+        "ru": "Часы работы и порядок посещения узнайте заранее. В этом же городе стоит памятник поэту, чьё имя он носит. А о самой пустыне читайте на странице Кызылкума."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://science.nasa.gov/earth/earth-observatory/muruntau-gold-mine-150159/",
+    "https://uza.uz/oz/posts/muzeylar-xalqimizning-shonli-tarixidan-sozlaydi_563568",
+    "https://yoshlikjurnali.uz/publitsistika/ona-zaminning-oltin-chashmasi/",
+    "https://www.ngmk.uz/ru/company/history/",
+    "https://evu.uz/intervyu/flagman-promyshlennosti-uzbekistana.html"
+  ],
+  "unesco": false,
+  "source": "https://www.ngmk.uz/ru/press-center/news-and-press-releases/Urgut-tumani-yoshlari-Navoiy-davlat-konchilik-va-texnologiyalar-universitetiga-tashrif-buyurdi/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "query": "Farhod madaniyat saroyi, Navoiy, Uzbekistan"
+  },
+  "area": {
+    "ru": "Навои",
+    "uz": "Navoiy",
+    "kk": "Науаи"
+  },
+  "category": "culture",
+  "related": [
+    6,
+    29
+  ],
+  "bridge": {
+    "uz": "Bu ikki tarixni bitta savol bog‘laydi: cho‘l ostida nima yashiringan?",
+    "kk": "Бұл екі тарихты бір сұрақ байланыстырады: шөл астында не жасырынған?",
+    "ru": "Обе истории связывает один вопрос: что скрыто под пустыней?"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "number": 30,
+  "published": true,
+  "name": {
+    "ru": "Мечеть Домилла",
+    "uz": "Domilla masjidi",
+    "kk": "Домилла мешіті"
+  },
+  "short": {
+    "ru": "Как жители Нураты сообща восстановили мечеть.",
+    "uz": "Nurota ahli masjidni qanday qilib birga tiklagan?",
+    "kk": "Нұрата тұрғындары мешітті қалай бірігіп қалпына келтірген?"
+  },
+  "text": {
+    "ru": "Мечеть Домилла в Нурате построили в начале XX века на месте обветшавшего здания. Средства дали местные благотворители, а работать пришли жители. Такой обычай, когда соседи собираются для общего дела, в Узбекистане называют хашаром.",
+    "uz": "Nurotadagi Domilla masjidi yigirmanchi asr boshlarida eski, nurab qolgan bino o‘rniga qurilgan. Mahalliy homiylar mablag‘ ajratgan, aholi esa hasharga chiqqan. Hashar deganda qo‘ni-qo‘shnilar bir ishni birgalikda bajarish uchun yig‘ilishini tushunamiz.",
+    "kk": "Нұратадағы Домилла мешіті жиырмасыншы ғасырдың басында тозығы жеткен ғимараттың орнына салынған. Жергілікті демеушілер қаржы бөлген, тұрғындар асарға шыққан. Көршілердің ортақ іске жұмыла кірісетін осы дәстүрін Өзбекстанда хашар деп атайды."
+  },
+  "audio": {
+    "ru": "/media/audio/30-ru.mp3",
+    "uz": "/media/audio/30-uz.mp3",
+    "kk": "/media/audio/30-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/30-art.png",
+    "kind": "risunok",
+    "author": "Navoiy Travel"
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Hashar kuni",
+        "kk": "Асар күні",
+        "ru": "День хашара"
+      },
+      "text": {
+        "uz": "Tasavvur qiling: biri loy qoradi, biri g‘isht uzatadi, biri osh damlaydi. Haq olinmaydi, ertaga qo‘shningizga ham xuddi shunday yordam berasiz. Qozoqlar buni «asar» deydi. Sizning tilingizda bunday so‘z bormi?",
+        "kk": "Елестетіңіз: біреуі балшық илейді, біреуі кірпіш береді, біреуі палау басады. Ақы алынбайды, ертең көршіңізге де дәл осылай көмектесесіз. Өзбектер мұны «хашар» дейді, қазақтар — «асар». Сіздің тіліңізде мұндай сөз бар ма?",
+        "ru": "Представьте: один месит глину, другой подаёт кирпич, третий готовит плов. Денег не берут, а завтра так же помогут соседу. По-казахски это «асар». Есть ли такое слово в вашем языке?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Domilla kim?",
+        "kk": "Домилла кім?",
+        "ru": "Кто такой домилла?"
+      },
+      "text": {
+        "uz": "«Domilla» o‘qituvchi, ilmli odam degani. O‘zbekistonda bugun ham ustozga shunday murojaat qilishadi. Masjid qaysi domilla sharafiga atalganini tavsifda topmadik. Nurotalik keksalardan so‘rab ko‘ring, balki ular bilar.",
+        "kk": "«Домилла» — мұғалім, білімді адам. Өзбекстанда ұстазға бүгін де осылай қарайды. Мешіттің қай домилланың құрметіне аталғанын сипаттамадан таппадық. Нұраталық қариялардан сұрап көріңіз, бәлкім, олар білер.",
+        "ru": "«Домилла» — это учитель, учёный человек. В Узбекистане так и сегодня обращаются к наставнику. О каком именно домилле напоминает название, мы в описании не нашли. Спросите у пожилых жителей Нураты, вдруг они знают."
+      }
+    },
+    {
+      "title": {
+        "uz": "Jim qolgan yillar",
+        "kk": "Үнсіз қалған жылдар",
+        "ru": "Годы тишины"
+      },
+      "text": {
+        "uz": "Sovet davrida masjid yopilgan, mustaqillik yillarida yana ochilgan. 2013-yil bahorida, uch oy ichida binoni to‘liq ta’mirlab, atrofiga bog‘ qilishgan. Bugun daraxtlar qanchalik o‘sganiga qarang.",
+        "kk": "Кеңес дәуірінде мешіт жабылған, тәуелсіздік жылдары қайта ашылған. 2013 жылдың көктемінде, үш айда ғимаратты толық жөндеп, айналасына бақ отырғызған. Бүгінде ағаштардың қаншалықты өскеніне қараңыз.",
+        "ru": "В советское время мечеть закрыли, а в годы независимости открыли снова. Весной 2013 года за три месяца здание полностью отремонтировали и разбили вокруг сад. Посмотрите, как выросли с тех пор деревья."
+      }
+    },
+    {
+      "title": {
+        "uz": "Nurotaning uch masjidi",
+        "kk": "Нұратаның үш мешіті",
+        "ru": "Три мечети Нураты"
+      },
+      "photo": {
+        "file": "/media/foto/08-4-ikki-masjid.jpg",
+        "kind": "foto",
+        "author": "Faqscl",
+        "license": "CC BY-SA 3.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Nurota_Tchachma_spring_general_view_1.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Panjvaqta va Chilustun tepalikdan, 2012-yil.",
+          "kk": "Панжвақта мен Чилустун төбеден, 2012 жыл.",
+          "ru": "Панджвакта и Чилустун с холма, 2012 год."
+        }
+      },
+      "text": {
+        "uz": "Endi sizda uchta hikoya bor. Panjvaqtani xon qurdirgan, Chilustunni ustalar bezagan, Domillani esa qo‘shnilar tiklagan. Qaysi biri sizga yaqinroq? Javobni Chashma bo‘yida, suv ovozi ostida o‘ylab ko‘ring.",
+        "kk": "Енді сізде үш әңгіме бар. Панжвақтаны хан салдырған, Чилустунды шеберлер безендірген, ал Домилланы көршілер тұрғызған. Қайсысы сізге жақынырақ? Жауабын Чашма басында, су сыбдырын тыңдап ойланыңыз.",
+        "ru": "Теперь у вас есть три истории. Панджвакту велел построить хан, Чилустун украсили мастера, а Домиллу подняли соседи. Какая вам ближе? Подумайте об этом у Чашмы, под шум воды."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Nurota"
+  ],
+  "unesco": false,
+  "source": "https://uzbekistan.travel/uz/o/navoiy-viloyati/",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 40.55808,
+    "lng": 65.67966,
+    "approx": true
+  },
+  "area": {
+    "ru": "Нурата",
+    "uz": "Nurota",
+    "kk": "Нұрата"
+  },
+  "category": "arch",
+  "related": [
+    16,
+    5
+  ],
+  "bridge": {
+    "uz": "Bu masjidda sultonning ham, amirning ham nomi yo‘q. Uni qo‘shnilar qurgan.",
+    "kk": "Бұл мешітте сұлтанның да, әмірдің де аты жоқ. Оны көршілер салған.",
+    "ru": "В истории этой мечети нет имени хана или эмира. Её построили соседи."
+  }
+}

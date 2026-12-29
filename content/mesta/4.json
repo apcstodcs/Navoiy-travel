@@ -166,9 +166,9 @@
         "ru": "Сегодня"
       },
       "text": {
-        "uz": "Sarmishsoy muzey-qo‘riqxona hisoblanadi va YUNESKOning dastlabki ro‘yxatiga kiritilgan. Rasmlarga yomg‘ir va shamol ham zarar yetkazadi, ammo eng xunuk izlarni mehmonlar qoldirgan: qadimiy hayvonlar yoniga o‘z ismini o‘yib ketganlar bor. Siz esa faqat suratini olib keting. Keyingi bekat Nurota: u yerda tosh emas, suv hikoya qiladi.",
-        "kk": "Сармысай музей-қорық саналады және ЮНЕСКО-ның алдын ала тізіміне енгізілген. Суреттерге жаңбыр мен жел де зиян келтіреді, бірақ ең ұсқынсыз іздерді қонақтар қалдырған: көне жануарлардың жанына өз есімін қашап кеткендер бар. Ал сіз тек фотосуретін алып кетіңіз. Келесі аялдама — Нұрата: онда тас емес, су сыр шертеді.",
-        "ru": "Сармышсай считается музеем-заповедником и входит в предварительный список ЮНЕСКО. Рисункам вредят дождь и ветер, но самые некрасивые следы оставили гости: кто-то выцарапал своё имя рядом с древними зверями. А вы увезите отсюда только фотографию. Следующая остановка Нурата: там рассказывать будет уже не камень, а вода."
+        "uz": "Sarmishsoy muzey-qo‘riqxona hisoblanadi va YUNESKOning dastlabki ro‘yxatiga kiritilgan. Rasmlarga yomg‘ir va shamol ham zarar yetkazadi, ammo eng xunuk izlarni mehmonlar qoldirgan: qadimiy hayvonlar yoniga o‘z ismini o‘yib ketganlar bor. Siz esa faqat suratini olib keting.",
+        "kk": "Сармысай музей-қорық саналады және ЮНЕСКО-ның алдын ала тізіміне енгізілген. Суреттерге жаңбыр мен жел де зиян келтіреді, бірақ ең ұсқынсыз іздерді қонақтар қалдырған: көне жануарлардың жанына өз есімін қашап кеткендер бар. Ал сіз тек фотосуретін алып кетіңіз.",
+        "ru": "Сармышсай считается музеем-заповедником и входит в предварительный список ЮНЕСКО. Рисункам вредят дождь и ветер, но самые некрасивые следы оставили гости: кто-то выцарапал своё имя рядом с древними зверями. А вы увезите отсюда только фотографию."
       }
     }
   ],
@@ -193,5 +193,15 @@
     "kk": false,
     "ru": false,
     "map": true
-  }
+  },
+  "area": {
+    "ru": "Навоийская область",
+    "uz": "Navoiy viloyati",
+    "kk": "Науаи облысы"
+  },
+  "category": "history",
+  "related": [
+    5,
+    18
+  ]
 }

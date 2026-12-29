@@ -1,0 +1,158 @@
+{
+  "number": 23,
+  "published": true,
+  "name": {
+    "ru": "Тудакуль",
+    "uz": "To‘dako‘l",
+    "kk": "Тұдакөл"
+  },
+  "short": {
+    "ru": "Водная остановка на пути перелётных птиц.",
+    "uz": "Ko‘chib yuruvchi qushlar to‘xtaydigan suv havzasi.",
+    "kk": "Жыл құстары аялдайтын су айдыны."
+  },
+  "text": {
+    "ru": "В 2020 году Тудакуль и соседний Куймазар вместе вошли в Рамсарский список водно-болотных угодий международного значения. Над этой частью Кызылкума проходит Центральноазиатский путь миграции птиц. Для многих из них Тудакуль служит остановкой в пути.",
+    "uz": "Ikki ming yigirmanchi yilda To‘dako‘l va qo‘shni Quyimozor xalqaro ahamiyatga ega suvli hududlar ro‘yxatiga birgalikda kiritildi. Qizilqumning bu qismi ustidan qushlarning Markaziy Osiyo bo‘ylab ko‘chish yo‘li o‘tadi. Ko‘plab qushlar To‘dako‘lda dam oladi.",
+    "kk": "Екі мың жиырмасыншы жылы Тұдакөл мен көршілес Құйымазар халықаралық маңызы бар сулы-батпақты алқаптар тізіміне бірге енді. Қызылқұмның осы тұсы арқылы құстардың Орталық Азиядағы көші-қон жолы өтеді. Көптеген құс Тұдакөлде тынығады."
+  },
+  "audio": {
+    "ru": "/media/audio/23-ru.mp3",
+    "uz": "/media/audio/23-uz.mp3",
+    "kk": "/media/audio/23-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/23-todakol.jpg",
+    "kind": "foto",
+    "author": "Carpodacus",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tudakul_reservoir.JPG",
+    "edited": true,
+    "caption": {
+      "uz": "To‘dako‘l qirg‘og‘i, 2015-yil mart.",
+      "kk": "Тұдакөл жағасы, 2015 жылғы наурыз.",
+      "ru": "Берег Тудакуля, март 2015 года."
+    }
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Toshqindan tug‘ilgan",
+        "kk": "Тасқыннан туған",
+        "ru": "Рождённое паводком"
+      },
+      "text": {
+        "uz": "1952-yilda Zarafshonning toshqin suvi cho‘ldagi Tudakul chuqurligiga yorib kirgan. Quruq joyda birdan ko‘l paydo bo‘lgan. 1968-yilda uni suv omboriga aylantirishgan, endi unga suv Amudaryodan kanal orqali ham keladi.",
+        "kk": "1952 жылы Зарафшанның тасқын суы шөлдегі Тұдакөл ойпатына жарып кірген. Құрғақ жерде кенеттен көл пайда болған. 1968 жылы оны су қоймасына айналдырған, енді оған су Амудариядан канал арқылы да келеді.",
+        "ru": "В 1952 году паводок Зарафшана прорвался в пустынную впадину Тудакуль. На сухом месте вдруг появилось озеро. В 1968 году его превратили в водохранилище, и теперь вода приходит сюда по каналу и из Амударьи."
+      }
+    },
+    {
+      "title": {
+        "uz": "Keng, lekin sayoz",
+        "kk": "Кең, бірақ таяз",
+        "ru": "Большое, но мелкое"
+      },
+      "text": {
+        "uz": "Narigi qirg‘oq ko‘rinmaydi: suv yuzasi ikki yuz kvadrat kilometrdan ortiq. Chuqurligi esa o‘rtacha besh metr, ikki qavatli uychalik. Shu sabab suv tez isiydi, shamolda esa tez to‘lqinlanadi. Notanish joyda cho‘milmang.",
+        "kk": "Арғы жаға көрінбейді: су айдыны екі жүз шаршы километрден асады. Ал тереңдігі орта есеппен бес метр, екі қабатты үйдей. Сондықтан су тез жылиды, жел тұрса тез толқиды. Бейтаныс жерде шомылмаңыз.",
+        "ru": "Другого берега не видно: площадь воды больше двухсот квадратных километров. А глубина в среднем около пяти метров, с двухэтажный дом. Поэтому вода быстро прогревается, а на ветру быстро поднимаются волны. Не купайтесь в незнакомом месте."
+      }
+    },
+    {
+      "title": {
+        "uz": "Oq boshli mehmon",
+        "kk": "Ақбас қонақ",
+        "ru": "Белоголовый гость"
+      },
+      "photo": {
+        "file": "/media/foto/23-2-qamish.jpg",
+        "kind": "foto",
+        "author": "Carpodacus",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Reedbed_near_Tudakul.JPG",
+        "edited": true,
+        "caption": {
+          "uz": "Qirg‘oqdagi qamishzor.",
+          "kk": "Жағадағы қамыс.",
+          "ru": "Тростник у берега."
+        }
+      },
+      "text": {
+        "uz": "Bu yerda 229 qush turi qayd etilgan. Eng nodirlaridan biri oqbosh o‘rdak, savka: yo‘qolib borayotgan bu qushning butun populyatsiyasidan bir foizdan ko‘pi shu yerda qishlaydi. Qushlarga yaqinlashmang, durbin oling.",
+        "kk": "Мұнда құстың 229 түрі тіркелген. Ең сирегінің бірі — ақбас үйрек: жойылып бара жатқан бұл құстың өңірдегі популяциясының бір пайыздан астамы осында қыстайды. Құстарға жақындамаңыз, дүрбі алыңыз.",
+        "ru": "Здесь отмечено 229 видов птиц. Один из самых редких — савка, утка с белой головой. Она под угрозой исчезновения, и больше процента её популяции в регионе зимует здесь. Не подходите к птицам близко, возьмите бинокль."
+      }
+    },
+    {
+      "title": {
+        "uz": "Suv ostidagi aholi",
+        "kk": "Су астындағы тұрғындар",
+        "ru": "Жители под водой"
+      },
+      "text": {
+        "uz": "Qushlar bu yerga baliq uchun ham keladi. Ko‘lda yigirma to‘qqizga yaqin baliq turi bor, bir qismi Amudaryo suvi bilan kelgan yoki odamlar tomonidan qo‘yib yuborilgan. Suv biroz sho‘r, shuning uchun ichishga emas, baliqchilik va sug‘orishga ishlatiladi.",
+        "kk": "Құстар мұнда балық үшін де келеді. Көлде балықтың жиырма тоғызға жуық түрі бар, бір бөлігі Амудария суымен келген немесе адамдар жіберген. Су сәл тұзды, сондықтан ішуге емес, балық өсіру мен суаруға пайдаланылады.",
+        "ru": "Птиц привлекает и рыба. В озере около двадцати девяти её видов: одни пришли с водой Амударьи, других выпустили люди. Вода солоноватая, поэтому её не пьют, а используют для рыбоводства и орошения."
+      }
+    },
+    {
+      "title": {
+        "uz": "Dunyo ro‘yxatida",
+        "kk": "Әлемдік тізімде",
+        "ru": "В мировом списке"
+      },
+      "photo": {
+        "file": "/media/foto/23-3-yuqoridan.jpg",
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B5%D1%88%D0%B5%D0%B5%D0%BA_%D0%BC%D0%B5%D0%B6%D0%B4%D1%83_%D0%A2%D1%83%D0%B4%D0%B0%D0%BA%D1%83%D0%BB%D1%8C%D1%81%D0%BA%D0%B8%D0%BC_%D0%B8_%D0%9A%D1%83%D0%B9%D0%B8%D0%BC%D0%B0%D0%B7%D0%B0%D1%80%D1%81%D0%BA%D0%B8.jpeg",
+        "edited": true,
+        "caption": {
+          "uz": "To‘dako‘l bilan Quyimozor orasidagi quruqlik, 2025-yil.",
+          "kk": "Тұдакөл мен Құйымазар арасындағы құрлық, 2025 жыл.",
+          "ru": "Перешеек между Тудакулем и Куймазаром, 2025 год."
+        }
+      },
+      "text": {
+        "uz": "2020-yil 19-avgustda Tudakul va qo‘shni Quyimozor birga Ramsar ro‘yxatiga kiritilgan, 32 ming gektar yer. Bunday joylarni butun dunyoda qushlar uchun asrashadi. Axlatingizni olib keting. Nega ikki qo‘shni ko‘lning suvi har xil? Buni Quyimozorda bilasiz.",
+        "kk": "2020 жылғы 19 тамызда Тұдакөл мен көрші Құйымазар бірге Рамсар тізіміне енгізілген, 32 мың гектар жер. Мұндай жерлерді бүкіл әлемде құстар үшін сақтайды. Қоқысыңызды өзіңізбен алып кетіңіз. Екі көрші көлдің суы неге әртүрлі? Мұны Құйымазарда білесіз.",
+        "ru": "19 августа 2020 года Тудакуль и соседний Куймазар вместе вошли в Рамсарский список, это 32 тысячи гектаров. Такие места во всём мире берегут для птиц. Увезите свой мусор с собой. А почему у двух соседей разная вода, узнаете на Куймазаре."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://rsis.ramsar.org/ris/2433",
+    "https://en.wikipedia.org/wiki/Tudakul",
+    "https://www.succow-stiftung.de/fileadmin/Ablage/Projekte/Ramsarstrategie/Ramsar_strategy_B5_web.pdf"
+  ],
+  "unesco": false,
+  "source": "https://rsis.ramsar.org/sites/default/files/rsiswp_search/exports/Ramsar-Sites-annotated-summary-Uzbekistan.pdf?1647505458=#page=2",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": false
+  },
+  "map": {
+    "lat": 39.8458,
+    "lng": 64.8428,
+    "approx": true
+  },
+  "area": {
+    "ru": "Кызылтепа",
+    "uz": "Qiziltepa",
+    "kk": "Қызылтөбе"
+  },
+  "category": "nature",
+  "related": [
+    24,
+    7
+  ],
+  "bridge": {
+    "uz": "Qushlar uchun bu yer azaldan bor edek tuyuladi. Aslida ko‘l ko‘p odamlardan ham yosh.",
+    "kk": "Құстарға бұл жер ежелден бар сияқты көрінер. Шын мәнінде көл көп адамнан да жас.",
+    "ru": "Кажется, что озеро было здесь всегда. На самом деле оно моложе многих людей."
+  }
+}

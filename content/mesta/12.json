@@ -1,0 +1,191 @@
+{
+  "number": 12,
+  "published": true,
+  "name": {
+    "ru": "Мавзолей Мир Саид Бахрома",
+    "uz": "Mir Said Bahrom maqbarasi",
+    "kk": "Мир Саид Бахром кесенесі"
+  },
+  "short": {
+    "ru": "Узоры из резного кирпича на фасаде мавзолея в Кармане.",
+    "uz": "Karmanadagi maqbara yuzasidagi o‘yma g‘isht naqshlari.",
+    "kk": "Карманадағы кесене қасбетіндегі кірпіш өрнектері."
+  },
+  "text": {
+    "ru": "В Кармане остановитесь перед мавзолеем Мир Саид Бахрома. На фасаде кирпич служит и строительным материалом, и украшением. Проследите взглядом одну линию резного узора. Переплетаясь с другими, она образует геометрический орнамент, который называют гирих.",
+    "uz": "Karmanadagi Mir Said Bahrom maqbarasiga qarang. Bu yerda g‘isht ham qurilish materiali, ham bezak vazifasini bajargan. O‘yma g‘ishtdagi bir chiziqni ko‘z bilan kuzating. U boshqa chiziqlar bilan tutashib, girih deb ataladigan geometrik naqsh hosil qiladi.",
+    "kk": "Карманадағы Мир Саид Бахром кесенесіне қараңыз. Мұнда кірпішті әрі құрылысқа, әрі әшекейге пайдаланған. Кірпіштегі оюдың бір сызығын көзбен бойлай жүріңіз. Ол өзге сызықтармен тоғысып, гирих деп аталатын геометриялық өрнек құрайды."
+  },
+  "audio": {
+    "ru": "/media/audio/12-ru.mp3",
+    "uz": "/media/audio/12-uz.mp3",
+    "kk": "/media/audio/12-kk.mp3"
+  },
+  "photo": {
+    "file": "/media/foto/12-bahrom.jpg",
+    "kind": "foto",
+    "author": "Jamshid Nurkulov",
+    "license": "CC BY-SA 4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Mir-Sayid_Bakhrom_Mausoleum_01.jpg",
+    "edited": true
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Suvoq ostidagi topilma",
+        "kk": "Сылақ астындағы олжа",
+        "ru": "Находка под штукатуркой"
+      },
+      "text": {
+        "uz": "1934-yilda bu yerga kelgan ekspeditsiya maqbarani yangi bino deb o‘ylagan: u suvalgan va atrofi boshqa imoratlar bilan to‘lgan edi. 1942-yilda uni olima Antonina Pisarchik payqagan. 1947-yilda suvoq ko‘chirilgan va ostidan siz ko‘rib turgan naqsh chiqqan.",
+        "kk": "1934 жылы мұнда келген экспедиция кесенені жаңа ғимарат деп ойлаған: ол сыланған әрі айналасына басқа үйлер салынған еді. 1942 жылы оны ғалым Антонина Писарчик байқаған. 1947 жылы сылақ алынып, астынан сіз көріп тұрған өрнек шыққан.",
+        "ru": "Экспедиция 1934 года приняла мавзолей за новую постройку: его оштукатурили и обстроили другими зданиями. В 1942 году его заметила исследовательница Антонина Писарчик. В 1947-м штукатурку сняли, и под ней открылся узор, который вы видите."
+      }
+    },
+    {
+      "title": {
+        "uz": "G‘ishtdan shaxmat",
+        "kk": "Кірпіштен шахмат",
+        "ru": "Шахматы из кирпича"
+      },
+      "photo": {
+        "file": "/media/foto/12-2-ustun.jpg",
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Mir-Sayid_Bakhrom_Mausoleum_(7).jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Burchak ustunidagi g‘isht naqshi, 2023-yil.",
+          "kk": "Бұрыш бағандағы кірпіш өрнегі, 2023 жыл.",
+          "ru": "Кирпичный узор угловой колонны, 2023 год."
+        }
+      },
+      "text": {
+        "uz": "Endi bino burchagiga keling. Yon ustunlarda g‘ishtlar shaxmat tartibida terilgan: biri chiqib turadi, keyingisi ichkarida. Bo‘yoq ham, koshin ham yo‘q, naqshni soyaning o‘zi chizadi. G‘ishtlar yupqa, qalinligi ikki yarim santimetrcha.",
+        "kk": "Енді ғимараттың бұрышына келіңіз. Бүйір бағандарда кірпіштер шахмат тәртібімен қаланған: бірі шығып тұр, келесісі ішке кіріп тұр. Бояу да, қаптама тақта да жоқ, өрнекті көлеңкенің өзі салады. Кірпіштер жұқа, қалыңдығы екі жарым сантиметрдей.",
+        "ru": "Подойдите к углу здания. На угловых колоннах кирпичи уложены в шахматном порядке: один выступает, следующий утоплен. Здесь нет ни краски, ни изразцов, узор рисует сама тень. Кирпич тонкий, всего около двух с половиной сантиметров."
+      }
+    },
+    {
+      "title": {
+        "uz": "Ravoq ustidagi so‘zlar",
+        "kk": "Арка үстіндегі сөздер",
+        "ru": "Слова вокруг арки"
+      },
+      "text": {
+        "uz": "Soya faqat naqsh emas, yozuv ham chizadi. Kirish ravog‘i atrofida qadimgi kufiy xatining qirrali harflari bor. Yozuv to‘liq saqlanmagan, unda «Rahmli va mehribon» hamda «Ulug‘lik» ma’nosidagi so‘zlar o‘qilgan. Harflarni geometrik chiziqlardan ajrata olasizmi?",
+        "kk": "Көлеңке тек өрнек емес, жазу да салады. Кіреберіс арканың айналасында көне куфи жазуының қырлы әріптері бар. Жазу толық сақталмаған, одан «Рақымды әрі мейірімді» және «Ұлылық» деген мағынадағы сөздер оқылған. Әріптерді геометриялық сызықтардан ажырата аласыз ба?",
+        "ru": "Тень рисует здесь не только узор, но и буквы. Вокруг входной арки идёт надпись угловатым куфическим письмом. Она сохранилась не целиком, прочитали слова со значением «Милосердный и милостивый» и «Величие». Сможете отличить буквы от геометрических линий?"
+      }
+    },
+    {
+      "title": {
+        "uz": "Eng kichigi",
+        "kk": "Ең кішкентайы",
+        "ru": "Самый маленький"
+      },
+      "photo": {
+        "file": "/media/foto/12-3-ichkarida.jpg",
+        "kind": "foto",
+        "author": "Kagansky",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Mir-Sayid_Bakhrom_Mausoleum_(8).jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Maqbara ichidagi g‘isht ravoqlar, 2023-yil.",
+          "kk": "Кесене ішіндегі кірпіш аркалар, 2023 жыл.",
+          "ru": "Кирпичные арки внутри мавзолея, 2023 год."
+        }
+      },
+      "text": {
+        "uz": "Eshik ochiq bo‘lsa, ichkariga qarang. Xonaning har tomoni to‘rt yarim metrcha, xolos. Bu maqbarani O‘zbekistondagi eng kichigi deb atashadi. Ichkarida peshtoqdagidek dabdaba yo‘q: oddiy g‘isht, ravoqlar va ularning ustida gumbaz.",
+        "kk": "Есік ашық болса, ішке қараңыз. Бөлменің әр жағы бар болғаны төрт жарым метрдей. Бұл кесенені Өзбекстандағы ең кішкентайы деп атайды. Іште қасбеттегідей сән жоқ: қарапайым кірпіш, аркалар және олардың үстінде күмбез.",
+        "ru": "Если дверь открыта, загляните внутрь. Каждая сторона комнаты всего около четырёх с половиной метров. Этот мавзолей называют самым маленьким в Узбекистане. Внутри нет пышности фасада: простой кирпич, арки и купол над ними."
+      }
+    },
+    {
+      "title": {
+        "uz": "Mashhur qarindoshlar",
+        "kk": "Атақты туыстар",
+        "ru": "Знаменитая родня"
+      },
+      "text": {
+        "uz": "Kichkina bo‘lsa ham, uni mashhur binolar bilan solishtirishadi: Buxorodagi Somoniylar maqbarasi va Tim qishlog‘idagi Arab-ota bilan. Uning sanasi ham o‘shalarga yaqin, X–XI asrlar. Bir farqi bor: bu yerda faqat kirish tomoni bezatilgan. Binoni aylanib chiqib, tekshirib ko‘ring.",
+        "kk": "Кішкентай болса да, оны атақты ғимараттармен салыстырады: Бұхарадағы Саманилер кесенесімен және Тим ауылындағы Араб-атамен. Оның уақыты да соларға жақын, X–XI ғасырлар. Бір айырмасы бар: мұнда тек кіреберіс жағы әшекейленген. Ғимаратты айналып шығып, тексеріп көріңіз.",
+        "ru": "Хоть он и мал, его сравнивают со знаменитыми зданиями: с мавзолеем Саманидов в Бухаре и с Араб-ата в селении Тим. Близка и дата, X–XI века. Но есть отличие: здесь украшена только сторона входа. Обойдите здание и проверьте."
+      }
+    },
+    {
+      "title": {
+        "uz": "U kim bo‘lgan?",
+        "kk": "Ол кім болған?",
+        "ru": "Кем он был?"
+      },
+      "photo": {
+        "file": "/media/foto/12-4-qabr.jpg",
+        "kind": "foto",
+        "author": "Jamshid Nurkulov",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:Mir-Sayid_Bakhrom_Mausoleum_07.jpg",
+        "edited": true,
+        "caption": {
+          "uz": "Maqbara ichidagi marmar qabrtosh, 2023-yil.",
+          "kk": "Кесене ішіндегі мәрмәр құлпытас, 2023 жыл.",
+          "ru": "Мраморное надгробие в мавзолее, 2023 год."
+        }
+      },
+      "text": {
+        "uz": "Eng qiyin savol shu. Mir Said Bahrom haqida juda kam narsa ma’lum. Bir manbada u Karmana hokimi, boshqasida davlat arbobi yoki savdogar. Aniq javob yo‘q, lekin qabr oldida bugun ham odamlar duo qiladi. Shuning uchun bu yerda past ovozda gapiring.",
+        "kk": "Ең қиын сұрақ — осы. Мир Саид Бахром туралы өте аз мәлім. Бір деректе ол Кармана әкімі, басқасында мемлекет қайраткері немесе саудагер. Нақты жауап жоқ, бірақ қабір басында адамдар бүгін де дұға қылады. Сондықтан мұнда ақырын сөйлеңіз.",
+        "ru": "Это самый трудный вопрос. О Мир Саиде Бахроме известно очень мало. Одни называют его правителем Карманы, другие — государственным деятелем или купцом. Точного ответа нет, но у надгробия и сегодня молятся. Поэтому говорите здесь тихо."
+      }
+    },
+    {
+      "title": {
+        "uz": "1969-yil qori",
+        "kk": "1969 жылдың қары",
+        "ru": "Снег 1969 года"
+      },
+      "text": {
+        "uz": "Bu kichik bino bizgacha yetib kelmasligi ham mumkin edi. 1969-yilgi qor va yomg‘irlardan keyin u cho‘kib, yorilgan. 1976-yilda to‘liq ta’mirlangan. Bir necha qadam orqaga chekinib, naqshga yana bir bor qarang: endi unda nimalar yashiringanini bilasiz.",
+        "kk": "Бұл шағын ғимарат бізге жетпеуі де мүмкін еді. 1969 жылғы қар мен жаңбырдан кейін ол шөгіп, жарылған. 1976 жылы толық қалпына келтірілген. Бірнеше қадам шегініп, өрнекке тағы бір рет қараңыз: енді онда не жасырынғанын білесіз.",
+        "ru": "Маленькое здание могло и не дойти до нас. После снегов и дождей 1969 года оно просело и пошло трещинами. В 1976 году мавзолей полностью отреставрировали. Отойдите на несколько шагов и взгляните на узор ещё раз: теперь вы знаете, что в нём спрятано."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://uz.wikipedia.org/wiki/Mir_Said_Bahrom_maqbarasi",
+    "https://ru.wikipedia.org/wiki/%D0%9C%D0%B0%D0%B2%D0%B7%D0%BE%D0%BB%D0%B5%D0%B9_%D0%9C%D0%B8%D1%80-%D0%A1%D0%B5%D0%B8%D0%B4_%D0%91%D0%B0%D1%85%D1%80%D0%B0%D0%BC",
+    "https://people-travels.com/sights/mausoleum-of-mir-saeed-bahrom",
+    "https://whc.unesco.org/en/list/1675/maps/"
+  ],
+  "unesco": true,
+  "source": "https://uzbekistan.travel/storage/app/media/nargiza/FOTO_ALBOM_UZBEKISTAN.pdf#page=72",
+  "checked": {
+    "ru": false,
+    "uz": false,
+    "kk": false,
+    "map": true
+  },
+  "map": {
+    "lat": 40.142896,
+    "lng": 65.361162,
+    "approx": false
+  },
+  "area": {
+    "ru": "Кармана",
+    "uz": "Karmana",
+    "kk": "Кармана"
+  },
+  "category": "arch",
+  "related": [
+    1,
+    13
+  ],
+  "bridge": {
+    "uz": "Bu naqsh qariyb ming yoshda. Lekin bir asr oldin uni hech kim ko‘rmagan: g‘ishtlar suvoq ostida yashiringan edi.",
+    "kk": "Бұл өрнекке мың жылға жуық. Бірақ бір ғасыр бұрын оны ешкім көрмеген: кірпіштер сылақтың астында жасырынып жатқан.",
+    "ru": "Этому узору около тысячи лет. Но ещё сто лет назад его никто не видел: кирпич прятался под штукатуркой."
+  }
+}
