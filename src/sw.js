@@ -1,5 +1,5 @@
 // Работа без интернета. Страницы: сначала сеть, при плохой связи — сохранённая копия. Аудио и фото: сначала копия.
-const VERSION = 'shell-/*VERSION*/', SHELL = /*SHELL*/[], KEEP = /*KEEP*/[]
+const VERSION = 'shell-/*VERSION*/', SHELL = /*SHELL*/[], KEEP = /*KEEP*/[], SMALL = /*SMALL*/{}
 const abs = f => new URL(f, registration.scope).href
 
 addEventListener('install', e => e.waitUntil((async () => {
@@ -33,7 +33,12 @@ async function openPage(req, u) {
 async function file(req, u) {
   const hit = await caches.match(u.origin + u.pathname)
   if (!hit) {
-    const r = await fetch(req)
+    const r = await fetch(req).catch(async err => {
+      // Большому экрану без интернета показываем сохранённый снимок поменьше
+      const small = Object.keys(SMALL).find(f => abs(f) === u.href), copy = small && await caches.match(abs(SMALL[small]))
+      if (copy) return copy
+      throw err
+    })
     if (r.status === 200 && u.pathname.includes('/img/') && KEEP.some(f => abs(f) === u.href)) (await caches.open('media')).put(u.href, r.clone())
     return r
   }

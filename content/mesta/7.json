@@ -26,8 +26,183 @@
     "kind": "foto",
     "author": "Marat Nadjibaev",
     "license": "CC BY-SA 4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C_%28%D0%90%D1%80%D0%BD%D0%B0%D1%81%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%29.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C_%28%D0%90%D1%80%D0%BD%D0%B0%D1%81%D0%B0%D0%B9%D1%81%D0%BA%D0%B8%D0%B5_%D0%BE%D0%B7%D0%B5%D1%80%D0%B0%29.jpg",
+    "edited": true
   },
+  "bridge": {
+    "uz": "Sho‘ng‘iyotgan qush qoravoy yoki sho‘ng‘uvchi o‘rdak bo‘lishi mumkin. Saqoqush esa sho‘ng‘imaydi: u baliqni katta tumshug‘i bilan suv yuzidan suzib oladi.",
+    "kk": "Сүңгіп жатқан құс суқұзғын немесе сүңгуір үйрек болуы мүмкін. Ал бірқазан сүңгімейді: ол балықты үлкен тұмсығымен су бетінен сүзіп алады.",
+    "ru": "Ныряет, скорее всего, баклан или утка-нырок. А вот пеликан здесь не ныряет: он зачерпывает рыбу большим клювом у самой поверхности."
+  },
+  "chapters": [
+    {
+      "title": {
+        "uz": "Bir yilda paydo bo‘lgan ko‘l",
+        "kk": "Бір жылда пайда болған көл",
+        "ru": "Озеро, которое появилось за год"
+      },
+      "photo": {
+        "file": "/media/foto/07-2-yuqoridan.jpg",
+        "caption": {
+          "uz": "Aydarko‘l yuqoridan, 2023-yil aprel.",
+          "kk": "Айдаркөл жоғарыдан, 2023 жылғы сәуір.",
+          "ru": "Айдаркуль сверху, апрель 2023 года."
+        },
+        "kind": "foto",
+        "author": "Marat Nadjibaev",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C_%D1%81%D0%B2%D0%B5%D1%80%D1%85%D1%83.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Bu ko‘l ko‘plab mahalliy aholidan yosh: u 1969-yilda paydo bo‘lgan. O‘sha yili Sirdaryo qattiq toshdi va Chordara to‘g‘oni suvni sig‘dira olmadi. Darvozalar ochildi, bir yilda 21 kub kilometrga yaqin suv Arnasoy pastqamligiga oqib tushdi. Bu daryo yillik suvining deyarli oltmish foizi edi. Ilgari bu yerda bahorda paydo bo‘lib, yozda quriydigan sho‘r ko‘l bo‘lgan.",
+        "kk": "Бұл көл көптеген жергілікті тұрғыннан жас: ол 1969 жылы пайда болды. Сол жылы Сырдария қатты тасып, Шардара бөгеті суды сыйдыра алмады. Қақпалар ашылып, бір жылда 21 текше километрге жуық су Арнасай ойпатына құйылды. Бұл өзеннің жылдық суының алпыс пайызына жуығы еді. Бұрын мұнда көктемде пайда болып, жазда кеуіп қалатын тұзды көл болған.",
+        "ru": "Это озеро моложе многих местных жителей: оно появилось в 1969 году. Тогда Сырдарья сильно разлилась, и Чардарьинская плотина не смогла удержать воду. Открыли затворы, и за год в Арнасайскую низину ушёл примерно 21 кубический километр. Это почти шестьдесят процентов годового стока реки. А раньше здесь было солёное озерцо, которое появлялось весной и высыхало летом."
+      }
+    },
+    {
+      "title": {
+        "uz": "Butun bir mamlakatdan katta",
+        "kk": "Тұтас бір елден үлкен",
+        "ru": "Больше целой страны"
+      },
+      "text": {
+        "uz": "Bugun Aydarko‘l, Tuzkon va Sharqiy Arnasoy birgalikda to‘rt ming kvadrat kilometrga yaqin joyni egallaydi. Bu Lyuksemburgdan ham katta. Ko‘lning o‘rtacha chuqurligi o‘n ikki metrcha, eng chuqur joyi esa o‘ttiz metrdan oshadi. Shuning uchun narigi qirg‘oq ko‘pincha ko‘rinmaydi.",
+        "kk": "Бүгінде Айдаркөл, Тұзқан және Шығыс Арнасай бірге төрт мың шаршы километрге жуық жерді алып жатыр. Бұл Люксембургтен де үлкен. Көлдің орташа тереңдігі он екі метрдей, ең терең жері отыз метрден асады. Сондықтан арғы жаға көбіне көрінбейді.",
+        "ru": "Сегодня Айдаркуль, Тузкан и Восточный Арнасай вместе занимают около четырёх тысяч квадратных километров. Это больше Люксембурга. Средняя глубина примерно двенадцать метров, а в самом глубоком месте больше тридцати. Поэтому другого берега часто просто не видно."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qushlar mehmonxonasi",
+        "kk": "Құстар қонақүйі",
+        "ru": "Гостиница для птиц"
+      },
+      "photo": {
+        "file": "/media/foto/07-3-qushlar.jpg",
+        "caption": {
+          "uz": "Aydarko‘l ustidagi chag‘alaylar.",
+          "kk": "Айдаркөл үстіндегі шағалалар.",
+          "ru": "Чайки над Айдаркулем."
+        },
+        "kind": "foto",
+        "author": "Marat Nadjibaev",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B0%D0%B9%D0%BA%D0%B8_%D0%BD%D0%B0_%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D0%B5.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Suv paydo bo‘lishi bilan qushlar ham keldi. Bugun bu yerda yuzdan ortiq turdagi suv qushi uchraydi. 2003-yil qishida olimlar 96 mingdan ortiq qushni sanagan. Ular orasida noyob jingalak saqoqush va oqbosh o‘rdak ham bor. 2008-yilda ko‘llar xalqaro ahamiyatga ega suv-botqoq hududlari, ya’ni Ramsar ro‘yxatiga kiritildi.",
+        "kk": "Су пайда болысымен құстар да келді. Бүгінде мұнда жүзден астам су құсының түрі кездеседі. 2003 жылғы қыста ғалымдар 96 мыңнан астам құсты санаған. Олардың арасында сирек кездесетін бұйра бірқазан мен ақбас үйрек те бар. 2008 жылы көлдер халықаралық маңызы бар сулы-батпақты жерлер, яғни Рамсар тізіміне енді.",
+        "ru": "Появилась вода, и прилетели птицы. Сейчас здесь встречается больше ста видов водоплавающих и околоводных. Зимой 2003 года учёные насчитали на озёрах более 96 тысяч птиц. Среди редких гостей кудрявый пеликан и утка савка. В 2008 году озёра внесли в Рамсарский список, где собраны водно-болотные угодья международного значения."
+      }
+    },
+    {
+      "title": {
+        "uz": "Qamishzorda kim yashaydi?",
+        "kk": "Қамыс ішінде кім тұрады?",
+        "ru": "Кто живёт в камышах"
+      },
+      "text": {
+        "uz": "Qamishzorga diqqat bilan quloq tuting. Ichkarida yovvoyi cho‘chqa, chiyabo‘ri va to‘qay mushugi yashaydi. Ular odamdan qochadi, shuning uchun ko‘proq izlari ko‘rinadi. Qamish ichiga kirmang: u yerda qushlar uya quradi, yovvoyi cho‘chqa esa bolalarini himoya qilib hujum qilishi mumkin.",
+        "kk": "Қамысқа мұқият құлақ түріңіз. Ішінде қабан, шибөрі және қамыс мысығы тұрады. Олар адамнан қашады, сондықтан көбіне іздері ғана көрінеді. Қамыс ішіне кірмеңіз: онда құстар ұя салады, ал қабан торайларын қорғап, шабуыл жасауы мүмкін.",
+        "ru": "Прислушайтесь к камышам. В них живут кабан, шакал и камышовый кот. Людей они избегают, поэтому чаще видны только следы. Не заходите в заросли: там гнездятся птицы, а кабан, защищая поросят, может напасть."
+      }
+    },
+    {
+      "title": {
+        "uz": "Baliqchilar ko‘li",
+        "kk": "Балықшылар көлі",
+        "ru": "Озеро рыбаков"
+      },
+      "photo": {
+        "file": "/media/foto/07-4-baliqchilar.jpg",
+        "caption": {
+          "uz": "Aydarko‘ldagi baliqchilar, 2023-yil.",
+          "kk": "Айдаркөлдегі балықшылар, 2023 жыл.",
+          "ru": "Рыбаки на Айдаркуле, 2023 год."
+        },
+        "kind": "foto",
+        "author": "Marat Nadjibaev",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%8B%D0%B1%D0%B0%D0%BA%D0%B8_%D0%BD%D0%B0_%D0%BE%D0%B7%D0%B5%D1%80%D0%B5_%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Suratdagi kichkina qayiqni toping. Ko‘lda 28 turdagi baliq bor: sazan, oq sla, laqqa, ilonbosh. 2002-yilda mamlakatning tabiiy suv havzalarida tutilgan baliqning to‘rtdan uch qismi shu yerdan chiqqan. Baliq ovlamoqchi bo‘lsangiz, avval mahalliy qoidalarni so‘rang: ko‘lda nazorat bor, qoidabuzarlar jarima to‘laydi.",
+        "kk": "Суреттен кішкентай қайықты табыңыз. Көлде балықтың 28 түрі бар: сазан, көксерке, жайын, жыланбас. 2002 жылы елдің табиғи су айдындарында ауланған балықтың төрттен үші осы жерден шыққан. Балық аулағыңыз келсе, алдымен жергілікті ережені сұраңыз: көлде бақылау бар, ереже бұзғандар айыппұл төлейді.",
+        "ru": "Найдите на снимке маленькую лодку. В озере 28 видов рыб: сазан, судак, сом, змееголов. В 2002 году отсюда шло три четверти всего улова из природных водоёмов страны. Если хотите порыбачить, сначала узнайте местные правила: на озере есть надзор, и нарушителей штрафуют."
+      }
+    },
+    {
+      "title": {
+        "uz": "Oq qirg‘oq",
+        "kk": "Ақ жаға",
+        "ru": "Белый берег"
+      },
+      "photo": {
+        "file": "/media/foto/07-5-tuz.jpg",
+        "caption": {
+          "uz": "Aydarko‘l qirg‘og‘idagi tuz, 2022-yil sentabr.",
+          "kk": "Айдаркөл жағасындағы тұз, 2022 жылғы қыркүйек.",
+          "ru": "Соль на берегу Айдаркуля, сентябрь 2022 года."
+        },
+        "kind": "foto",
+        "author": "Галиев Ярослав",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8C%2C%D0%A3%D0%B7%D0%B1%D0%B5%D0%BA%D0%B8%D1%81%D1%82%D0%B0%D0%BD.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Bu qor emas, tuz. Ko‘ldan daryo oqib chiqmaydi: suv bug‘lanadi, tuz esa qoladi. 2022-yilda yozilishicha, suv sathi ikki metr pasaygan, sho‘rlik esa o‘n yilda bir litrda 5,1 grammdan 8,6 grammga oshgan. Ba’zi joylarda qirg‘oq 15–50 metr chekingan. Odamlar yaratgan ko‘lni endi odamlar asrashi kerak. Bu suvni ichmang, o‘zingiz bilan toza suv oling.",
+        "kk": "Бұл қар емес, тұз. Көлден өзен ағып шықпайды: су буланады, ал тұз қалады. 2022 жылы жазылғандай, су деңгейі екі метрге төмендеген, ал тұздылығы он жылда бір литрде 5,1 грамнан 8,6 грамға өскен. Кей жерлерде жаға 15–50 метрге шегінген. Адам жасаған көлді енді адам сақтауы керек. Бұл суды ішпеңіз, өзіңізбен таза су алыңыз.",
+        "ru": "Это не снег, а соль. Из озера не вытекает ни одна река: вода испаряется, а соль остаётся. В 2022 году писали, что уровень воды упал на два метра, а солёность за десять лет выросла с 5,1 до 8,6 грамма на литр. Местами берег отступил на 15–50 метров. Озеро появилось из-за людей, и теперь людям его беречь. Пить эту воду нельзя, берите с собой чистую."
+      }
+    },
+    {
+      "title": {
+        "uz": "Sohildagi tun",
+        "kk": "Жағадағы түн",
+        "ru": "Ночь на берегу"
+      },
+      "photo": {
+        "file": "/media/foto/07-6-tun.jpg",
+        "caption": {
+          "uz": "Aydarko‘l bo‘yida yulduzli tun, 2023-yil aprel.",
+          "kk": "Айдаркөл жағасындағы жұлдызды түн, 2023 жылғы сәуір.",
+          "ru": "Звёздная ночь на берегу Айдаркуля, апрель 2023 года."
+        },
+        "kind": "foto",
+        "author": "Marat Nadjibaev",
+        "license": "CC BY-SA 4.0",
+        "link": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B2%D0%B5%D0%B7%D0%B4%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C_%D0%BD%D0%B0_%D0%B1%D0%B5%D1%80%D0%B5%D0%B3%D1%83_%D0%90%D0%B9%D0%B4%D0%B0%D1%80%D0%BA%D1%83%D0%BB%D1%8F.jpg",
+        "edited": true
+      },
+      "text": {
+        "uz": "Kech kirganda shoshilmang. Bu yerda o‘tov lagerlari bor, ayrimlar esa chodir tikadi. Suratda osmonni kesib o‘tgan yorug‘ yo‘lni toping: bu Somon yo‘li, bizning galaktikamiz. Ufqda esa tog‘lar va qishloq chiroqlari ko‘rinadi. Tunda sohil salqin bo‘ladi, issiq kiyim oling va chiqindingizni qaytarib olib keting.",
+        "kk": "Кеш түскенде асықпаңыз. Мұнда киіз үй лагерьлері бар, кейбіреулер шатыр тігеді. Суреттен аспанды кесіп өткен жарық жолақты табыңыз: бұл — Құс жолы, біздің галактикамыз. Ал көкжиекте таулар мен ауыл шамдары көрінеді. Түнде жаға салқын болады, жылы киім алыңыз және қоқысыңызды өзіңізбен алып кетіңіз.",
+        "ru": "Вечером не спешите уезжать. На берегах есть юртовые лагеря, а кто-то ставит палатку. Найдите на снимке светлую полосу через всё небо: это Млечный Путь, наша галактика. На горизонте видны горы и огни посёлков. Ночью у воды прохладно, возьмите тёплую одежду и увезите с собой весь мусор."
+      }
+    },
+    {
+      "title": {
+        "uz": "Suv yo‘li",
+        "kk": "Су жолы",
+        "ru": "Дорога воды"
+      },
+      "text": {
+        "uz": "Bu yo‘limizning oxirgi bekati. Orqaga nazar tashlang: Malik sardobasi suvni gumbaz ostida saqlagan, Chashma uni yer ostidan chiqargan, Aydarko‘l esa sahroga bir yilda kirib kelgan. Navoiy viloyatining tarixi ko‘p jihatdan suv tarixidir. Sizga qaysi bekat ko‘proq yoqdi? U haqda do‘stlaringizga aytib bering.",
+        "kk": "Бұл — жолымыздың соңғы аялдамасы. Артқа көз тастаңыз: Мәлік сардобасы суды күмбез астында сақтаған, Чашма оны жер астынан шығарған, ал Айдаркөл шөлге бір жылда келген. Науаи облысының тарихы көп жағынан су тарихы. Сізге қай аялдама көбірек ұнады? Ол туралы достарыңызға айтып беріңіз.",
+        "ru": "Это последняя остановка нашего пути. Оглянитесь назад: сардоба Малик хранила воду под куполом, Чашма поднимает её из-под земли, а Айдаркуль пришёл в пустыню за один год. История Навоийской области во многом и есть история воды. Какая остановка понравилась вам больше всего? Расскажите о ней друзьям."
+      }
+    }
+  ],
+  "chapterSources": [
+    "https://gov.uz/ru/eco/news/view/91110",
+    "https://rsis.ramsar.org/ris/1841",
+    "https://en.wikipedia.org/wiki/Aydar_Lake",
+    "https://yuz.uz/ru/news/istochnikami-vod-dlya-aydar-arnasayskoy-sistem-ozer-ostayutsya-tolko-kollektorno-drenajne-vod"
+  ],
   "unesco": false,
   "map": {
     "lat": 40.90209,

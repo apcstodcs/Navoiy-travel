@@ -94,19 +94,24 @@ const hash = b => crypto.createHash('sha256').update(b).digest('hex').slice(0, 1
 const sizes = {}
 // Имя с отпечатком содержимого: заменили файл — сменился адрес, старая копия не застрянет у туриста
 const put = (dir, name, ext, buf) => { const f = `${dir}/${name}.${hash(buf)}.${ext}`; write(f, buf); sizes[f] = buf.length; return f }
-const image = async (file, name, w, h) => {
+const image = async (file, name, w, h, quality = 80) => {
   const { data, info } = await sharp(mediaFile(file)).rotate()
-    .resize(w, h, { fit: h ? 'cover' : 'inside', withoutEnlargement: !h }).webp({ quality: 80 }).toBuffer({ resolveWithObject: true })
+    .resize(w, h, { fit: h ? 'cover' : 'inside', withoutEnlargement: !h }).webp({ quality }).toBuffer({ resolveWithObject: true })
   return { src: put('img', name, 'webp', data), w: info.width, h: info.height }
+}
+// Два размера: телефону и офлайн-гиду хватает 1200 точек, большому экрану нужен полный снимок
+const photo = async (file, name) => {
+  const big = await image(file, name, 2000)
+  return { ...big, small: big.w > 1200 ? await image(file, name + 'm', 1200, undefined, 75) : big }
 }
 for (const p of places) {
   p.id = String(p.number).padStart(2, '0')
-  p.big = await image(p.photo.file, p.id, 2000)
+  p.big = await photo(p.photo.file, p.id)
   p.thumb = await image(p.photo.file, p.id + 's', 480, 360)
   // Глава с фотографией начинает новый разворот, главы без фотографии продолжают предыдущий
   p.spreads = []
   for (const c of p.chapters) {
-    if (c.photo) c.photo.img = await image(c.photo.file, `${p.id}-${p.spreads.length + 2}`, 2000)
+    if (c.photo) c.photo.img = await photo(c.photo.file, `${p.id}-${p.spreads.length + 2}`)
     if (c.photo || !p.spreads.length) p.spreads.push({ photo: c.photo, items: [] })
     p.spreads.at(-1).items.push(c)
   }
@@ -167,6 +172,8 @@ const credit = ph => {
   return `${tri(ui[ph.kind])}${who ? ': ' + who : ''}${ph.license ? `, ${lic ? `<a href="${lic}">${esc(ph.license)}</a>` : esc(ph.license)}` : ''}${ph.edited ? ', ' + tri(ui.edited) : ''}`
 }
 
+const img = (i, more = '') => `<img${more} ${i.small.src === i.src ? '' : `srcset="../${i.small.src} 1200w, ../${i.src} ${i.w}w" sizes="(min-width: 1160px) 580px, (min-width: 760px) 52vw, 100vw" `}src="../${i.src}" width="${i.w}" height="${i.h}" alt="">`
+
 const host = u => esc(new URL(u).hostname.replace(/^(www|en)\./, ''))
 
 const paraList = t => tidy(t).split(/\n+/).map(x => `<p>${x}</p>`).join('\n')
@@ -199,10 +206,10 @@ ${links.length ? `<p class="src">${tri(links.length > 1 ? ui.sources : ui.source
     depth: 1, title: Object.fromEntries(LANGS.map(l => [l, `${p.name[l]} | Navoiy Travel`])), desc: p.short, cls: 'place', canonical: p.id + '/', og: p.big.src,
     body: `<main>
 <div class="head"><div class="wrap"><b class="num">${p.number}</b><div><h1>${tri(p.name)}</h1>${p.unesco ? `<p class="unesco">${tri(ui.unesco)}</p>` : ''}</div></div></div>
-<div class="wrap cols"><figure><img src="../${p.big.src}" width="${p.big.w}" height="${p.big.h}" alt=""><figcaption>${credit(p.photo)}</figcaption></figure>
+<div class="wrap cols"><figure>${img(p.big)}<figcaption>${credit(p.photo)}</figcaption></figure>
 <div class="story">${LANGS.map(l => `<div lang="${l}" data-t>${p.mp3[l] ? `<audio controls preload="none" src="../${p.mp3[l]}" aria-label="${tidy(p.name[l])}"></audio><p class="noaudio" hidden>${tidy(ui.audioOffline[l])}</p>` : `<p class="noaudio">${tidy(ui.noAudio[l])}</p>`}
 ${paraList(p.text[l])}</div>`).join('\n')}${p.chapters.length ? paras(p.bridge) : end}</div></div>
-${p.spreads.map(s => `<div class="wrap cols part">${s.photo ? `<figure><img src="../${s.photo.img.src}" width="${s.photo.img.w}" height="${s.photo.img.h}" alt="" loading="lazy"><figcaption><b>${tri(s.photo.caption)}</b>${credit(s.photo)}</figcaption></figure>` : '<div></div>'}
+${p.spreads.map(s => `<div class="wrap cols part">${s.photo ? `<figure>${img(s.photo.img, ' loading="lazy"')}<figcaption><b>${tri(s.photo.caption)}</b>${credit(s.photo)}</figcaption></figure>` : '<div></div>'}
 <div class="story">${s.items.map(c => `<h2>${tri(c.title)}</h2>${paras(c.text)}`).join('\n')}${s === p.spreads.at(-1) ? end : ''}</div></div>`).join('\n')}
 </main>
 <nav class="pager"><a href="../#mesta">${tri(ui.all)}</a>${places.length > 1 ? `<a href="../${next.id}/"><small>${tri(ui.next)}</small><span><b class="num">${next.number}</b>${tri(next.name)}</span></a>` : ''}</nav>`
@@ -235,12 +242,14 @@ ${places.map(p => `<tr><th>${p.number}. ${tidy(p.name.ru)}</th>${LANGS.map(l => 
 for (const [f, h] of Object.entries(pages)) write(f, h)
 
 // ---------- 4. Офлайн, служебные файлы ----------
-const media = { all: places.flatMap(p => [p.big.src, ...p.spreads.filter(s => s.photo).map(s => s.photo.img.src)]), ...Object.fromEntries(LANGS.map(l => [l, places.map(p => p.mp3[l]).filter(Boolean)])) }
+const photos = places.flatMap(p => [p.big, ...p.spreads.filter(s => s.photo).map(s => s.photo.img)])
+const media = { all: photos.map(i => i.small.src), ...Object.fromEntries(LANGS.map(l => [l, places.map(p => p.mp3[l]).filter(Boolean)])) }
 const bytes = Object.fromEntries(LANGS.map(l => [l, [...media.all, ...media[l]].reduce((s, f) => s + sizes[f], 0)]))
 write('media.json', JSON.stringify({ files: media, bytes }))
 const shell = ['./', ...places.map(p => p.id + '/'), 'media.json', 'manifest.webmanifest', 'icon.svg', css, langJs, appJs, cover.src, ...places.map(p => p.thumb.src), ...fonts.map(f => 'fonts/' + f)]
 const keep = [...media.all, ...LANGS.flatMap(l => media[l])]
 const swBody = read('src/sw.js').toString().replace('/*SHELL*/[]', JSON.stringify(shell)).replace('/*KEEP*/[]', JSON.stringify(keep))
+  .replace('/*SMALL*/{}', JSON.stringify(Object.fromEntries(photos.filter(i => i.small.src !== i.src).map(i => [i.src, i.small.src]))))
 write('sw.js', swBody.replace('/*VERSION*/', hash(Buffer.from(swBody + Object.values(pages).join('')))))
 write('manifest.webmanifest', JSON.stringify({ name: 'Navoiy Travel', short_name: 'Navoiy', start_url: './', scope: './', display: 'standalone', background_color: '#ffffff', theme_color: '#075c58', icons: [192, 512].map(s => ({ src: `icon-${s}.png`, sizes: `${s}x${s}`, type: 'image/png', purpose: 'any maskable' })) }))
 write('robots.txt', `User-agent: *\nAllow: /\n${domain ? `Sitemap: https://${domain}/sitemap.xml\n` : ''}`)
