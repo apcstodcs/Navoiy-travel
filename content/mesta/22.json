@@ -22,9 +22,17 @@
     "kk": "/media/audio/22-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/22-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/22-bistomiy.jpg",
+    "kind": "foto",
+    "author": "Navoi.travel (Telegram)",
+    "link": "https://t.me/navoitourism/10022",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Majmua hovlisi, 2024-yil.",
+      "kk": "Кешеннің ауласы, 2024 жыл.",
+      "ru": "Двор комплекса, 2024 год."
+    }
   },
   "chapters": [
     {
@@ -69,6 +77,19 @@
         "kk": "Екі айван, бір күн",
         "ru": "Два айвана и одно солнце"
       },
+      "photo": {
+        "file": "/media/foto/22-2-ayvon.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/10022",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Masjid ayvoni va gumbazi.",
+          "kk": "Мешіттің айваны мен күмбезі.",
+          "ru": "Айван и купол мечети."
+        }
+      },
       "text": {
         "uz": "Ayvonlarning biri shimolga, biri sharqqa qaragan. Ertalab sharqiysiga quyosh tushadi, tushdan keyin ikkalasida ham soya. Hozir qaysi birida salqinroq? Hovlida qadimgi quduq ham bor. Uni shifobaxsh deyishadi, ammo bu davolanish o‘rnini bosmaydi.",
         "kk": "Айвандардың бірі солтүстікке, бірі шығысқа қараған. Таңертең шығыстағысына күн түседі, түстен кейін екеуінде де көлеңке. Қазір қайсысы салқынырақ? Аулада көне құдық та бар. Оны шипалы дейді, бірақ бұл емнің орнын баспайды.",
@@ -80,6 +101,19 @@
         "uz": "Tumanning bosh masjidi",
         "kk": "Ауданның бас мешіті",
         "ru": "Главная мечеть района"
+      },
+      "photo": {
+        "file": "/media/foto/22-3-ichkarida.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/10022",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Masjid ichida: mehrob va gumbaz.",
+          "kk": "Мешіт ішінде: михраб пен күмбез.",
+          "ru": "Внутри мечети: михраб и купол."
+        }
       },
       "text": {
         "uz": "2016-yilda bino yangi loyiha bo‘yicha ta’mirlangan. Bugun bu Qiziltepa tumanining bosh masjidi, shuning uchun juma kuni odam ko‘p bo‘ladi. Undan ancha eski masjidni ko‘rmoqchi bo‘lsangiz, Vang‘ozidagi Toshmasjidga boring.",

@@ -22,9 +22,17 @@
     "kk": "/media/audio/18-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/18-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/18-sangijumon.jpg",
+    "kind": "foto",
+    "author": "Navoi.travel (Telegram)",
+    "link": "https://t.me/navoitourism/1204",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Sangijumon toshlari.",
+      "kk": "Сангижумон тастары.",
+      "ru": "Камни Сангиджумона."
+    }
   },
   "chapters": [
     {
@@ -32,6 +40,19 @@
         "uz": "Nomi ham harakatda",
         "kk": "Атының өзі қозғалыста",
         "ru": "Имя в движении"
+      },
+      "photo": {
+        "file": "/media/foto/18-2-xarsang.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/1205",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Kichik tayanchda turgan xarsang.",
+          "kk": "Кішкентай тірекке сүйенген жақпартас.",
+          "ru": "Глыба на маленькой опоре."
+        }
       },
       "text": {
         "uz": "«Sangijumon» forschada «qimirlaydigan tosh» degani. Qishloq ham shu nomni olgan. Tosh soy bo‘yida, dengiz sathidan 900 metrcha balandda turadi, aylanasi yigirma metrga yaqin. Uni qo‘l ushlashib aylanib chiqish uchun nechta odam kerak?",
@@ -57,6 +78,19 @@
         "kk": "Жер астынан келген",
         "ru": "Из глубины земли"
       },
+      "photo": {
+        "file": "/media/foto/18-3-toshlar.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/6346",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Oqtov etagidagi toshlar.",
+          "kk": "Ақтау бөктеріндегі тастар.",
+          "ru": "Россыпь валунов у подножия Актау."
+        }
+      },
       "text": {
         "uz": "Bunday tosh qayerdan paydo bo‘lgan? Olimlar uning yoshini 250–280 million yil deb taxmin qiladi. Qaynoq magma yer ostida sekin sovigan. Keyin suv, shamol va vaqt ustidagi jinslarni yemirib, yumaloq xarsangni ochib qo‘ygan.",
         "kk": "Мұндай тас қайдан пайда болған? Ғалымдар оның жасын 250–280 миллион жыл деп болжайды. Қайнаған магма жер астында баяу суыған. Кейін су, жел және уақыт үстіндегі жыныстарды мүжіп, жұмыр тасты ашып тастаған.",
@@ -68,6 +102,19 @@
         "uz": "Teshikli toshlar",
         "kk": "Тесік тастар",
         "ru": "Камни с отверстиями"
+      },
+      "photo": {
+        "file": "/media/foto/18-4-qush.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/6347",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Bu tosh qush boshiga o‘xshaydi.",
+          "kk": "Бұл тас құстың басына ұқсайды.",
+          "ru": "Этот камень похож на голову птицы."
+        }
       },
       "text": {
         "uz": "Atrofdagi ayrim xarsanglarda odam sig‘adigan teshiklar bor. Mahalliy rivoyatda ulardan o‘tgan odamning suyak og‘rig‘i qoladi deyishadi. Bu faqat rivoyat, davo emas. Shaklini tomosha qiling, ammo tor joyga kirmang.",

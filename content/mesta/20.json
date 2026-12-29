@@ -22,9 +22,17 @@
     "kk": "/media/audio/20-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/20-konimex.png",
-    "kind": "ii",
-    "author": "OpenAI ImageGen"
+    "file": "/media/foto/20-ekopark.jpg",
+    "kind": "foto",
+    "author": "Uzbekistan.travel (Telegram)",
+    "link": "https://t.me/navoitourism/5103",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Ekoparkdagi o‘tovlar va arg‘imchoq.",
+      "kk": "Экосаябақтағы киіз үйлер мен әткеншек.",
+      "ru": "Юрты и качели в экопарке."
+    }
   },
   "chapters": [
     {
@@ -57,6 +65,19 @@
         "kk": "Он үш киіз үй",
         "ru": "Тринадцать юрт"
       },
+      "photo": {
+        "file": "/media/foto/20-2-otovlar.jpg",
+        "kind": "foto",
+        "author": "Uzbekistan.travel (Telegram)",
+        "link": "https://t.me/navoitourism/5103",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "O‘tovlar qatori.",
+          "kk": "Киіз үйлер қатары.",
+          "ru": "Ряд юрт."
+        }
+      },
       "text": {
         "uz": "Bog‘da o‘n uchta o‘tov bor, eng kattasiga yigirma besh kishi sig‘adi. Ichkariga kirib, tepaga qarang: yorug‘lik va tutun uchun qoldirilgan doirani qozoqlar shangiraq deydi. U Qozog‘iston gerbida ham bor.",
         "kk": "Саябақта он үш киіз үй бар, ең үлкеніне жиырма бес адам сыяды. Ішке кіріп, жоғары қараңыз: жарық пен түтінге арналған шеңберді қазақтар шаңырақ дейді. Ол Қазақстанның елтаңбасында да бар.",
@@ -80,6 +101,19 @@
         "uz": "Hovuz bo‘yida",
         "kk": "Тоған басында",
         "ru": "У пруда"
+      },
+      "photo": {
+        "file": "/media/foto/20-3-hovuz.jpg",
+        "kind": "foto",
+        "author": "Uzbekistan.travel (Telegram)",
+        "link": "https://t.me/navoitourism/5103",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Ekopark hovuzi oqshomda.",
+          "kk": "Экосаябақ тоғаны кешкі уақытта.",
+          "ru": "Пруд экопарка вечером."
+        }
       },
       "text": {
         "uz": "Bog‘da hovuz ham bor: baliq tutib, o‘zingiz pishirishingiz mumkin. Yozda erta yoki kechqurun keling, kunduzi juda issiq. Haqiqiy cho‘l esa shu yerdan boshlanadi, uning hikoyasi Qizilqum sahifasida.",

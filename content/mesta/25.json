@@ -22,9 +22,17 @@
     "kk": "/media/audio/25-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/25-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/25-shohimardon.jpg",
+    "kind": "foto",
+    "author": "G‘ozg‘on shahar hokimligi axborot xizmati (Telegram)",
+    "link": "https://t.me/navoitourism/5357",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Marmar ravoq, 2022-yil.",
+      "kk": "Мәрмәр арка, 2022 жыл.",
+      "ru": "Мраморная арка, 2022 год."
+    }
   },
   "chapters": [
     {
@@ -44,6 +52,19 @@
         "uz": "Tosh ustidagi shahar",
         "kk": "Тас үстіндегі қала",
         "ru": "Город на камне"
+      },
+      "photo": {
+        "file": "/media/foto/25-2-devor.jpg",
+        "kind": "foto",
+        "author": "G‘ozg‘on shahar hokimligi axborot xizmati (Telegram)",
+        "link": "https://t.me/navoitourism/5357",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Marmar devor va gumbazlar, ta’mirdan oldin.",
+          "kk": "Мәрмәр қабырға мен күмбездер, жөндеуге дейін.",
+          "ru": "Мраморная стена и купола до ремонта."
+        }
       },
       "text": {
         "uz": "G‘ozg‘onda marmarni qadimdan qazib olishadi. U Toshkent, Moskva va Sankt-Peterburg metrosigacha yetib borgan. Bu yerda esa marmardan masjid qurishgan. Devorga kaftingizni qo‘ying: issiq kunda ham salqinmi?",
@@ -68,6 +89,19 @@
         "uz": "To‘rt ustun, to‘qqiz gumbaz",
         "kk": "Төрт баған, тоғыз күмбез",
         "ru": "Четыре столба, девять куполов"
+      },
+      "photo": {
+        "file": "/media/foto/25-3-ustunlar.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/10709",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Ichkaridagi tosh ustunlar, 2024-yil.",
+          "kk": "Ішіндегі тас бағандар, 2024 жыл.",
+          "ru": "Каменные колонны внутри, 2024 год."
+        }
       },
       "text": {
         "uz": "Ichkarida to‘rtta tosh ustun to‘qqiz gumbazni ushlab turadi, o‘rtadagisidan esa yorug‘lik tushadi. Bu reja sizga tanishmi? Xuddi shunday tuzilish Hozoradagi Deggaron masjidida bor. Ikki binoni deyarli to‘qqiz asr ajratib turadi.",

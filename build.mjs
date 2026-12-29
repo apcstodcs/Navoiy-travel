@@ -284,7 +284,7 @@ pages['redaktor/index.html'] = page({
 <tr><th></th>${['Ўз/O‘z', 'Қаз', 'Рус', 'Ўз/O‘z', 'Қаз', 'Рус'].map(x => `<th>${x.replace('Ўз/', '')}</th>`).join('')}<th></th><th></th></tr></thead><tbody>
 ${places.map(p => `<tr><th>${p.number}. ${tidy(p.name.ru)}</th>${LANGS.map(l => ok(p.mp3[l])).join('')}${LANGS.map(l => ok(p.checked?.[l], 'да')).join('')}${ok(p.checked?.map, 'да')}${ok(p.photo.kind === 'foto', 'фото', { risunok: 'рисунок', ii: 'ИИ' }[p.photo.kind])}</tr>`).join('\n')}
 </tbody></table></div>
-${askPhotos.length ? `<h2>Фото, на которые нужно разрешение</h2><p>Эти снимки взяты из официальных каналов, свободной лицензии у них нет. Получите согласие канала до публикации, затем удалите в файле места строку "permission": false.</p><ul>${askPhotos.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
+${askPhotos.length ? `<h2>Фото из официальных каналов</h2><p>Под каждым снимком стоит ссылка на источник. Если владелец попросит убрать снимок, замените его своим.</p><ul>${askPhotos.map(x => `<li>${x}</li>`).join('')}</ul>` : ''}
 <h2>Таблички для печати</h2><p>${domain ? 'Нажмите Ctrl+P. Печатаются только таблички, по одной на лист A5. Перед тиражом распечатайте одну и отсканируйте её телефоном.' : 'Домен ещё не подключён, поэтому QR-кодов нет. Печатать таблички рано.'}</p></main>
 <div class="signs">${signs}</div>`
 })

@@ -22,9 +22,17 @@
     "kk": "/media/audio/21-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/21-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/21-qilich-ota.jpg",
+    "kind": "foto",
+    "author": "Konimex tumani hokimligi (Telegram)",
+    "link": "https://t.me/konimex_tumani_axborot_xizmati/73218",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Ziyoratgoh darvozasi, 2026-yil avgust.",
+      "kk": "Зиярат орнының қақпасы, 2026 жылғы тамыз.",
+      "ru": "Ворота комплекса, август 2026 года."
+    }
   },
   "chapters": [
     {
@@ -44,6 +52,19 @@
         "uz": "Bekdan otaga",
         "kk": "Бектен атаға",
         "ru": "От бека к святому"
+      },
+      "photo": {
+        "file": "/media/foto/21-2-maqbara.jpg",
+        "kind": "foto",
+        "author": "Konimex tumani hokimligi (Telegram)",
+        "link": "https://t.me/konimex_tumani_axborot_xizmati/73218",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Maqbara peshtoqi va gumbazi.",
+          "kk": "Кесененің пештағы мен күмбезі.",
+          "ru": "Портал и купол мавзолея."
+        }
       },
       "text": {
         "uz": "Uni Qulshibiy deb atashgan, «biy» xalq boshlig‘i va hakami degani. 1825-yilda vafot etgach, qabriga odamlar kela boshlagan. Shunda nomiga «ota» so‘zi qo‘shilgan. Nurota va Qalqon ota nomlarida ham shu hurmatni eshitasiz.",
@@ -68,6 +89,19 @@
         "uz": "Qayta tiklangan joy",
         "kk": "Қайта тіктелген орын",
         "ru": "Восстановлено сообща"
+      },
+      "photo": {
+        "file": "/media/foto/21-3-xiyobon.jpg",
+        "kind": "foto",
+        "author": "Konimex tumani hokimligi (Telegram)",
+        "link": "https://t.me/konimex_tumani_axborot_xizmati/73218",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Maqbaraga olib boradigan xiyobon.",
+          "kk": "Кесенеге апаратын аллея.",
+          "ru": "Аллея к мавзолею."
+        }
       },
       "text": {
         "uz": "2002-yil aprelidan 2003-yil sentabrigacha majmua odamlar yordami bilan tiklangan, keyin ham obod qilingan. Ziyoratgohda sokin yuring. Bu yerdan Konimex uzoq emas: u yerda arxiv muzeyi va ekobog‘ bor.",

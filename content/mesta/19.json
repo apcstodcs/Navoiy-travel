@@ -22,9 +22,17 @@
     "kk": "/media/audio/19-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/19-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/19-arxiv.jpg",
+    "kind": "foto",
+    "author": "Konimex tumani hokimligi (Telegram)",
+    "link": "https://t.me/konimex_tumani_axborot_xizmati/61976",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Konimex tumani davlat arxivi, 2025-yil.",
+      "kk": "Кенимех ауданының мемлекеттік архиві, 2025 жыл.",
+      "ru": "Государственный архив Канимехского района, 2025 год."
+    }
   },
   "chapters": [
     {
@@ -32,6 +40,19 @@
         "uz": "Yubileyga ochilgan",
         "kk": "Мерейтойға ашылған",
         "ru": "Открыт к юбилею"
+      },
+      "photo": {
+        "file": "/media/foto/19-2-zal.jpg",
+        "kind": "foto",
+        "author": "Konimex tumani hokimligi (Telegram)",
+        "link": "https://t.me/konimex_tumani_axborot_xizmati/61976",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Muzey zali, 2025-yil noyabr.",
+          "kk": "Мұражай залы, 2025 жылғы қараша.",
+          "ru": "Зал музея, ноябрь 2025 года."
+        }
       },
       "text": {
         "uz": "Muzey 2025-yil noyabrida, Konimex tumanining yubileyi kunlarida ochilgan. Tuman 1920-yillar o‘rtasida tashkil topgan. Eng eski hujjatni toping va unda tuman qanday atalganiga qarang.",
@@ -44,6 +65,19 @@
         "uz": "Uch xalq tumani",
         "kk": "Үш халықтың ауданы",
         "ru": "Район трёх народов"
+      },
+      "photo": {
+        "file": "/media/foto/19-3-liboslar.jpg",
+        "kind": "foto",
+        "author": "Konimex tumani hokimligi (Telegram)",
+        "link": "https://t.me/konimex_tumani_axborot_xizmati/61976",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Muzeydagi milliy liboslar.",
+          "kk": "Мұражайдағы ұлттық киімдер.",
+          "ru": "Национальные костюмы в музее."
+        }
       },
       "text": {
         "uz": "Dastlab bu qozoq-qoraqalpoq avtonom tumani bo‘lgan. Bugun ham bu yerda o‘zbek, qozoq va qoraqalpoqlar yonma-yon yashaydi. Hujjat va suratlarda qaysi tillar uchrashiga e’tibor bering.",
@@ -68,6 +102,19 @@
         "uz": "Nega arxiv?",
         "kk": "Неге архив?",
         "ru": "Почему архив?"
+      },
+      "photo": {
+        "file": "/media/foto/19-4-hujjatlar.jpg",
+        "kind": "foto",
+        "author": "Konimex tumani hokimligi (Telegram)",
+        "link": "https://t.me/konimex_tumani_axborot_xizmati/61976",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Devordagi hujjatlar va eski suratlar.",
+          "kk": "Қабырғадағы құжаттар мен ескі фотосуреттер.",
+          "ru": "Документы и старые фотографии на стене."
+        }
       },
       "text": {
         "uz": "Muzey davlat arxivi qoshida ochilgan. Arxivda buyum emas, qog‘oz so‘zlaydi: ariza, ro‘yxat, xat. Bitta hujjat tanlang va uni kim, kimga, nima uchun yozganini topishga urining.",

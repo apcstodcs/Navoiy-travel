@@ -22,9 +22,17 @@
     "kk": "/media/audio/14-kk.mp3"
   },
   "photo": {
-    "file": "/media/foto/14-art.png",
-    "kind": "risunok",
-    "author": "Navoiy Travel"
+    "file": "/media/foto/14-toshmasjid.jpg",
+    "kind": "foto",
+    "author": "Navoi.travel (Telegram)",
+    "link": "https://t.me/navoitourism/1296",
+    "edited": true,
+    "permission": false,
+    "caption": {
+      "uz": "Toshmasjid, hovuz va minora.",
+      "kk": "Тошмасжид, хауыз және мұнара.",
+      "ru": "Тошмасжид, пруд-хауз и минарет."
+    }
   },
   "chapters": [
     {
@@ -57,6 +65,19 @@
         "kk": "Жоғарыдан түскен жарық",
         "ru": "Свет сверху"
       },
+      "photo": {
+        "file": "/media/foto/14-2-zal.jpg",
+        "kind": "foto",
+        "author": "O‘zbekiston Milliy axborot agentligi",
+        "link": "https://t.me/navoitourism/1296",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Masjid ichida: ravoqlar qatori.",
+          "kk": "Мешіт ішінде: аркалар қатары.",
+          "ru": "Внутри мечети: ряд арок."
+        }
+      },
       "text": {
         "uz": "Yuzasi 24 ga 40 metrli zalga kirsangiz, qator ustunlarni ko‘rasiz. Kichik gumbazlar shularga tayanadi. Devordagi mayda darchalar va to‘qqizta eshik zalni yoritadi. Bir joyda turib, yorug‘lik qaysi tomondan kelayotganini kuzating.",
         "kk": "Ауданы 24-ке 40 метр залға кірсеңіз, қатар-қатар бағандарды көресіз. Кіші күмбездер соларға сүйенеді. Қабырғадағы ұсақ терезелер мен тоғыз есік залды жарықтандырады. Бір орында тұрып, жарықтың қай жақтан түсетінін бақылаңыз.",
@@ -68,6 +89,19 @@
         "uz": "Buxorocha minora",
         "kk": "Бұхара үлгісіндегі мұнара",
         "ru": "Минарет по-бухарски"
+      },
+      "photo": {
+        "file": "/media/foto/14-3-minora.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/1299",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Vang‘ozi minorasi.",
+          "kk": "Вангози мұнарасы.",
+          "ru": "Минарет в Вангози."
+        }
       },
       "text": {
         "uz": "Tashqarida sizni baland minora kutadi. Manbalarda uning bo‘yi 24 metr deyilgan, bu sakkiz qavatli uydek. Ichida tut yog‘ochidan yasalgan 56 zina bor. Shakli va g‘isht belbog‘lari Vobkent minorasini eslatadi, u esa to‘rt asr katta.",
@@ -104,6 +138,19 @@
         "uz": "Muzeydan yana masjidga",
         "kk": "Мұражайдан қайтадан мешітке",
         "ru": "От музея к мечети"
+      },
+      "photo": {
+        "file": "/media/foto/14-4-gumbaz.jpg",
+        "kind": "foto",
+        "author": "Navoi.travel (Telegram)",
+        "link": "https://t.me/navoitourism/1298",
+        "edited": true,
+        "permission": false,
+        "caption": {
+          "uz": "Peshtoq va moviy gumbaz.",
+          "kk": "Пештақ пен көк күмбез.",
+          "ru": "Портал и голубой купол."
+        }
       },
       "text": {
         "uz": "1986-yilda bu yerda xo‘jalik muzeyi ochilgan, 2002-yilda majmua besh oyda ta’mirlangan. Bugun bu qishloqning jome masjidi. Bezakning yana bir turi, g‘isht girihlarini Karmanadagi Mir Said Bahrom maqbarasida ko‘rasiz.",
