@@ -10,13 +10,14 @@
 
 :root{--tile:#075c58;--deep:#04413f;--glaze:#8ed0c6;--sun:#ffd18c;--ink:#142f33;--soft:#526b6b;--line:#c9d9d6;--mist:#eaf4f2;--brick:#a24626;color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+html{overflow-anchor:none;-webkit-text-size-adjust:100%;scroll-padding-top:76px;-webkit-tap-highlight-color:rgba(255,209,140,.35)}
+a,button{touch-action:manipulation}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.6 Golos,'Segoe UI',Roboto,Arial,sans-serif;overflow-x:clip}
 h1,h2,h3,.num,.brand b{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.1;margin:0;text-wrap:balance}
 h1{font-size:clamp(38px,9vw,64px)}
 h2{font-size:clamp(30px,6vw,40px)}
 h3{font-size:25px}
-p{margin:0}
+p{margin:0;text-wrap:pretty}
 a{color:var(--tile);text-underline-offset:.2em}
 img{display:block;max-width:100%}
 ol{list-style:none;margin:0;padding:0}
@@ -32,6 +33,9 @@ html:not([data-l]) [data-t]{display:block}
 
 .top{display:flex;align-items:center;justify-content:space-between;gap:12px;background:var(--tile);color:#fff;padding:8px max(20px,calc((100vw - 1080px)/2))}
 .brand{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none;min-height:44px;font-size:21px;white-space:nowrap}
+.place .top{position:sticky;top:0;z-index:5;box-shadow:0 1px 0 var(--deep)}
+.back{display:flex;align-items:center;gap:9px;min-height:44px;margin-left:-6px;padding:0 14px 0 10px;background:var(--deep);color:#fff;font-weight:600;font-size:16px;line-height:1.2;text-decoration:none;white-space:nowrap}
+.back svg{flex:none;color:var(--sun)}
 .langs{display:flex}
 .langs button{min-width:46px;min-height:44px;padding:0 8px;border:0;border-bottom:3px solid transparent;background:none;color:#d5ebe8;font:400 16px Golos,'Segoe UI',Arial,sans-serif;cursor:pointer}
 .langs button[aria-pressed=true]{color:#fff;font-weight:600;border-color:var(--sun)}
@@ -39,7 +43,7 @@ html:not([data-l]) [data-t]{display:block}
 
 /* Портал: фото в арке, вокруг пояс восьмиконечных звёзд, как на Рабат-и-Малике */
 .hero{background:var(--tile);color:#fff;display:grid;gap:28px;padding:20px 20px 40px}
-.gate{position:relative;width:min(100%,300px);margin-inline:auto;padding:30px 30px 0;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg fill='none' stroke='%238ed0c6' stroke-width='1.3'%3E%3Cpath d='M15 3l3.5 3.5h5v5L27 15l-3.5 3.5v5h-5L15 27l-3.5-3.5h-5v-5L3 15l3.5-3.5v-5h5z'/%3E%3Cpath d='M15 0v3M15 27v3M0 15h3M27 15h3'/%3E%3C/g%3E%3C/svg%3E") 0 0/30px 30px}
+.gate{position:relative;width:min(100%,300px,38svh);margin-inline:auto;padding:30px 30px 0;background:var(--deep) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Cg fill='none' stroke='%238ed0c6' stroke-width='1.3'%3E%3Cpath d='M15 3l3.5 3.5h5v5L27 15l-3.5 3.5v5h-5L15 27l-3.5-3.5h-5v-5L3 15l3.5-3.5v-5h5z'/%3E%3Cpath d='M15 0v3M15 27v3M0 15h3M27 15h3'/%3E%3C/g%3E%3C/svg%3E") 0 0/30px 30px}
 .gate::before{content:"";position:absolute;inset:30px 30px 0;background:var(--tile)}
 .gate img{position:relative;width:100%;aspect-ratio:5/6;object-fit:cover;height:auto;clip-path:url(#arch)}
 .intro{max-width:560px;margin-inline:auto;width:100%}
@@ -102,7 +106,13 @@ figcaption b{display:block;font-weight:400;font-size:16px;line-height:1.5;color:
 .lost{padding-block:80px}
 .lost .btn{margin-top:24px}
 
+.place .brand{display:none}
+@media(max-width:759px){.btn,.offline button{display:block;width:100%;text-align:center}}
+
 @media(min-width:760px){
+.place .brand{display:flex}
+.back{margin:0 0 0 auto}
+.back:hover{text-decoration:underline}
 .hero{grid-template-columns:1fr 390px;align-items:end;column-gap:60px;padding:36px max(20px,calc((100vw - 1080px)/2)) 0}
 .gate{order:2;width:390px}
 .intro{align-self:center;margin:0;padding-bottom:36px}
@@ -119,8 +129,19 @@ figure img{max-height:680px}
 .part:last-child{padding-bottom:56px}
 .part .story h2:first-child{margin-top:0}
 .cols:has(+.part) .story{padding-bottom:0}
-.part figure{position:sticky;top:24px;align-self:start}
+.part figure{position:sticky;top:84px;align-self:start}
 .pager{padding-left:max(0px,calc((100vw - 1120px)/2))}
+}
+
+/* Телефон на боку: экран широкий, но низкий */
+@media(max-height:500px) and (orientation:landscape){
+.top{padding-block:2px}
+.hero{column-gap:32px;padding-top:16px;grid-template-columns:1fr auto}
+.gate{width:min(250px,64vh)}
+.intro{padding-bottom:20px}
+.head{padding-block:8px 14px}
+figure img{max-height:calc(100vh - 110px)}
+.part figure{top:62px}
 }
 
 /* Страница редактора и таблички */

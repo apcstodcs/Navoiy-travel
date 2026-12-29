@@ -159,7 +159,8 @@ function page({ depth = 0, title, desc, body, cls = '', robots = '', canonical =
 <script src="${up}${appJs}" defer></script>
 </head>
 <body class="${cls}">
-<header class="top"><a class="brand" href="${up || './'}"><img src="${up}icon.svg" width="34" height="34" alt=""><b>Navoiy Travel</b></a>
+<header class="top"><a class="brand" href="${up || './'}"><img src="${up}icon.svg" width="34" height="34" alt=""><b>Navoiy Travel</b></a>${cls === 'place' ? `
+<a class="back" href="${up}"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M12 3 2 11.6l1.4 1.5L5 11.7V21h5.5v-6h3v6H19v-9.3l1.6 1.4 1.4-1.5z"/></svg>${tri(ui.home)}</a>` : ''}
 <div class="langs" role="group" aria-label="Til / Тіл / Язык">${LANGS.map(l => `<button type="button" lang="${l}" data-lang="${l}" aria-pressed="false" aria-label="${ui.langs[l]}">${{ uz: 'O‘z', kk: 'Қаз', ru: 'Рус' }[l]}</button>`).join('')}</div></header>
 ${body}
 </body>

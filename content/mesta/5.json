@@ -104,7 +104,7 @@
         "ru": "Вода для всего города"
       },
       "text": {
-        "uz": "Quduqdan to‘rtta katta ariq boshlanadi va suv Nurota hovlilariga tarqaladi. Atrofdagi tog‘larda esa o‘rta asrlarda uch yuzga yaqin koriz bo‘lgani yozib qoldirilgan. Bu Malik sardobasiga suv keltirgan yerosti kanalining aynan o‘zi kabi inshootlar.",
+        "uz": "Quduqdan to‘rtta katta ariq boshlanadi va suv Nurota hovlilariga tarqaladi. Atrofdagi tog‘larda esa o‘rta asrlarda uch yuzga yaqin koriz bo‘lgani yozib qoldirilgan. Bular Malik sardobasiga suv keltirgan yerosti kanaliga o‘xshash inshootlar.",
         "kk": "Құдықтан төрт үлкен арық басталып, су Нұрата аулаларына тарайды. Ал айналадағы тауларда орта ғасырларда үш жүзге жуық кәріз болғаны жазылып қалған. Бұлар — Мәлік сардобасына су жеткізген жерасты арнасы сияқты құрылыстар.",
         "ru": "От колодца отходят четыре больших арыка, и вода расходится по дворам Нураты. А в окрестных горах, как пишут средневековые источники, было около трёхсот кяризов. Это такие же подземные каналы, как тот, что вёл воду к сардобе Малик."
       }
@@ -214,6 +214,6 @@
     "uz": false,
     "kk": false,
     "ru": false,
-    "map": false
+    "map": true
   }
 }

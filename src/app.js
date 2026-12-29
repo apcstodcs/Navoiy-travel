@@ -6,10 +6,14 @@ let offline
 
 // ---------- Язык ----------
 function setLang(l) {
+  // Тексты на разных языках разной длины: держим на месте раздел, который человек читает
+  const mark = $$('main h2, main figure').filter(e => e.getBoundingClientRect().top < 120).at(-1)
+  const was = mark?.getBoundingClientRect().top
   root.dataset.l = root.lang = l
   try { localStorage.setItem('lang', l) } catch {}
   $$('audio').forEach(a => a.pause())
   paint()
+  if (mark) scrollBy(0, mark.getBoundingClientRect().top - was)
 }
 function paint() {
   $$('[data-lang]').forEach(b => b.setAttribute('aria-pressed', b.dataset.lang === now()))
